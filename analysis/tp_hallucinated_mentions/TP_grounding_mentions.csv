@@ -1,0 +1,1914 @@
+canto,stanza,category,character_name,textual_mention_extracted,grounded,match_type,text_match_result,similarity_score
+1,1,TP,AGRAMANTE,Agramante,True,DIRECT,Agramante,1.0
+1,1,TP,TROIANO,Troiano,True,DIRECT,Troiano,1.0
+1,1,TP,CARLO,re Carlo imperator romano,True,DIRECT,re Carlo imperator romano,1.0
+1,2,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,3,UNKNOWN,UNKNOWN_CHARACTER,generosa Erculea prole,True,DIRECT,generosa Erculea prole,1.0
+1,3,FP,IPPOLITO,Ippolito,True,DIRECT,Ippolito,1.0
+1,4,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+1,5,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,5,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,5,TP,CARLO,re Carlo,True,DIRECT,re Carlo,1.0
+1,6,TP,MARSILIO,re Marsilio,True,DIRECT,re Marsilio,1.0
+1,6,TP,AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+1,6,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,7,TP,ANGELICA,Quella,True,DIRECT,Quella,1.0
+1,7,TP,CARLO,il savio imperator,True,DIRECT,il savio imperator,1.0
+1,8,TP,ORLANDO,conte Orlando,True,DIRECT,conte Orlando,1.0
+1,8,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,8,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+1,8,UNKNOWN,UNKNOWN_CHARACTER,duca di Bavera,True,DIRECT,duca di Bavera,1.0
+1,9,FP,DUCA_DI_BAVIERA,il duca,False,FAILED,NOT_FOUND_IN_TEXT,0.706
+1,9,FP,CARLO,Carlo,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+1,10,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+1,11,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,12,TP,RINALDO,costui,True,DIRECT,costui,1.0
+1,12,TP,AMON,Amon,True,DIRECT,Amon,1.0
+1,12,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+1,12,TP,ANGELICA,l'angelico sembiante e quel bel volto,True,DIRECT,l'angelico sembiante e quel bel volto,1.0
+1,13,TP,ANGELICA,La donna,True,DIRECT,La donna,1.0
+1,14,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+1,15,TP,ANGELICA,Angelica bella,True,DIRECT,Angelica bella,1.0
+1,16,TP,FERRAÙ,il Saracino,False,FAILED,NOT_FOUND_IN_TEXT,0.519
+1,16,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,17,TP,RINALDO,l'un,True,DIRECT,l'un,1.0
+1,17,TP,FERRAÙ,l'altro,True,DIRECT,l'altro,1.0
+1,18,TP,RINALDO,il signor di Montalbano,True,DIRECT,il signor di Montalbano,1.0
+1,18,TP,FERRAÙ,il cavallier di Spagna,True,FUZZY,ch'al cavallier di spagna fece,0.808
+1,19,TP,RINALDO,io,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+1,19,TP,FERRAÙ,te,True,DIRECT,te,1.0
+1,20,TP,RINALDO,tu,True,DIRECT,tu,1.0
+1,20,TP,FERRAÙ,tu,True,DIRECT,tu,1.0
+1,21,TP,FERRAÙ,il pagano,False,FAILED,NOT_FOUND_IN_TEXT,0.762
+1,21,TP,RINALDO,il buon figliol d'Amone,True,DIRECT,il buon figliol d'Amone,1.0
+1,22,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+1,22,TP,FERRAÙ,il Saracino,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+1,23,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,23,TP,FERRAÙ,il Saracino,True,DIRECT,il Saracino,1.0
+1,24,TP,FERRAÙ,Ferraù,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+1,25,TP,FERRAÙ,Ferraù,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+1,25,UNKNOWN,UNKNOWN_CHARACTER,un cavalliero,True,DIRECT,un cavalliero,1.0
+1,26,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+1,26,UNKNOWN,UNKNOWN_CHARACTER,un cavalliero,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+1,27,TP,FERRAÙ,pagan,True,DIRECT,pagan,1.0
+1,27,UNKNOWN,UNKNOWN_CHARACTER,quell'io,True,DIRECT,quell'io,1.0
+1,27,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,28,TP,ORLANDO,Orlando paladino,True,DIRECT,Orlando paladino,1.0
+1,28,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,28,TP,ALMONTE,Almonte,True,DIRECT,Almonte,1.0
+1,28,TP,MAMBRINO,Mambrino,True,DIRECT,Mambrino,1.0
+1,29,TP,FERRAÙ,Saracino,True,DIRECT,Saracino,1.0
+1,29,TP,ARGALIA,l'Argalia,True,DIRECT,l'Argalia,1.0
+1,30,TP,FERRAÙ,Saracino,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,30,TP,LANFUSA,Lanfusa,True,DIRECT,Lanfusa,1.0
+1,30,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,30,TP,ALMONTE,Almonte,True,DIRECT,Almonte,1.0
+1,31,TP,FERRAÙ,paladino,True,DIRECT,paladino,1.0
+1,31,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,32,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,32,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+1,32,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,33,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,36,TP,RINALDO,lei,True,DIRECT,lei,1.0
+1,38,FP,RINALDO,la bella donna,True,DIRECT,la bella donna,1.0
+1,38,UNKNOWN,UNKNOWN_CHARACTER,un cavallier,True,DIRECT,un cavallier,1.0
+1,39,UNKNOWN,UNKNOWN_CHARACTER,il cavalliero,True,DIRECT,il cavalliero,1.0
+1,40,UNKNOWN,UNKNOWN_CHARACTER,il cavallier,True,DIRECT,il cavallier,1.0
+1,41,FP,SACRIPANTE,io,True,DIRECT,io,1.0
+1,44,TP,SACRIPANTE,io,True,DIRECT,io,1.0
+1,45,TP,SACRIPANTE,il re di Circassia,True,DIRECT,il re di Circassia,1.0
+1,45,TP,ANGELICA,costei,True,DIRECT,costei,1.0
+1,46,FP,SACRIPANTE,io,True,DIRECT,io,1.0
+1,46,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,46,TP,CARLO,re Carlo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,46,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+1,47,TP,SACRIPANTE,costui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,47,TP,ANGELICA,Angelica bella,True,DIRECT,Angelica bella,1.0
+1,48,TP,SACRIPANTE,costui,True,DIRECT,costui,1.0
+1,48,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,49,TP,ANGELICA,la bella donna,True,DIRECT,la bella donna,1.0
+1,49,TP,SACRIPANTE,colui ch'in amarla non assonna,True,DIRECT,colui ch'in amarla non assonna,1.0
+1,50,TP,ANGELICA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,50,TP,SACRIPANTE,costui,True,DIRECT,costui,1.0
+1,51,TP,ANGELICA,chi l'ama,True,DIRECT,chi l'ama,1.0
+1,51,TP,SACRIPANTE,l'affanno,True,DIRECT,l'affanno,1.0
+1,52,TP,ANGELICA,Diana in scena o Citerea,True,DIRECT,Diana in scena o Citerea,1.0
+1,53,TP,SACRIPANTE,il Saracin,True,DIRECT,il Saracin,1.0
+1,53,TP,ANGELICA,l'alta presenza,True,DIRECT,l'alta presenza,1.0
+1,54,TP,SACRIPANTE,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+1,54,TP,ANGELICA,"la sua donna, la sua diva",True,FUZZY,"alla sua donna, alla sua diva corse,",0.82
+1,55,TP,ANGELICA,Ella,True,DIRECT,Ella,1.0
+1,55,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+1,55,TP,SACRIPANTE,il re de' Sericani e Nabatei,True,FUZZY,al re de' sericani e nabatei; e,0.915
+1,56,TP,SACRIPANTE,lui,True,DIRECT,lui,1.0
+1,57,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+1,59,TP,SACRIPANTE,egli,True,DIRECT,egli,1.0
+1,60,TP,SACRIPANTE,Re Sacripante,True,DIRECT,Re Sacripante,1.0
+1,60,UNKNOWN,UNKNOWN_CHARACTER,un cavallier,True,DIRECT,un cavallier,1.0
+1,61,TP,SACRIPANTE,lui,True,DIRECT,lui,1.0
+1,61,UNKNOWN,UNKNOWN_CHARACTER,Quel,True,DIRECT,Quel,1.0
+1,62,TP,SACRIPANTE,i duo guerrieri,True,DIRECT,i duo guerrieri,1.0
+1,62,UNKNOWN,UNKNOWN_CHARACTER,i duo guerrieri,True,DIRECT,i duo guerrieri,1.0
+1,63,TP,SACRIPANTE,quel del guerrier pagan,True,DIRECT,quel del guerrier pagan,1.0
+1,63,UNKNOWN,UNKNOWN_CHARACTER,quell'altro,True,DIRECT,quell'altro,1.0
+1,64,UNKNOWN,UNKNOWN_CHARACTER,L'incognito campion,True,DIRECT,L'incognito campion,1.0
+1,64,TP,SACRIPANTE,il pagano,True,DIRECT,il pagano,1.0
+1,65,TP,SACRIPANTE,il pagano,True,DIRECT,il pagano,1.0
+1,65,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,66,TP,SACRIPANTE,il pagano,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+1,67,TP,ANGELICA,costei,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+1,67,TP,SACRIPANTE,il Saracino,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,68,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+1,68,UNKNOWN,UNKNOWN_CHARACTER,un messaggier,True,DIRECT,un messaggier,1.0
+1,69,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+1,69,UNKNOWN,UNKNOWN_CHARACTER,egli,True,DIRECT,egli,1.0
+1,70,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+1,70,TP,SACRIPANTE,il Saracin,True,DIRECT,il Saracin,1.0
+1,71,TP,SACRIPANTE,il Saracin,False,FAILED,NOT_FOUND_IN_TEXT,0.455
+1,71,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,72,TP,SACRIPANTE,il Saracin,False,FAILED,NOT_FOUND_IN_TEXT,0.455
+1,72,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,73,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+1,73,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+1,74,TP,SACRIPANTE,il Circasso,True,DIRECT,il Circasso,1.0
+1,74,FP,BAIARDO,il destrier,True,DIRECT,il destrier,1.0
+1,75,FP,BAIARDO,il destrier,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+1,75,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+1,75,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,76,TP,ANGELICA,lei,True,DIRECT,lei,1.0
+1,76,FP,BAIARDO,quel destrier,True,DIRECT,quel destrier,1.0
+1,76,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+1,77,TP,ANGELICA,tutta,True,DIRECT,tutta,1.0
+1,77,TP,RINALDO,il figliuol del duca Amone,True,DIRECT,il figliuol del duca Amone,1.0
+1,78,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,78,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+1,79,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+1,79,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,79,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+1,80,TP,SACRIPANTE,il Saracino,True,DIRECT,il Saracino,1.0
+1,80,TP,ANGELICA,vui,True,DIRECT,vui,1.0
+1,80,TP,RINALDO,costui,True,DIRECT,costui,1.0
+1,81,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+1,81,TP,SACRIPANTE,Saracin,True,DIRECT,Saracin,1.0
+1,81,TP,ANGELICA,l'angelica faccia,True,DIRECT,l'angelica faccia,1.0
+2,2,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,2,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+2,3,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,3,TP,SACRIPANTE,Saracin,True,DIRECT,Saracin,1.0
+2,3,TP,ANGELICA,donna,True,DIRECT,donna,1.0
+2,4,TP,SACRIPANTE,Saracin,True,DIRECT,Saracin,1.0
+2,4,TP,RINALDO,te,True,DIRECT,te,1.0
+2,4,TP,ANGELICA,donna,True,DIRECT,donna,1.0
+2,5,TP,SACRIPANTE,Circasso,True,DIRECT,Circasso,1.0
+2,5,TP,RINALDO,Chiaramonte,True,DIRECT,Chiaramonte,1.0
+2,6,TP,SACRIPANTE,Saracin,True,DIRECT,Saracin,1.0
+2,6,TP,SACRIPANTE,Circasso,True,DIRECT,Circasso,1.0
+2,7,TP,SACRIPANTE,Saracin,True,DIRECT,Saracin,1.0
+2,8,TP,SACRIPANTE,pagan,True,DIRECT,pagan,1.0
+2,8,TP,RINALDO,un par di cavallier,True,DIRECT,un par di cavallier,1.0
+2,9,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+2,9,TP,SACRIPANTE,Sacripante,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+2,10,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,10,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+2,11,TP,ANGELICA,la timida donzella,True,DIRECT,la timida donzella,1.0
+2,11,TP,RINALDO,quel Rinaldo,True,DIRECT,quel Rinaldo,1.0
+2,12,FP,ANGELICA,la donzella,False,FAILED,NOT_FOUND_IN_TEXT,0.56
+2,12,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,12,UNKNOWN,UNKNOWN_CHARACTER,un eremita,True,DIRECT,un eremita,1.0
+2,13,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+2,13,UNKNOWN,UNKNOWN_CHARACTER,l'eremita,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+2,14,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+2,14,UNKNOWN,UNKNOWN_CHARACTER,il fraticel,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+2,15,UNKNOWN,UNKNOWN_CHARACTER,il frate,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+2,15,UNKNOWN,UNKNOWN_CHARACTER,un spirto,True,DIRECT,un spirto,1.0
+2,15,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+2,15,TP,SACRIPANTE,Sacripante,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+2,16,UNKNOWN,UNKNOWN_CHARACTER,un di voi,True,DIRECT,un di voi,1.0
+2,16,TP,ORLANDO,il conte Orlando,True,FUZZY,"se 'l conte orlando,",0.833
+2,16,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+2,17,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+2,17,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+2,17,TP,RINALDO,voi,True,DIRECT,voi,1.0
+2,17,TP,SACRIPANTE,voi,True,DIRECT,voi,1.0
+2,18,TP,RINALDO,il buon Rinaldo,True,DIRECT,il buon Rinaldo,1.0
+2,18,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+2,19,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+2,19,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+2,20,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,20,FP,BAIARDO,destrier,True,DIRECT,destrier,1.0
+2,21,FP,BAIARDO,destriero,True,DIRECT,destriero,1.0
+2,21,TP,RINALDO,cavalliero,True,DIRECT,cavalliero,1.0
+2,21,FP,BARONE,barone,True,DIRECT,barone,1.0
+2,22,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,22,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+2,22,FP,CIRCASSO,Circasso,True,DIRECT,Circasso,1.0
+2,23,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,23,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+2,24,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+2,24,TP,ORLANDO,signor d'Anglante,True,DIRECT,signor d'Anglante,1.0
+2,24,TP,CARLO,re Carlo,True,DIRECT,re Carlo,1.0
+2,25,UNKNOWN,UNKNOWN_CHARACTER,re d'Africa,True,DIRECT,re d'Africa,1.0
+2,26,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,26,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+2,27,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,27,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+2,28,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+2,29,FP,VENTO,Vento,True,DIRECT,Vento,1.0
+2,30,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+2,30,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+2,31,TP,BRADAMANTE,Bradamante,False,FAILED,NOT_FOUND_IN_TEXT,0.522
+2,31,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+2,31,FP,DUCA_AMONE,duca Amone,True,DIRECT,duca Amone,1.0
+2,31,TP,BEATRICE,Beatrice,True,DIRECT,Beatrice,1.0
+2,31,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+2,32,TP,AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+2,32,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+2,32,TP,AGOLANTE,Agolante,True,DIRECT,Agolante,1.0
+2,33,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+2,33,FP,RINALDO,l'amante suo,True,DIRECT,l'amante suo,1.0
+2,33,FP,RE_DI_CIRCASSIA,il re di Circassia,True,DIRECT,il re di Circassia,1.0
+2,34,TP,BRADAMANTE,la giovane,True,DIRECT,la giovane,1.0
+2,34,FP,CAVALLIERE,un cavallier,True,DIRECT,un cavallier,1.0
+2,35,FP,CAVALLIERE,un cavallier,True,DIRECT,un cavallier,1.0
+2,36,TP,BRADAMANTE,la donzella,True,DIRECT,la donzella,1.0
+2,36,FP,CAVALLIERE,quel cavallier,True,DIRECT,quel cavallier,1.0
+2,37,FP,CAVALLIERE,Signor,True,DIRECT,Signor,1.0
+2,37,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+2,37,TP,MARSILIO,Marsilio,True,DIRECT,Marsilio,1.0
+2,37,FP,GIOVANE_BELLA,una giovane bella,True,DIRECT,una giovane bella,1.0
+2,37,FP,RODOMONTE,un che,True,DIRECT,un che,1.0
+2,38,FP,LADRO,il ladro,False,FAILED,NOT_FOUND_IN_TEXT,0.737
+2,38,FP,GIOVANE_BELLA,la bella e cara donna mia,True,DIRECT,la bella e cara donna mia,1.0
+2,39,FP,CAVALLIERE,io,True,DIRECT,io,1.0
+2,40,FP,CAVALLIERE,io,True,DIRECT,io,1.0
+2,40,FP,GIOVANE_BELLA,il mio conforto e la mia pace,True,DIRECT,il mio conforto e la mia pace,1.0
+2,41,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+2,43,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+2,43,UNKNOWN,UNKNOWN_CHARACTER,il rio ladron,True,DIRECT,il rio ladron,1.0
+2,43,UNKNOWN,UNKNOWN_CHARACTER,la donna,True,DIRECT,la donna,1.0
+2,44,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+2,45,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,45,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,45,FP,NANO,nano,True,DIRECT,nano,1.0
+2,46,FP,NANO,nano,True,DIRECT,nano,1.0
+2,46,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+2,47,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+2,47,TP,GRADASSO,quei,True,DIRECT,quei,1.0
+2,47,TP,RUGGIERO,quei,True,DIRECT,quei,1.0
+2,48,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,48,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,48,UNKNOWN,UNKNOWN_CHARACTER,il cavalliero armato,True,DIRECT,il cavalliero armato,1.0
+2,49,UNKNOWN,UNKNOWN_CHARACTER,negromante,True,DIRECT,negromante,1.0
+2,50,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,51,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,52,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,52,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,53,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+2,53,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,54,TP,GRADASSO,duo guerrieri,True,DIRECT,duo guerrieri,1.0
+2,54,TP,RUGGIERO,duo guerrieri,True,DIRECT,duo guerrieri,1.0
+2,55,UNKNOWN,UNKNOWN_CHARACTER,cavallier celeste,True,DIRECT,cavallier celeste,1.0
+2,56,UNKNOWN,UNKNOWN_CHARACTER,nano,True,DIRECT,nano,1.0
+2,57,UNKNOWN,UNKNOWN_CHARACTER,l'incantatore,True,DIRECT,l'incantatore,1.0
+2,57,TP,GRADASSO,amendui,True,DIRECT,amendui,1.0
+2,57,TP,RUGGIERO,amendui,True,DIRECT,amendui,1.0
+2,58,TP,PINABEL,il cavallier,True,DIRECT,il cavallier,1.0
+2,58,FP,ANSELMO_D_ALTARIPA,Anselmo d'Altaripa,True,DIRECT,Anselmo d'Altaripa,1.0
+2,59,TP,BRADAMANTE,La bella donna,True,DIRECT,La bella donna,1.0
+2,59,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,60,TP,BRADAMANTE,Cavallier,True,DIRECT,Cavallier,1.0
+2,61,TP,PINABEL,il cavallier,True,DIRECT,il cavallier,1.0
+2,61,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+2,62,TP,PINABEL,egli,True,DIRECT,egli,1.0
+2,62,TP,BRADAMANTE,quella animosa,True,DIRECT,quella animosa,1.0
+2,62,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+2,62,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+2,62,UNKNOWN,UNKNOWN_CHARACTER,il messaggiero,True,DIRECT,il messaggiero,1.0
+2,62,FP,CIRCASSO,Circasso,True,DIRECT,Circasso,1.0
+2,63,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+2,63,FP,MOMPOLIER,Mompolier,True,DIRECT,Mompolier,1.0
+2,63,FP,NARBONA,Narbona,True,DIRECT,Narbona,1.0
+2,63,FP,MARSILIA,Marsilia,True,DIRECT,Marsilia,1.0
+2,64,FP,MARSILIA,Marsilia,True,DIRECT,Marsilia,1.0
+2,64,TP,AMON,duca Amon,True,DIRECT,duca Amon,1.0
+2,64,TP,BRADAMANTE,la figlia,True,DIRECT,la figlia,1.0
+2,65,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+2,65,FP,PINABEL,Pinabel,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+2,66,TP,PINABEL,Pinabel,True,DIRECT,Pinabel,1.0
+2,67,TP,PINABEL,l'iniquo conte,True,DIRECT,l'iniquo conte,1.0
+2,68,TP,PINABEL,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+2,68,FP,DUCHESSA_DI_DORDONA,la figlia del duca di Dordona,True,DIRECT,la figlia del duca di Dordona,1.0
+2,69,TP,PINABEL,il Maganzese,True,DIRECT,il Maganzese,1.0
+2,69,FP,DUCHESSA_DI_DORDONA,la donna,True,DIRECT,la donna,1.0
+2,70,TP,PINABEL,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+2,71,TP,PINABEL,il fellon,True,DIRECT,il fellon,1.0
+2,71,FP,DUCHESSA_DI_DORDONA,la donna,True,DIRECT,la donna,1.0
+2,72,TP,PINABEL,il traditore,True,DIRECT,il traditore,1.0
+2,72,FP,DUCHESSA_DI_DORDONA,Lei,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+2,72,UNKNOWN,UNKNOWN_CHARACTER,una donzella di viso giocondo,True,DIRECT,una donzella di viso giocondo,1.0
+2,73,UNKNOWN,UNKNOWN_CHARACTER,essa,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+2,73,UNKNOWN,UNKNOWN_CHARACTER,un che,True,DIRECT,un che,1.0
+2,74,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+2,74,TP,PINABEL,Pinabel,True,DIRECT,Pinabel,1.0
+2,74,UNKNOWN,UNKNOWN_CHARACTER,la donna,True,DIRECT,la donna,1.0
+2,75,TP,PINABEL,Pinabello,True,DIRECT,Pinabello,1.0
+2,75,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+2,76,TP,PINABEL,Pinabello,True,DIRECT,Pinabello,1.0
+2,76,TP,BRADAMANTE,l'innocente giovane,True,DIRECT,l'innocente giovane,1.0
+2,76,TP,BRADAMANTE,la donzella,True,DIRECT,la donzella,1.0
+3,4,TP,PINABELLO,Pinabello di Maganza,True,DIRECT,Pinabello di Maganza,1.0
+3,5,TP,PINABELLO,traditor,True,DIRECT,traditor,1.0
+3,5,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+3,6,TP,BRADAMANTE,donna,True,DIRECT,donna,1.0
+3,8,TP,BRADAMANTE,donna,True,DIRECT,donna,1.0
+3,8,UNKNOWN,UNKNOWN_CHARACTER,una donna,True,DIRECT,una donna,1.0
+3,9,TP,BRADAMANTE,O generosa Bradamante,True,DIRECT,O generosa Bradamante,1.0
+3,9,TP,MERLINO,il profetico spirto di Merlino,True,DIRECT,il profetico spirto di Merlino,1.0
+3,10,TP,MERLINO,"Merlino, il savio mago",True,DIRECT,"Merlino, il savio mago",1.0
+3,10,FP,DONNA_DEL_LAGO,la Donna del Lago,True,DIRECT,la Donna del Lago,1.0
+3,11,TP,MERLINO,Merlin,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+3,12,TP,MERLINO,Merlin,True,DIRECT,Merlin,1.0
+3,12,TP,BRADAMANTE,vederti,True,DIRECT,vederti,1.0
+3,13,TP,AMON,d'Amon la sbigottita figlia,True,DIRECT,d'Amon la sbigottita figlia,1.0
+3,13,TP,BRADAMANTE,tacita e fissa al ragionar di questa,True,DIRECT,tacita e fissa al ragionar di questa,1.0
+3,14,TP,BRADAMANTE,E lieta de l'insolita aventura,True,DIRECT,E lieta de l'insolita aventura,1.0
+3,14,TP,MERLINO,che chiudea di Merlin l'anima e l'ossa,True,DIRECT,che chiudea di Merlin l'anima e l'ossa,1.0
+3,16,TP,BRADAMANTE,A pena ha Bradamante da la soglia,True,DIRECT,A pena ha Bradamante da la soglia,1.0
+3,16,TP,MERLINO,il vivo spirto da la morta spoglia,True,FUZZY,che 'l vivo spirto da la morta spoglia,0.917
+3,17,TP,BRADAMANTE,tua,True,DIRECT,tua,1.0
+3,17,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+3,18,FP,AUGUSTO,Augusto,True,DIRECT,Augusto,1.0
+3,18,FP,NUMA,Numa,True,DIRECT,Numa,1.0
+3,19,FP,MERLINO,Merlino,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+3,19,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+3,19,TP,BRADAMANTE,te,True,DIRECT,te,1.0
+3,20,TP,MERLINO,Merlino,True,DIRECT,Merlino,1.0
+3,20,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+3,21,TP,BRADAMANTE,la donzella,True,DIRECT,la donzella,1.0
+3,63,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+3,63,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+3,64,TP,BRADAMANTE,l'audace giovane,True,DIRECT,l'audace giovane,1.0
+3,64,TP,MERLINO,Merlin,True,DIRECT,Merlin,1.0
+3,64,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+3,64,UNKNOWN,UNKNOWN_CHARACTER,la spirtal femina,True,DIRECT,la spirtal femina,1.0
+3,65,FP,BRADAMANTE,Bradamante,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+3,65,FP,MAGA,la dotta maga,False,FAILED,NOT_FOUND_IN_TEXT,0.359
+3,66,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+3,66,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+3,66,FP,PALLADE,Pallade,True,DIRECT,Pallade,1.0
+3,66,FP,MARTE,Marte,True,DIRECT,Marte,1.0
+3,66,TP,RE_CARLO,re Carlo,True,DIRECT,re Carlo,1.0
+3,66,TP,RE_AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+3,66,TP,NEGROMANTE,negromante,True,DIRECT,negromante,1.0
+3,67,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+3,68,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.632
+3,69,TP,RE_AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+3,69,TP,BRUNELLO,Brunello,True,DIRECT,Brunello,1.0
+3,69,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+3,70,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+3,70,TP,RE_AGRAMANTE,suo re,True,DIRECT,suo re,1.0
+3,70,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+3,71,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+3,71,TP,RE_AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+3,71,TP,BRUNELLO,costui,True,DIRECT,costui,1.0
+3,72,TP,BRUNELLO,costui,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+3,73,FP,RUGGIERO,lui,True,DIRECT,lui,1.0
+3,73,TP,BRADAMANTE,t'accaderà,True,DIRECT,t'accaderà,1.0
+3,73,FP,MAGA,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+3,74,TP,BRUNELLO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+3,74,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+3,75,TP,BRADAMANTE,la figliuola d'Amon,True,DIRECT,la figliuola d'Amon,1.0
+3,75,FP,MAGA,l'altra donna,True,DIRECT,l'altra donna,1.0
+3,76,TP,BRADAMANTE,La donna,True,DIRECT,La donna,1.0
+3,76,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+3,77,TP,BRADAMANTE,Lei,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+3,77,TP,BRUNELLO,lui,True,DIRECT,lui,1.0
+4,2,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,2,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+4,3,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,3,TP,BRUNELLO,lui,True,DIRECT,lui,1.0
+4,4,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,4,UNKNOWN,UNKNOWN_CHARACTER,l'oste,True,DIRECT,l'oste,1.0
+4,5,UNKNOWN,UNKNOWN_CHARACTER,un cavalliero,True,DIRECT,un cavalliero,1.0
+4,5,UNKNOWN,UNKNOWN_CHARACTER,un negromante,True,DIRECT,un negromante,1.0
+4,6,UNKNOWN,UNKNOWN_CHARACTER,un negromante,False,FAILED,NOT_FOUND_IN_TEXT,0.435
+4,7,UNKNOWN,UNKNOWN_CHARACTER,l'oste,True,DIRECT,l'oste,1.0
+4,8,TP,BRADAMANTE,La donna,True,DIRECT,La donna,1.0
+4,8,UNKNOWN,UNKNOWN_CHARACTER,l'oste,True,DIRECT,l'oste,1.0
+4,9,TP,BRUNELLO,Brunello,True,DIRECT,Brunello,1.0
+4,9,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,10,TP,BRUNELLO,Brunello,True,DIRECT,Brunello,1.0
+4,10,TP,BRADAMANTE,costei,True,DIRECT,costei,1.0
+4,10,FP,SARACINO,Saracino,True,DIRECT,Saracino,1.0
+4,12,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+4,12,FP,MAGO,il mago,True,DIRECT,il mago,1.0
+4,13,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,13,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+4,14,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,14,TP,BRUNELLO,Brunel,True,DIRECT,Brunel,1.0
+4,15,TP,BRADAMANTE,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.727
+4,15,FP,NEGROMANTE,il negromante,True,DIRECT,il negromante,1.0
+4,16,FP,INCANTATOR,l'incantator,True,DIRECT,l'incantator,1.0
+4,16,TP,BRADAMANTE,costei,True,DIRECT,costei,1.0
+4,17,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+4,19,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+4,20,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,20,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+4,21,TP,BRADAMANTE,la donna,False,FAILED,NOT_FOUND_IN_TEXT,0.522
+4,21,UNKNOWN,UNKNOWN_CHARACTER,il mago,True,DIRECT,il mago,1.0
+4,21,UNKNOWN,UNKNOWN_CHARACTER,la maga,False,FAILED,NOT_FOUND_IN_TEXT,0.7
+4,22,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+4,23,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,23,UNKNOWN,UNKNOWN_CHARACTER,il mago,True,DIRECT,il mago,1.0
+4,24,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,24,UNKNOWN,UNKNOWN_CHARACTER,il mago,False,FAILED,NOT_FOUND_IN_TEXT,0.588
+4,25,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,25,UNKNOWN,UNKNOWN_CHARACTER,l'incantatore,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+4,26,TP,BRADAMANTE,La donna,True,DIRECT,La donna,1.0
+4,26,UNKNOWN,UNKNOWN_CHARACTER,quel,True,DIRECT,quel,1.0
+4,27,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,27,UNKNOWN,UNKNOWN_CHARACTER,un venerabil vecchio,True,DIRECT,un venerabil vecchio,1.0
+4,28,UNKNOWN,UNKNOWN_CHARACTER,il vecchio,True,DIRECT,il vecchio,1.0
+4,28,TP,BRADAMANTE,quella,True,DIRECT,quella,1.0
+4,29,UNKNOWN,UNKNOWN_CHARACTER,il vecchio incantatore,True,DIRECT,il vecchio incantatore,1.0
+4,30,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+4,30,TP,ATLANTE,ch'io sono Atlante,True,DIRECT,ch'io sono Atlante,1.0
+4,31,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,31,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+4,32,TP,ATLANTE,io,True,DIRECT,io,1.0
+4,32,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+4,33,TP,ATLANTE,io,True,DIRECT,io,1.0
+4,33,TP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+4,33,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+4,34,TP,ATLANTE,io,True,DIRECT,io,1.0
+4,34,TP,BRADAMANTE,la donzella,True,DIRECT,la donzella,1.0
+4,34,TP,RUGGIERO,lui,True,DIRECT,lui,1.0
+4,35,FP,BRADAMANTE,tu,True,DIRECT,tu,1.0
+4,35,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,35,TP,ATLANTE,tu,True,DIRECT,tu,1.0
+4,36,TP,BRADAMANTE,la donna,True,DIRECT,la donna,1.0
+4,36,TP,ATLANTE,il mago,True,DIRECT,il mago,1.0
+4,37,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+4,37,TP,BRADAMANTE,la donzella,True,DIRECT,la donzella,1.0
+4,38,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+4,38,FP,BRADAMANTE,la donna,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+4,39,TP,ATLANTE,il mago,True,DIRECT,il mago,1.0
+4,39,TP,BRADAMANTE,quella compagna,True,DIRECT,quella compagna,1.0
+4,40,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+4,40,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+4,40,TP,PRASILDO,Prasildo,True,DIRECT,Prasildo,1.0
+4,40,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,40,TP,IROLDO,Iroldo,True,DIRECT,Iroldo,1.0
+4,40,TP,BRADAMANTE,la bella Bradamante,True,DIRECT,la bella Bradamante,1.0
+4,40,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+4,41,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+4,41,TP,BRADAMANTE,colei,True,DIRECT,colei,1.0
+4,42,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+4,42,TP,BRADAMANTE,ella,True,DIRECT,ella,1.0
+4,43,TP,BRADAMANTE,La donna,True,DIRECT,La donna,1.0
+4,44,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,44,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+4,44,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+4,45,TP,ATLANTE,vecchio Atlante,True,DIRECT,vecchio Atlante,1.0
+4,45,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,46,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.632
+4,47,TP,BRADAMANTE,La bella donna,True,DIRECT,La bella donna,1.0
+4,47,TP,RUGGIERO,suo Ruggiero,True,DIRECT,suo Ruggiero,1.0
+4,48,TP,BRADAMANTE,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+4,48,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,49,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+4,50,TP,RINALDO,Rinaldo paladino,True,DIRECT,Rinaldo paladino,1.0
+4,51,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,52,FP,TRISTANO,Tristano,True,DIRECT,Tristano,1.0
+4,52,FP,LANCILLOTTO,Lancillotto,True,DIRECT,Lancillotto,1.0
+4,52,FP,GALASSO,Galasso,True,DIRECT,Galasso,1.0
+4,52,FP,ARTÙ,Artù,True,DIRECT,Artù,1.0
+4,52,FP,GALVANO,Galvano,True,DIRECT,Galvano,1.0
+4,53,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,54,TP,RINALDO,cavallier,True,DIRECT,cavallier,1.0
+4,55,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,55,UNKNOWN,UNKNOWN_CHARACTER,monachi,True,DIRECT,monachi,1.0
+4,55,UNKNOWN,UNKNOWN_CHARACTER,abbate,True,DIRECT,abbate,1.0
+4,56,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+4,57,TP,RINALDO,tuo,True,DIRECT,tuo,1.0
+4,57,TP,GINEVRA,La figlia del re nostro,True,DIRECT,La figlia del re nostro,1.0
+4,57,TP,LURCANIO,un baron che Lurcanio si chiama,True,DIRECT,un baron che Lurcanio si chiama,1.0
+4,58,TP,LURCANIO,Questo Lurcanio,True,DIRECT,Questo Lurcanio,1.0
+4,58,TP,GINEVRA,l'ha accusata,True,DIRECT,l'ha accusata,1.0
+4,59,FP,GINEVRA,ch'ella,True,DIRECT,ch'ella,1.0
+4,60,FP,RE_DI_SCOZIA,Il re,True,DIRECT,Il re,1.0
+4,60,TP,GINEVRA,Ginevra bella,True,DIRECT,Ginevra bella,1.0
+4,61,TP,RINALDO,tu,False,FAILED,NOT_FOUND_IN_TEXT,0.286
+4,61,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+4,62,TP,RINALDO,tu,True,DIRECT,tu,1.0
+4,62,TP,GINEVRA,costei,True,DIRECT,costei,1.0
+4,62,FP,RE_DI_SCOZIA,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+4,63,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,63,FP,GINEVRA,una donzella,True,DIRECT,una donzella,1.0
+4,64,TP,RINALDO,io,True,DIRECT,io,1.0
+4,64,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+4,64,TP,LURCANIO,l'accusator,True,DIRECT,l'accusator,1.0
+4,67,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,68,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,68,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+4,68,FP,SCUDIERO,un scudiero,True,DIRECT,un scudiero,1.0
+4,69,TP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+4,69,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+4,69,FP,DONZELLA,una donzella,True,DIRECT,una donzella,1.0
+4,70,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+4,70,FP,DONZELLA,Ella,True,DIRECT,Ella,1.0
+4,71,TP,RINALDO,Il paladin,True,DIRECT,Il paladin,1.0
+4,71,FP,DONZELLA,la donna,True,DIRECT,la donna,1.0
+4,71,FP,SCUDIERO,lo scudiero,True,DIRECT,lo scudiero,1.0
+4,72,FP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+4,72,FP,DONZELLA,ella,True,DIRECT,ella,1.0
+5,4,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,4,FP,DONZELLA,la donzella,True,DIRECT,la donzella,1.0
+5,5,FP,DONZELLA,La donna,True,DIRECT,La donna,1.0
+5,5,TP,RINALDO,al paladin,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,6,FP,DONZELLA,io,True,DIRECT,io,1.0
+5,7,FP,DONZELLA,io,True,DIRECT,io,1.0
+5,7,TP,GINEVRA,Ginevra,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+5,7,FP,DUCA_D_ALBANIA,il duca d'Albania,True,DIRECT,il duca d'Albania,1.0
+5,8,FP,DONZELLA,io,True,DIRECT,io,1.0
+5,8,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,9,FP,RINALDO,io,True,DIRECT,io,1.0
+5,9,TP,GINEVRA,Ginevra,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+5,10,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,11,FP,RINALDO,l'amore,True,DIRECT,l'amore,1.0
+5,11,FP,RINALDO,egli,True,DIRECT,egli,1.0
+5,12,FP,RINALDO,egli,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+5,12,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,13,FP,RINALDO,egli,True,DIRECT,egli,1.0
+5,13,TP,GINEVRA,costei,True,DIRECT,costei,1.0
+5,13,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,14,FP,RINALDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,14,FP,RINALDO,egli,True,DIRECT,egli,1.0
+5,14,FP,GINEVRA,la moglie,True,DIRECT,la moglie,1.0
+5,15,FP,RINALDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+5,15,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,16,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,16,FP,RINALDO,il duca mio,True,DIRECT,il duca mio,1.0
+5,16,UNKNOWN,UNKNOWN_CHARACTER,un gentil cavallier,True,DIRECT,un gentil cavallier,1.0
+5,17,TP,ARIODANTE,un suo fratel ben giovinetto,True,DIRECT,un suo fratel ben giovinetto,1.0
+5,17,FP,RE_DI_SCOZIA,Il re,True,DIRECT,Il re,1.0
+5,18,TP,GINEVRA,la figlia,True,DIRECT,la figlia,1.0
+5,18,TP,ARIODANTE,quel cavallier chiamato Ariodante,True,DIRECT,quel cavallier chiamato Ariodante,1.0
+5,19,TP,POLINESSO,pel duca,True,DIRECT,pel duca,1.0
+5,19,TP,GINEVRA,ella,True,DIRECT,ella,1.0
+5,20,TP,POLINESSO,l'amator mio,True,DIRECT,l'amator mio,1.0
+5,20,TP,GINEVRA,costei,True,DIRECT,costei,1.0
+5,20,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,21,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,21,FP,GINEVRA,il suo amor,True,DIRECT,il suo amor,1.0
+5,21,TP,ARIODANTE,un altro,True,DIRECT,un altro,1.0
+5,22,TP,POLINESSO,Polinesso,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+5,22,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,22,TP,ARIODANTE,l'amator suo,True,DIRECT,l'amator suo,1.0
+5,23,TP,DALINDA,Dalinda mia,True,DIRECT,Dalinda mia,1.0
+5,23,FP,POLINESSO,io,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+5,24,TP,DALINDA,tu,True,DIRECT,tu,1.0
+5,24,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,25,TP,DALINDA,ella,True,DIRECT,ella,1.0
+5,25,TP,GINEVRA,dessa,True,DIRECT,dessa,1.0
+5,25,TP,POLINESSO,io,True,DIRECT,io,1.0
+5,26,TP,DALINDA,io,True,DIRECT,io,1.0
+5,26,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,26,TP,POLINESSO,egli,True,DIRECT,egli,1.0
+5,27,TP,POLINESSO,il duca,True,DIRECT,il duca,1.0
+5,27,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,27,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,28,TP,POLINESSO,io,True,DIRECT,io,1.0
+5,28,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,28,TP,ARIODANTE,te,True,DIRECT,te,1.0
+5,29,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,29,TP,POLINESSO,tu,True,DIRECT,tu,1.0
+5,29,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,30,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,30,TP,POLINESSO,tu,True,DIRECT,tu,1.0
+5,30,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,31,TP,POLINESSO,il duca,True,DIRECT,il duca,1.0
+5,31,TP,ARIODANTE,lui,True,DIRECT,lui,1.0
+5,32,TP,POLINESSO,il duca,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+5,32,TP,ARIODANTE,tu,True,DIRECT,tu,1.0
+5,33,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,33,TP,ARIODANTE,Ariodante,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+5,34,TP,ARIODANTE,esso,True,DIRECT,esso,1.0
+5,34,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,34,FP,RE,re,True,DIRECT,re,1.0
+5,35,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,35,TP,GINEVRA,essa,True,DIRECT,essa,1.0
+5,36,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,36,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,36,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,37,TP,POLINESSO,io,True,DIRECT,io,1.0
+5,37,TP,GINEVRA,ella,True,DIRECT,ella,1.0
+5,37,TP,ARIODANTE,tu,True,DIRECT,tu,1.0
+5,38,TP,POLINESSO,io,True,DIRECT,io,1.0
+5,38,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,38,TP,ARIODANTE,tu,True,DIRECT,tu,1.0
+5,39,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,39,TP,POLINESSO,tu,True,DIRECT,tu,1.0
+5,39,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,40,TP,POLINESSO,il duca,True,DIRECT,il duca,1.0
+5,40,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,41,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,41,TP,POLINESSO,tu,True,DIRECT,tu,1.0
+5,42,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,42,TP,ARIODANTE,il duca,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+5,43,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,43,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,44,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,44,TP,LURCANIO,Un suo fratello,True,DIRECT,Un suo fratello,1.0
+5,45,TP,ARIODANTE,io,True,DIRECT,io,1.0
+5,45,TP,LURCANIO,frate,True,DIRECT,frate,1.0
+5,46,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,46,TP,POLINESSO,il fraudolente e fello,True,DIRECT,il fraudolente e fello,1.0
+5,46,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,47,FP,POLINESSO,io,True,DIRECT,io,1.0
+5,48,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,48,TP,ARIODANTE,fratello,True,DIRECT,fratello,1.0
+5,49,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,50,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,50,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,50,TP,LURCANIO,Lurcanio,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+5,51,TP,POLINESSO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+5,51,TP,ARIODANTE,quell'altro,True,DIRECT,quell'altro,1.0
+5,52,TP,ARIODANTE,Ariodante,False,FAILED,NOT_FOUND_IN_TEXT,0.48
+5,52,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,52,TP,POLINESSO,il duca,True,DIRECT,il duca,1.0
+5,53,TP,ARIODANTE,fratel,True,DIRECT,fratel,1.0
+5,53,TP,LURCANIO,Lurcanio,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+5,54,TP,ARIODANTE,tu,True,DIRECT,tu,1.0
+5,54,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,55,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,55,TP,LURCANIO,fratel,True,DIRECT,fratel,1.0
+5,56,TP,ARIODANTE,lui,True,DIRECT,lui,1.0
+5,56,TP,POLINESSO,il duca,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+5,56,TP,LURCANIO,il fratello,True,DIRECT,il fratello,1.0
+5,57,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,57,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,58,TP,ARIODANTE,Ariodante,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+5,58,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,59,TP,ARIODANTE,lo,True,DIRECT,lo,1.0
+5,59,TP,GINEVRA,ti,True,DIRECT,ti,1.0
+5,60,TP,GINEVRA,Ginevra,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+5,60,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+5,61,TP,ARIODANTE,costui,True,DIRECT,costui,1.0
+5,61,TP,LURCANIO,il suo fratel,True,DIRECT,il suo fratel,1.0
+5,62,TP,LURCANIO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,62,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,62,TP,ARIODANTE,fratel,True,DIRECT,fratel,1.0
+5,63,TP,LURCANIO,se ne venne,True,DIRECT,se ne venne,1.0
+5,63,TP,ARIODANTE,mio fratel,True,DIRECT,mio fratel,1.0
+5,63,TP,GINEVRA,la figlia tua,True,DIRECT,la figlia tua,1.0
+5,64,TP,ARIODANTE,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,64,TP,GINEVRA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+5,65,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,65,FP,ARIODANTE,Ariodante,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+5,65,TP,LURCANIO,Lurcanio,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+5,65,UNKNOWN,UNKNOWN_CHARACTER,un drudo suo,True,DIRECT,un drudo suo,1.0
+5,66,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,66,TP,GINEVRA,la figlia,True,DIRECT,la figlia,1.0
+5,68,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,68,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,69,TP,ZERBINO,Zerbino,True,DIRECT,Zerbino,1.0
+5,69,TP,GINEVRA,lei,True,DIRECT,lei,1.0
+5,70,TP,GINEVRA,sua figlia,True,DIRECT,sua figlia,1.0
+5,71,TP,POLINESSO,Polinesso,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+5,72,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,73,TP,POLINESSO,"questo ingrato, perfido e crudele",True,DIRECT,"questo ingrato, perfido e crudele",1.0
+5,73,FP,LURCANIO,io,True,DIRECT,io,1.0
+5,73,FP,RE,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.588
+5,74,TP,DALINDA,Dalinda,True,DIRECT,Dalinda,1.0
+5,74,FP,PALADINO,al paladino,True,DIRECT,al paladino,1.0
+5,75,TP,RINALDO,A cui,True,DIRECT,A cui,1.0
+5,75,TP,GINEVRA,Ginevra bella,True,DIRECT,Ginevra bella,1.0
+5,76,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,76,FP,RE,il re,True,DIRECT,il re,1.0
+5,76,TP,GINEVRA,la figlia,True,DIRECT,la figlia,1.0
+5,77,FP,CAVALLIER_ISTRANO,un cavallier istrano,True,DIRECT,un cavallier istrano,1.0
+5,77,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,78,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,78,TP,DALINDA,Dalinda,True,DIRECT,Dalinda,1.0
+5,79,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,79,FP,CAVALLIER_ISTRANO,un cavallier istrano,True,DIRECT,un cavallier istrano,1.0
+5,79,TP,RINALDO,al signor di Montealbano,True,DIRECT,al signor di Montealbano,1.0
+5,80,FP,RINALDO,Rinaldo,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+5,80,TP,DALINDA,la donzella,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,80,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+5,80,FP,CAVALLIER_ISTRANO,l'altro,True,DIRECT,l'altro,1.0
+5,80,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,81,FP,DUCA_D_ALBANIA,duca d'Albania,True,DIRECT,duca d'Albania,1.0
+5,81,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,82,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,82,FP,BAIARDO,Baiardo,True,DIRECT,Baiardo,1.0
+5,82,FP,RE,re,True,DIRECT,re,1.0
+5,83,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,83,FP,RE,re,True,DIRECT,re,1.0
+5,83,FP,LURCANIO,questi dua,True,DIRECT,questi dua,1.0
+5,83,FP,CAVALIERE_SCONOSCIUTO,questi dua,True,DIRECT,questi dua,1.0
+5,84,FP,RE,re,False,FAILED,NOT_FOUND_IN_TEXT,0.333
+5,84,TP,GINEVRA,tanta beltade,True,DIRECT,tanta beltade,1.0
+5,85,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,85,FP,RE,re,True,DIRECT,re,1.0
+5,85,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,85,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,86,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,86,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,87,FP,RE,re,True,DIRECT,re,1.0
+5,87,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,87,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,88,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+5,88,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,89,TP,POLINESSO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+5,89,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,89,TP,POLINESSO,quello,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+5,89,TP,RINALDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+5,89,TP,POLINESSO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+5,89,FP,RE,il re,True,DIRECT,il re,1.0
+5,89,FP,CORTE,la corte,True,DIRECT,la corte,1.0
+5,90,TP,POLINESSO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+5,90,FP,RE,il re,True,DIRECT,il re,1.0
+5,90,TP,GINEVRA,la figliuola,True,DIRECT,la figliuola,1.0
+5,90,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+5,91,FP,RE,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+5,91,FP,POLINESSO,l'ebbe,True,DIRECT,l'ebbe,1.0
+5,91,FP,DIO,Dio,True,DIRECT,Dio,1.0
+5,91,TP,RINALDO,quell'altro cavallier,True,DIRECT,quell'altro cavallier,1.0
+5,91,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+5,92,FP,RE,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+5,92,FP,RINALDO,quell'altro cavallier,False,FAILED,NOT_FOUND_IN_TEXT,0.595
+6,2,TP,POLINESSO,il miser Polinesso,True,DIRECT,il miser Polinesso,1.0
+6,2,TP,DALINDA,Dalinda,True,DIRECT,Dalinda,1.0
+6,3,FP,POLINESSO,e perdé amici a un tempo e vita e stato,True,DIRECT,e perdé amici a un tempo e vita e stato,1.0
+6,3,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+6,4,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+6,4,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+6,4,FP,RE,il re,True,DIRECT,il re,1.0
+6,4,FP,CORTE,la corte,True,DIRECT,la corte,1.0
+6,4,FP,POPUL_TUTTO_QUANTO,il popul tutto quanto,True,DIRECT,il popul tutto quanto,1.0
+6,5,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+6,6,TP,ARIODANTE,Ariodante,False,FAILED,NOT_FOUND_IN_TEXT,0.48
+6,6,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+6,7,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+6,7,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+6,8,TP,ARIODANTE,Contra il fratel,True,DIRECT,Contra il fratel,1.0
+6,8,TP,GINEVRA,Ginevra,True,DIRECT,Ginevra,1.0
+6,8,TP,LURCANIO,Lurcanio,True,DIRECT,Lurcanio,1.0
+6,9,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+6,9,TP,LURCANIO,fratello,True,DIRECT,fratello,1.0
+6,10,TP,GINEVRA,costei,True,DIRECT,costei,1.0
+6,10,TP,ARIODANTE,io,True,DIRECT,io,1.0
+6,11,TP,ARIODANTE,io,True,DIRECT,io,1.0
+6,11,TP,GINEVRA,donna,True,DIRECT,donna,1.0
+6,11,TP,POLINESSO,Polinesso,True,DIRECT,Polinesso,1.0
+6,12,TP,ARIODANTE,io,True,DIRECT,io,1.0
+6,12,TP,LURCANIO,fratello,True,DIRECT,fratello,1.0
+6,13,TP,ARIODANTE,s'appresentò,True,DIRECT,s'appresentò,1.0
+6,13,TP,LURCANIO,fratello,True,DIRECT,fratello,1.0
+6,14,TP,ARIODANTE,Ariodante,True,DIRECT,Ariodante,1.0
+6,14,FP,RE,re,True,DIRECT,re,1.0
+6,14,TP,GINEVRA,figliuola,True,DIRECT,figliuola,1.0
+6,14,TP,LURCANIO,fratel proprio,True,DIRECT,fratel proprio,1.0
+6,15,FP,RE,re,True,DIRECT,re,1.0
+6,15,TP,GINEVRA,bella figliuola,True,DIRECT,bella figliuola,1.0
+6,15,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+6,15,TP,ARIODANTE,consorte,True,DIRECT,consorte,1.0
+6,16,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+6,16,TP,DALINDA,Dalinda,True,DIRECT,Dalinda,1.0
+6,16,FP,GINEVRA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.6
+6,16,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+6,17,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,19,FP,ARETUSA,Aretusa,True,DIRECT,Aretusa,1.0
+6,20,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,23,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,24,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+6,25,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+6,26,FP,RUGGIERO,il destrier ch'avea lasciato,True,DIRECT,il destrier ch'avea lasciato,1.0
+6,28,UNKNOWN,UNKNOWN_CHARACTER,quel mirto,False,FAILED,NOT_FOUND_IN_TEXT,0.6
+6,29,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+6,30,TP,RUGGIERO,io,True,DIRECT,io,1.0
+6,30,UNKNOWN,UNKNOWN_CHARACTER,"spirto umano, o boschereccia dea",False,FAILED,NOT_FOUND_IN_TEXT,0.464
+6,31,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+6,31,UNKNOWN,UNKNOWN_CHARACTER,quella bella donna,True,DIRECT,quella bella donna,1.0
+6,32,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+6,32,UNKNOWN,UNKNOWN_CHARACTER,quel mirto,False,FAILED,NOT_FOUND_IN_TEXT,0.72
+6,33,TP,ASTOLFO,Il nome mio fu Astolfo,True,DIRECT,Il nome mio fu Astolfo,1.0
+6,33,TP,ORLANDO,d'Orlando,True,DIRECT,d'Orlando,1.0
+6,33,TP,RINALDO,di Rinaldo,True,DIRECT,di Rinaldo,1.0
+6,33,TP,OTON,dopo il mio padre Oton,True,DIRECT,dopo il mio padre Oton,1.0
+6,34,TP,ASTOLFO,Ritornando io,True,DIRECT,Ritornando io,1.0
+6,34,TP,RINALDO,Rinaldo et alcun'altri insieme,True,DIRECT,Rinaldo et alcun'altri insieme,1.0
+6,35,TP,ALCINA,de la possente Alcina,True,DIRECT,de la possente Alcina,1.0
+6,35,TP,ALCINA,Trovammo lei ch'uscita era di quello,True,DIRECT,Trovammo lei ch'uscita era di quello,1.0
+6,38,TP,ALCINA,Alcina i pesci uscir facea de l'acque,True,DIRECT,Alcina i pesci uscir facea de l'acque,1.0
+6,38,TP,MORGANA,Con la fata Morgana Alcina nacque,True,DIRECT,Con la fata Morgana Alcina nacque,1.0
+6,38,TP,ALCINA,Guardommi Alcina,True,DIRECT,Guardommi Alcina,1.0
+6,39,TP,ALCINA,Ci venne incontra con allegra faccia,True,DIRECT,Ci venne incontra con allegra faccia,1.0
+6,40,TP,ASTOLFO,Io che sempre fui troppo,True,DIRECT,Io che sempre fui troppo,1.0
+6,41,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+6,41,TP,DUDON,Dudon,True,DIRECT,Dudon,1.0
+6,41,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,41,TP,ASTOLFO,io,True,DIRECT,io,1.0
+6,42,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+6,42,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,42,TP,ASTOLFO,io,True,DIRECT,io,1.0
+6,43,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,43,TP,LOGISTILLA,Logistilla,False,FAILED,NOT_FOUND_IN_TEXT,0.522
+6,43,TP,MORGANA,Morgana,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+6,44,TP,ALCINA,queste due,True,DIRECT,queste due,1.0
+6,44,TP,MORGANA,queste due,True,DIRECT,queste due,1.0
+6,44,TP,LOGISTILLA,quella,True,DIRECT,quella,1.0
+6,45,TP,LOGISTILLA,"colei, che Logistilla è nominata",True,DIRECT,"colei, che Logistilla è nominata",1.0
+6,45,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,45,TP,MORGANA,Morgana,True,DIRECT,Morgana,1.0
+6,46,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,46,TP,LOGISTILLA,colei,True,DIRECT,colei,1.0
+6,46,TP,ASTOLFO,io,True,DIRECT,io,1.0
+6,47,TP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+6,47,TP,ASTOLFO,io,True,DIRECT,io,1.0
+6,48,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,48,TP,ASTOLFO,io,True,DIRECT,io,1.0
+6,49,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,50,TP,ALCINA,fata,True,DIRECT,fata,1.0
+6,51,TP,ALCINA,quella fata altiera,True,DIRECT,quella fata altiera,1.0
+6,52,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,53,FP,ALCINA,sua,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+6,54,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,54,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+6,55,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+6,55,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,56,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,56,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,57,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+6,57,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,58,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.455
+6,58,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+6,59,FP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+6,60,TP,RUGGIERO,guerrier forte,True,DIRECT,guerrier forte,1.0
+6,61,UNKNOWN,UNKNOWN_CHARACTER,alcun,True,DIRECT,alcun,1.0
+6,61,UNKNOWN,UNKNOWN_CHARACTER,altri,True,DIRECT,altri,1.0
+6,62,UNKNOWN,UNKNOWN_CHARACTER,chi,True,DIRECT,chi,1.0
+6,63,UNKNOWN,UNKNOWN_CHARACTER,capitano,True,DIRECT,capitano,1.0
+6,64,TP,RUGGIERO,cavallier,True,DIRECT,cavallier,1.0
+6,65,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,66,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+6,67,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.364
+6,67,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+6,68,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+6,69,UNKNOWN,UNKNOWN_CHARACTER,L'una,True,DIRECT,L'una,1.0
+6,69,UNKNOWN,UNKNOWN_CHARACTER,l'altra,True,DIRECT,l'altra,1.0
+6,70,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+6,70,UNKNOWN,UNKNOWN_CHARACTER,quelle,True,DIRECT,quelle,1.0
+6,72,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,76,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,76,FP,MAURO,vecchio Mauro,True,DIRECT,vecchio Mauro,1.0
+6,77,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,78,TP,ERIFILLA,Erifilla,True,DIRECT,Erifilla,1.0
+6,79,TP,ERIFILLA,ella,True,DIRECT,ella,1.0
+6,80,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,81,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+6,81,TP,ERIFILLA,la donna altiera,True,DIRECT,la donna altiera,1.0
+7,2,FP,RUGGIERO,voi,True,DIRECT,voi,1.0
+7,2,TP,ERIFILLA,Erifilla,True,DIRECT,Erifilla,1.0
+7,3,TP,ERIFILLA,Quell',True,DIRECT,Quell',1.0
+7,4,TP,ERIFILLA,Lei,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+7,5,TP,RUGGIERO,il cavalliero,True,FUZZY,"al cavalliero, di",0.8
+7,5,TP,ERIFILLA,Ella,True,DIRECT,Ella,1.0
+7,6,TP,ERIFILLA,la gigantessa,True,DIRECT,la gigantessa,1.0
+7,6,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,7,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,7,TP,ERIFILLA,Erifilla,True,DIRECT,Erifilla,1.0
+7,7,UNKNOWN,UNKNOWN_CHARACTER,le donne,True,DIRECT,le donne,1.0
+7,9,TP,ALCINA,La bella Alcina,True,DIRECT,La bella Alcina,1.0
+7,9,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,10,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,11,FP,ALCINA,Di persona era tanto ben formata,True,DIRECT,Di persona era tanto ben formata,1.0
+7,12,FP,ALCINA,Sotto due negri e sottilissimi archi,True,DIRECT,Sotto due negri e sottilissimi archi,1.0
+7,13,FP,ALCINA,"Sotto quel sta, quasi fra due vallette",True,DIRECT,"Sotto quel sta, quasi fra due vallette",1.0
+7,14,FP,ALCINA,Bianca nieve è il bel collo,True,DIRECT,Bianca nieve è il bel collo,1.0
+7,15,FP,ALCINA,Mostran le braccia sua misura giusta,True,DIRECT,Mostran le braccia sua misura giusta,1.0
+7,16,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,16,TP,ALCINA,Quel che di lei già avea dal mirto inteso,True,DIRECT,Quel che di lei già avea dal mirto inteso,1.0
+7,17,FP,RUGGIERO,costei,True,DIRECT,costei,1.0
+7,17,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+7,17,TP,ALCINA,costei,True,DIRECT,costei,1.0
+7,18,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,18,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,20,TP,ALCINA,l'amorosa fata,True,DIRECT,l'amorosa fata,1.0
+7,20,TP,RUGGIERO,paladino,True,DIRECT,paladino,1.0
+7,21,TP,RUGGIERO,lor,True,DIRECT,lor,1.0
+7,21,TP,ALCINA,lor,True,DIRECT,lor,1.0
+7,22,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,23,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,23,TP,ALCINA,la bella donna,True,DIRECT,la bella donna,1.0
+7,24,TP,RUGGIERO,egli,True,DIRECT,egli,1.0
+7,24,TP,ALCINA,ella,True,DIRECT,ella,1.0
+7,25,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+7,25,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,26,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,26,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,27,TP,RUGGIERO,successor d'Astolfo,True,DIRECT,successor d'Astolfo,1.0
+7,27,TP,ALCINA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+7,28,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,28,TP,ALCINA,lei,True,DIRECT,lei,1.0
+7,29,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+7,29,TP,ALCINA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+7,30,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,30,TP,ALCINA,l'innamorata Alcina,True,DIRECT,l'innamorata Alcina,1.0
+7,31,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+7,31,FP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,32,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+7,32,FP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+7,33,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,33,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+7,33,TP,AGRAMANTE,Agramante,True,DIRECT,Agramante,1.0
+7,33,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+7,34,TP,BRADAMANTE,costei,True,DIRECT,costei,1.0
+7,34,TP,RUGGIERO,suo Ruggier,True,DIRECT,suo Ruggier,1.0
+7,35,TP,BRADAMANTE,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+7,36,TP,RUGGIERO,sì grande uom,True,DIRECT,sì grande uom,1.0
+7,36,TP,BRADAMANTE,meschina,True,DIRECT,meschina,1.0
+7,37,TP,BRADAMANTE,Pensò al fin,True,DIRECT,Pensò al fin,1.0
+7,37,TP,MERLINO,Merlin profeta,True,DIRECT,Merlin profeta,1.0
+7,37,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,38,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+7,38,TP,MERLINO,Merlino,True,DIRECT,Merlino,1.0
+7,38,FP,MAGA,quella maga,True,DIRECT,quella maga,1.0
+7,39,FP,MAGA,quella benigna e saggia incantatrice,True,DIRECT,quella benigna e saggia incantatrice,1.0
+7,39,TP,BRADAMANTE,costei,True,DIRECT,costei,1.0
+7,39,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,40,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+7,42,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,42,FP,MAGA,quella gentil maga,True,DIRECT,quella gentil maga,1.0
+7,43,FP,MAGA,Ella,True,DIRECT,Ella,1.0
+7,43,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,44,TP,RUGGIERO,L'avea,True,DIRECT,L'avea,1.0
+7,44,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,44,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,45,TP,BRADAMANTE,colei,True,DIRECT,colei,1.0
+7,45,FP,MAGA,la sua maga,True,DIRECT,la sua maga,1.0
+7,45,TP,RUGGIERO,il suo Ruggiero,True,DIRECT,il suo Ruggiero,1.0
+7,46,TP,BRADAMANTE,La giovane,True,DIRECT,La giovane,1.0
+7,46,TP,RUGGIERO,il suo amante,True,FUZZY,'l suo amante e,0.857
+7,46,FP,MAGA,la benigna maga,True,DIRECT,la benigna maga,1.0
+7,47,FP,MAGA,io,True,DIRECT,io,1.0
+7,47,TP,BRADAMANTE,te,True,DIRECT,te,1.0
+7,47,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,47,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,48,FP,MAGA,io,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+7,48,TP,RUGGIERO,il caro amante,True,DIRECT,il caro amante,1.0
+7,48,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+7,49,TP,BRADAMANTE,lei,True,DIRECT,lei,1.0
+7,49,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,49,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+7,49,FP,MAGA,l'incantatrice,True,DIRECT,l'incantatrice,1.0
+7,50,TP,ALCHINO,Alchino,True,DIRECT,Alchino,1.0
+7,50,FP,FARFARELLO,Farfarello,True,DIRECT,Farfarello,1.0
+7,50,FP,MAGA,scinta e scalza,True,DIRECT,scinta e scalza,1.0
+7,50,FP,MAGA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,51,FP,MAGA,Quivi,True,DIRECT,Quivi,1.0
+7,51,FP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,52,FP,MAGA,lo,True,DIRECT,lo,1.0
+7,52,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+7,52,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,52,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,53,TP,RUGGIERO,Soletto,True,DIRECT,Soletto,1.0
+7,53,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,54,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+7,55,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,56,FP,MAGA,colei,True,DIRECT,colei,1.0
+7,56,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+7,56,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,57,TP,RUGGIERO,ti,True,DIRECT,ti,1.0
+7,57,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,58,TP,RUGGIERO,te,True,DIRECT,te,1.0
+7,59,TP,RUGGIERO,tu,True,DIRECT,tu,1.0
+7,59,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,60,TP,RUGGIERO,ti,True,DIRECT,ti,1.0
+7,61,TP,RUGGIERO,te,True,DIRECT,te,1.0
+7,62,TP,RUGGIERO,ti,True,DIRECT,ti,1.0
+7,62,FP,IPPOLITO,Ippolito,True,DIRECT,Ippolito,1.0
+7,62,FP,FRATELLO_DI_IPPOLITO,il fratel,True,DIRECT,il fratel,1.0
+7,63,TP,RUGGIERO,ti,True,DIRECT,ti,1.0
+7,63,FP,IPPOLITO,questi dui,True,DIRECT,questi dui,1.0
+7,63,FP,FRATELLO_DI_IPPOLITO,questi dui,True,DIRECT,questi dui,1.0
+7,64,TP,RUGGIERO,t'hai,True,DIRECT,t'hai,1.0
+7,64,TP,ALCINA,costei,True,DIRECT,costei,1.0
+7,64,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,65,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,65,FP,ALCINA,la maga,True,DIRECT,la maga,1.0
+7,66,FP,ALCINA,la maga,True,DIRECT,la maga,1.0
+7,66,TP,MELISSA,costei Melissa,True,DIRECT,costei Melissa,1.0
+7,66,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,67,TP,BRADAMANTE,"colei, che d'amor piena",True,DIRECT,"colei, che d'amor piena",1.0
+7,67,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.364
+7,67,FP,ALCINA,quella catena,True,DIRECT,quella catena,1.0
+7,67,TP,ATLANTE,d'Atlante di Carena,True,DIRECT,d'Atlante di Carena,1.0
+7,67,FP,MELISSA,costei,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,68,TP,BRADAMANTE,Quella donna gentil,True,DIRECT,Quella donna gentil,1.0
+7,68,TP,RUGGIERO,tuo,True,DIRECT,tuo,1.0
+7,68,FP,MELISSA,costei,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+7,69,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+7,69,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,69,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,70,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+7,70,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,70,FP,MELISSA,costei,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+7,71,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+7,71,FP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+7,72,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+7,72,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+7,72,TP,ALCINA,la fata,True,DIRECT,la fata,1.0
+7,73,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,73,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+7,74,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,74,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+7,75,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+7,75,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,75,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,76,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+7,77,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+7,77,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+7,78,TP,MELISSA,Melissa,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,78,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,78,FP,RABICAN,Rabican,True,DIRECT,Rabican,1.0
+7,79,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+7,79,TP,RUGGIERO,Ruggiero,True,FUZZY,ruggier come,0.8
+7,79,TP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+7,80,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.778
+7,80,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+7,80,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+8,2,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+8,3,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,3,TP,ALCINA,fata,True,DIRECT,fata,1.0
+8,4,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,5,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+8,6,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+8,7,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,8,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+8,9,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+8,9,UNKNOWN,UNKNOWN_CHARACTER,quel villan,True,DIRECT,quel villan,1.0
+8,10,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+8,10,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+8,11,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,12,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+8,12,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,13,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+8,13,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,14,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+8,14,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+8,15,FP,MELISSA,Melissa,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+8,15,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,16,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+8,16,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,16,FP,DUCA_DEGL_INGLESI,duca degl'Inglesi,True,DIRECT,duca degl'Inglesi,1.0
+8,17,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,17,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+8,17,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+8,17,TP,ARGALIA,Argalia,True,DIRECT,Argalia,1.0
+8,18,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+8,18,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+8,18,FP,DUCA_DEGL_INGLESI,duca,True,DIRECT,duca,1.0
+8,18,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+8,18,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+8,18,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,19,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+8,21,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+8,22,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,22,FP,RE_DI_SCOZIA,re,True,DIRECT,re,1.0
+8,22,FP,FIGLIOLA_DEL_RE_DI_SCOZIA,figliola,True,DIRECT,figliola,1.0
+8,22,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,23,FP,RE_DI_SCOZIA,re,True,DIRECT,re,1.0
+8,23,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,24,FP,RE_DI_SCOZIA,re,True,DIRECT,re,1.0
+8,24,FP,FIGLIOLA_DEL_RE_DI_SCOZIA,figlio,True,DIRECT,figlio,1.0
+8,25,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,25,FP,RE_SCOZZESE,re,True,DIRECT,re,1.0
+8,26,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,27,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,27,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,27,TP,RE_OTONE,re Otone,True,DIRECT,re Otone,1.0
+8,27,FP,PRINCIPE_DI_VALLIA,principe di Vallia,True,DIRECT,principe di Vallia,1.0
+8,28,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,28,TP,AMON,Amon,True,DIRECT,Amon,1.0
+8,28,FP,PRINCIPE_DI_VALLIA,principe,True,DIRECT,principe,1.0
+8,29,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,29,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+8,29,FP,EREMITA,eremita,True,DIRECT,eremita,1.0
+8,30,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+8,30,TP,RINALDO,Rinaldo,True,DIRECT,Rinaldo,1.0
+8,30,FP,EREMITA,l'eremita,True,DIRECT,l'eremita,1.0
+8,31,FP,EREMITA,il frate,False,FAILED,NOT_FOUND_IN_TEXT,0.476
+8,31,TP,ANGELICA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+8,32,FP,EREMITA,il frate,True,DIRECT,il frate,1.0
+8,32,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+8,33,FP,EREMITA,l'eremita,True,DIRECT,l'eremita,1.0
+8,33,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+8,34,FP,EREMITA,l'eremita,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+8,34,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+8,35,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+8,35,FP,EREMITA,il demonio,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+8,36,TP,ANGELICA,Ella,True,DIRECT,Ella,1.0
+8,37,TP,ANGELICA,Ella,True,DIRECT,Ella,1.0
+8,38,TP,ANGELICA,chiunque,True,DIRECT,chiunque,1.0
+8,39,TP,ANGELICA,Stupida e fissa,True,DIRECT,Stupida e fissa,1.0
+8,40,TP,ANGELICA,Dicea,True,DIRECT,Dicea,1.0
+8,41,TP,ANGELICA,io,True,DIRECT,io,1.0
+8,42,TP,ANGELICA,io,True,DIRECT,io,1.0
+8,42,TP,ARGALIA,Argalia,True,DIRECT,Argalia,1.0
+8,43,TP,AGRICANE,Agricane,True,DIRECT,Agricane,1.0
+8,43,TP,GALAFRONE,Galafrone,True,DIRECT,Galafrone,1.0
+8,43,TP,ANGELICA,io,True,DIRECT,io,1.0
+8,44,TP,ANGELICA,io,True,DIRECT,io,1.0
+8,45,FP,EREMITA,l'eremita,True,DIRECT,l'eremita,1.0
+8,45,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+8,46,FP,EREMITA,padre,True,DIRECT,padre,1.0
+8,46,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+8,47,FP,EREMITA,l'eremita,True,DIRECT,l'eremita,1.0
+8,47,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+8,48,FP,EREMITA,egli,True,DIRECT,egli,1.0
+8,48,TP,ANGELICA,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+8,49,FP,EREMITA,Egli,True,DIRECT,Egli,1.0
+8,49,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+8,50,FP,EREMITA,Egli,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+8,50,TP,ANGELICA,donna,True,DIRECT,donna,1.0
+8,51,UNKNOWN,UNKNOWN_CHARACTER,Proteo,True,DIRECT,Proteo,1.0
+8,52,UNKNOWN,UNKNOWN_CHARACTER,re,True,DIRECT,re,1.0
+8,52,UNKNOWN,UNKNOWN_CHARACTER,figlia,True,DIRECT,figlia,1.0
+8,52,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+8,53,UNKNOWN,UNKNOWN_CHARACTER,padre,True,DIRECT,padre,1.0
+8,53,UNKNOWN,UNKNOWN_CHARACTER,figlia,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+8,54,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+8,55,UNKNOWN,UNKNOWN_CHARACTER,persone,True,DIRECT,persone,1.0
+8,56,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+8,56,UNKNOWN,UNKNOWN_CHARACTER,donzella,True,DIRECT,donzella,1.0
+8,57,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+8,58,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+8,61,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+8,62,FP,FORTUNA,Fortuna,True,DIRECT,Fortuna,1.0
+8,62,TP,AGRICANE,re Agricane,True,DIRECT,re Agricane,1.0
+8,63,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+8,63,FP,ANGLANTE,signor d'Anglante,True,DIRECT,signor d'Anglante,1.0
+8,64,TP,ANGELICA,bella donna,True,DIRECT,bella donna,1.0
+8,64,UNKNOWN,UNKNOWN_CHARACTER,frate incantator,True,DIRECT,frate incantator,1.0
+8,65,TP,ANGELICA,lei,True,DIRECT,lei,1.0
+8,66,FP,ANGELICA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.6
+8,67,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+8,68,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,68,TP,ANGELICA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+8,68,UNKNOWN,UNKNOWN_CHARACTER,quel vecchio astuto,True,DIRECT,quel vecchio astuto,1.0
+8,68,UNKNOWN,UNKNOWN_CHARACTER,li dui,True,DIRECT,li dui,1.0
+8,69,FP,PARIGI,Parigi,True,DIRECT,Parigi,1.0
+8,69,TP,TROIANO,figliuol del re Troiano,True,DIRECT,figliuol del re Troiano,1.0
+8,69,FP,CARLO,suo nimico,True,DIRECT,suo nimico,1.0
+8,70,FP,DIO,Dio,True,DIRECT,Dio,1.0
+8,70,TP,CARLO,vecchio Carlo,True,DIRECT,vecchio Carlo,1.0
+8,71,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,72,TP,ANGELICA,La donna sua,True,DIRECT,La donna sua,1.0
+8,72,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+8,72,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,73,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,73,TP,NAMO,Namo,True,DIRECT,Namo,1.0
+8,74,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,74,TP,ORLANDO,io,True,DIRECT,io,1.0
+8,75,TP,ORLANDO,io,True,DIRECT,io,1.0
+8,75,TP,NAMO,Namo,True,DIRECT,Namo,1.0
+8,76,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+8,77,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,78,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,79,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,80,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+8,80,FP,AMOR,Amor,True,DIRECT,Amor,1.0
+8,82,TP,ORLANDO,l'infelice,True,DIRECT,l'infelice,1.0
+8,82,UNKNOWN,UNKNOWN_CHARACTER,la donna sua,True,DIRECT,la donna sua,1.0
+8,83,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+8,83,UNKNOWN,UNKNOWN_CHARACTER,la donna sua,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+8,84,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.364
+8,84,FP,BRIGLIADORO,Brigliadoro,True,DIRECT,Brigliadoro,1.0
+8,85,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+8,86,TP,ORLANDO,il paladin,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+8,86,TP,CARLO,il re,True,DIRECT,il re,1.0
+8,86,TP,BRANDIMARTE,Brandimarte,True,DIRECT,Brandimarte,1.0
+8,87,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+8,87,TP,ORLANDO,suo nipote,True,DIRECT,suo nipote,1.0
+8,88,TP,BRANDIMARTE,Brandimarte,True,DIRECT,Brandimarte,1.0
+8,88,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.308
+8,88,TP,FIORDILIGI,Fiordiligi,True,DIRECT,Fiordiligi,1.0
+8,89,UNKNOWN,UNKNOWN_CHARACTER,questa una donna,True,DIRECT,questa una donna,1.0
+8,89,FP,ORLANDO,lui,True,DIRECT,lui,1.0
+8,90,UNKNOWN,UNKNOWN_CHARACTER,ella,True,DIRECT,ella,1.0
+8,90,TP,ORLANDO,lui,True,DIRECT,lui,1.0
+8,91,TP,ORLANDO,il conte,True,DIRECT,il conte,1.0
+8,91,UNKNOWN,UNKNOWN_CHARACTER,un capitan,True,DIRECT,un capitan,1.0
+9,1,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,2,TP,ORLANDO,l'escuso io pur troppo,True,DIRECT,l'escuso io pur troppo,1.0
+9,2,TP,ORLANDO,Quel se ne va tutto vestito a negro,True,DIRECT,Quel se ne va tutto vestito a negro,1.0
+9,3,TP,ORLANDO,il conte,True,DIRECT,il conte,1.0
+9,4,TP,ORLANDO,il generoso Orlando,True,DIRECT,il generoso Orlando,1.0
+9,4,UNKNOWN,UNKNOWN_CHARACTER,la sua donna,True,DIRECT,la sua donna,1.0
+9,5,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+9,6,FP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.625
+9,7,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,8,FP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.588
+9,9,TP,ORLANDO,il paladin,True,DIRECT,il paladin,1.0
+9,9,UNKNOWN,UNKNOWN_CHARACTER,una donzella,True,DIRECT,una donzella,1.0
+9,10,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,10,UNKNOWN,UNKNOWN_CHARACTER,lei,True,DIRECT,lei,1.0
+9,11,TP,ORLANDO,cavallier,True,DIRECT,cavallier,1.0
+9,11,FP,RE_D_IBERNIA,re d'Ibernia,True,DIRECT,re d'Ibernia,1.0
+9,12,UNKNOWN,UNKNOWN_CHARACTER,un animal vorace,True,DIRECT,un animal vorace,1.0
+9,13,TP,ORLANDO,voi,True,DIRECT,voi,1.0
+9,14,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,14,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+9,15,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+9,16,TP,ORLANDO,sé,True,DIRECT,sé,1.0
+9,17,FP,ORLANDO,il legno,True,DIRECT,il legno,1.0
+9,17,UNKNOWN,UNKNOWN_CHARACTER,il buon nochier,True,FUZZY,mar dal buon nochier,0.8
+9,18,TP,ORLANDO,il conte,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+9,18,UNKNOWN,UNKNOWN_CHARACTER,un vecchio,True,DIRECT,un vecchio,1.0
+9,19,TP,ORLANDO,lui,True,DIRECT,lui,1.0
+9,19,UNKNOWN,UNKNOWN_CHARACTER,una donzella,True,DIRECT,una donzella,1.0
+9,20,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,20,UNKNOWN,UNKNOWN_CHARACTER,il vecchio,True,DIRECT,il vecchio,1.0
+9,21,TP,ORLANDO,il paladin,True,DIRECT,il paladin,1.0
+9,21,UNKNOWN,UNKNOWN_CHARACTER,una donna,True,DIRECT,una donna,1.0
+9,22,UNKNOWN,UNKNOWN_CHARACTER,figliuola,True,DIRECT,figliuola,1.0
+9,22,FP,CONTE_D_OLANDA,il conte d'Olanda,True,FUZZY,"fui del conte d'olanda,",0.85
+9,23,FP,DUCA_DI_SELANDIA,Duca di Selandia,True,FUZZY,"duca era di selandia,",0.865
+9,24,FP,DUCA_DI_SELANDIA,egli,True,DIRECT,egli,1.0
+9,24,UNKNOWN,UNKNOWN_CHARACTER,io,True,DIRECT,io,1.0
+9,25,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,25,FP,RE_DI_FRISA,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,25,TP,ARBANTE,Arbante,True,DIRECT,Arbante,1.0
+9,26,FP,RE_DI_FRISA,re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.581
+9,26,FP,CONTE_D_OLANDA,io,True,DIRECT,io,1.0
+9,26,FP,CONTE_D_OLANDA,mio padre,True,DIRECT,mio padre,1.0
+9,27,FP,CONTE_D_OLANDA,io,True,DIRECT,io,1.0
+9,27,FP,CONTE_D_OLANDA,mio padre,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+9,27,FP,RE_DI_FRISA,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,28,FP,RE_DI_FRISA,Re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.519
+9,29,FP,RE_DI_FRISA,Re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,30,FP,RE_DI_FRISA,Re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,30,FP,FRATELLO_DELLA_CONTESSA_D_OLANDA,fratelli,True,DIRECT,fratelli,1.0
+9,31,FP,CONTE_D_OLANDA,padre,True,DIRECT,padre,1.0
+9,31,FP,RE_DI_FRISA,traditor,True,DIRECT,traditor,1.0
+9,32,FP,CONTE_D_OLANDA,io,True,DIRECT,io,1.0
+9,32,FP,RE_DI_FRISA,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,32,TP,ARBANTE,figliuolo Arbante,True,DIRECT,figliuolo Arbante,1.0
+9,33,UNKNOWN,UNKNOWN_CHARACTER,lui,True,DIRECT,lui,1.0
+9,33,FP,ARBANTE,Arbante,False,FAILED,NOT_FOUND_IN_TEXT,0.615
+9,33,TP,BIRENO,Spagna,True,DIRECT,Spagna,1.0
+9,34,UNKNOWN,UNKNOWN_CHARACTER,colui,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+9,35,FP,FRISONE,Frisone,True,DIRECT,Frisone,1.0
+9,35,TP,ARBANTE,Arbante,True,DIRECT,Arbante,1.0
+9,36,FP,FRISONE,quel,False,FAILED,NOT_FOUND_IN_TEXT,0.364
+9,36,FP,ARBANTE,Arbante,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+9,37,UNKNOWN,UNKNOWN_CHARACTER,mio padre,True,DIRECT,mio padre,1.0
+9,38,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,39,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,39,FP,RE_DI_FRISA,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,40,FP,RE_FRISONE,re frisone,True,DIRECT,re frisone,1.0
+9,40,TP,BIRENO,duca,True,DIRECT,duca,1.0
+9,40,TP,ARBANTE,giovene,True,DIRECT,giovene,1.0
+9,41,UNKNOWN,UNKNOWN_CHARACTER,quel mio fedele,True,DIRECT,quel mio fedele,1.0
+9,41,TP,ARBANTE,lo sposo,True,DIRECT,lo sposo,1.0
+9,42,TP,CIMOSCO,re Cimosco,True,DIRECT,re Cimosco,1.0
+9,42,TP,CIMOSCO,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,43,UNKNOWN,UNKNOWN_CHARACTER,il mio compagno,True,DIRECT,il mio compagno,1.0
+9,43,UNKNOWN,UNKNOWN_CHARACTER,suo fratello,True,DIRECT,suo fratello,1.0
+9,44,TP,CIMOSCO,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,44,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,45,TP,CIMOSCO,egli,True,DIRECT,egli,1.0
+9,46,TP,CIMOSCO,egli,True,FUZZY,e gli,0.889
+9,46,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,47,TP,CIMOSCO,egli,True,DIRECT,egli,1.0
+9,48,FP,BIRENO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+9,49,UNKNOWN,UNKNOWN_CHARACTER,il mio caro consorte,True,FUZZY,schivi al mio caro consorte.,0.833
+9,50,UNKNOWN,UNKNOWN_CHARACTER,Mio padre,True,DIRECT,Mio padre,1.0
+9,50,UNKNOWN,UNKNOWN_CHARACTER,i miei fratelli,True,FUZZY,e' miei fratelli mi,0.824
+9,50,TP,BIRENO,Bireno,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+9,51,UNKNOWN,UNKNOWN_CHARACTER,sì crudel nimico,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,52,UNKNOWN,UNKNOWN_CHARACTER,sì crudel nimico,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+9,52,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,53,UNKNOWN,UNKNOWN_CHARACTER,quel crudel,True,DIRECT,quel crudel,1.0
+9,53,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,54,FP,RE_DI_FRISA,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,54,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,55,FP,RE_DI_FRISA,quel re,True,DIRECT,quel re,1.0
+9,55,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,56,FP,RE_DI_FRISA,lui,True,DIRECT,lui,1.0
+9,56,TP,BIRENO,il signor mio,True,DIRECT,il signor mio,1.0
+9,57,FP,DONZELLA,la donzella,True,DIRECT,la donzella,1.0
+9,57,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,57,FP,BIRENO,Bireno,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,58,TP,ORLANDO,il paladin,True,DIRECT,il paladin,1.0
+9,58,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,59,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,59,FP,DONZELLA,colei,True,DIRECT,colei,1.0
+9,59,FP,RE_DI_FRISA,il re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.684
+9,60,TP,ORLANDO,il paladino,True,DIRECT,il paladino,1.0
+9,61,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,62,TP,ORLANDO,un cavalliero errante,True,DIRECT,un cavalliero errante,1.0
+9,62,FP,RE_DI_FRISA,al re,True,DIRECT,al re,1.0
+9,62,FP,DONZELLA,la donna,True,DIRECT,la donna,1.0
+9,62,TP,ARBANTE,Arbante,True,DIRECT,Arbante,1.0
+9,63,FP,RE_DI_FRISA,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.615
+9,63,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,64,FP,RE_DI_FRISA,quel,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,64,FP,DONZELLA,la donna,True,DIRECT,la donna,1.0
+9,64,TP,ORLANDO,il paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.69
+9,65,TP,CIMOSCO,il re di Frisa,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+9,65,TP,ORLANDO,il cavaliere errante,False,FAILED,NOT_FOUND_IN_TEXT,0.606
+9,66,TP,CIMOSCO,il re di Frisa,True,FUZZY,"via dal re di frisa,",0.824
+9,66,TP,ORLANDO,quel guerrier,True,DIRECT,quel guerrier,1.0
+9,67,TP,CIMOSCO,il re Cimosco,True,DIRECT,il re Cimosco,1.0
+9,67,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,68,TP,ORLANDO,Il cavallier d'Anglante,True,DIRECT,Il cavallier d'Anglante,1.0
+9,69,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,70,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.615
+9,70,TP,CIMOSCO,Cimosco,True,DIRECT,Cimosco,1.0
+9,71,TP,CIMOSCO,il re frison,True,DIRECT,il re frison,1.0
+9,71,TP,ORLANDO,il conte,True,DIRECT,il conte,1.0
+9,72,TP,CIMOSCO,il re,True,DIRECT,il re,1.0
+9,72,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,73,TP,ORLANDO,paladin,True,DIRECT,paladin,1.0
+9,73,TP,CIMOSCO,Cimosco,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+9,74,TP,CIMOSCO,Cimosco,True,DIRECT,Cimosco,1.0
+9,74,TP,ORLANDO,audace conte,True,DIRECT,audace conte,1.0
+9,75,TP,CIMOSCO,brutto assassin,True,DIRECT,brutto assassin,1.0
+9,75,FP,ORLANDO,baron,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+9,76,TP,ORLANDO,baron,True,DIRECT,baron,1.0
+9,76,TP,ORLANDO,campion,True,DIRECT,campion,1.0
+9,77,TP,ORLANDO,cavalliero,True,DIRECT,cavalliero,1.0
+9,77,TP,ORLANDO,libico Anteo,True,DIRECT,libico Anteo,1.0
+9,77,TP,ORLANDO,paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+9,78,FP,ORLANDO,paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+9,79,TP,CIMOSCO,re frison,True,DIRECT,re frison,1.0
+9,79,TP,ORLANDO,paladino,True,DIRECT,paladino,1.0
+9,80,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+9,80,TP,CIMOSCO,re frison,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,81,FP,CIMOSCO,Cimosco,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+9,81,TP,ORLANDO,paladino,True,DIRECT,paladino,1.0
+9,81,TP,BIRENO,cugin di Bireno,True,DIRECT,cugin di Bireno,1.0
+9,82,TP,BIRENO,duca,True,DIRECT,duca,1.0
+9,83,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,83,FP,BIRENO,re di Frisa,True,DIRECT,re di Frisa,1.0
+9,84,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,84,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+9,85,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+9,85,TP,OLIMPIA,la donna,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+9,86,TP,OLIMPIA,la donzella,True,DIRECT,la donzella,1.0
+9,86,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,87,TP,BIRENO,egli,True,DIRECT,egli,1.0
+9,87,UNKNOWN,UNKNOWN_CHARACTER,cugino,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+9,87,UNKNOWN,UNKNOWN_CHARACTER,figliuola del re,True,DIRECT,figliuola del re,1.0
+9,88,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+9,88,UNKNOWN,UNKNOWN_CHARACTER,germano,True,DIRECT,germano,1.0
+9,88,TP,ORLANDO,senator romano,True,DIRECT,senator romano,1.0
+9,89,TP,ORLANDO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+9,90,TP,ORLANDO,lo,True,DIRECT,lo,1.0
+9,91,FP,ORLANDO,Così dicendo,True,DIRECT,Così dicendo,1.0
+9,92,TP,ORLANDO,il paladino,True,DIRECT,il paladino,1.0
+9,92,UNKNOWN,UNKNOWN_CHARACTER,la donna,True,DIRECT,la donna,1.0
+9,93,TP,ORLANDO,il paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+10,1,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,2,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,2,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,2,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,3,FP,BIRENO,Bireno,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+10,3,TP,OLIMPIA,lei,True,DIRECT,lei,1.0
+10,4,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,4,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+10,4,TP,BIRENO,lei,True,DIRECT,lei,1.0
+10,4,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,4,TP,OLIMPIA,lei,True,DIRECT,lei,1.0
+10,5,TP,OLIMPIA,lei,True,DIRECT,lei,1.0
+10,10,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,10,TP,BIRENO,esso,True,DIRECT,esso,1.0
+10,10,TP,BIRENO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+10,11,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,11,FP,DAMIGELLA,La damigella,True,DIRECT,La damigella,1.0
+10,12,TP,BIRENO,egli,True,DIRECT,egli,1.0
+10,12,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,13,FP,BIRENO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+10,13,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,14,TP,BIRENO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,15,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,17,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,17,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,18,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,18,FP,BIRENO,suo amante,True,DIRECT,suo amante,1.0
+10,19,TP,BIRENO,Il falso amante,True,DIRECT,Il falso amante,1.0
+10,20,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,20,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,21,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+10,22,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+10,22,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,23,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+10,23,TP,BIRENO,suo signor crudele,True,DIRECT,suo signor crudele,1.0
+10,24,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,24,TP,BIRENO,crudel consorte,True,DIRECT,crudel consorte,1.0
+10,25,TP,BIRENO,crudel,True,DIRECT,crudel,1.0
+10,25,TP,OLIMPIA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+10,26,TP,BIRENO,giovene infido,True,DIRECT,giovene infido,1.0
+10,26,TP,OLIMPIA,l'infelice Olimpia,True,DIRECT,l'infelice Olimpia,1.0
+10,27,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+10,27,TP,OLIMPIA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+10,28,TP,OLIMPIA,io,True,DIRECT,io,1.0
+10,29,TP,BIRENO,fera crudel,True,DIRECT,fera crudel,1.0
+10,29,TP,OLIMPIA,io,True,DIRECT,io,1.0
+10,30,TP,OLIMPIA,io,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+10,30,TP,BIRENO,tu,True,DIRECT,tu,1.0
+10,31,TP,BIRENO,tu,True,DIRECT,tu,1.0
+10,31,TP,OLIMPIA,io,True,DIRECT,io,1.0
+10,32,TP,BIRENO,tu,False,FAILED,NOT_FOUND_IN_TEXT,0.286
+10,32,TP,OLIMPIA,io,True,DIRECT,io,1.0
+10,33,TP,OLIMPIA,io,True,DIRECT,io,1.0
+10,34,FP,OLIMPIA,lei,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,35,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,36,TP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+10,36,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,37,UNKNOWN,UNKNOWN_CHARACTER,tre donne,False,FAILED,NOT_FOUND_IN_TEXT,0.632
+10,38,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,39,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,39,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,40,UNKNOWN,UNKNOWN_CHARACTER,la terza d'elle,True,DIRECT,la terza d'elle,1.0
+10,41,TP,RUGGIERO,tu,True,DIRECT,tu,1.0
+10,41,UNKNOWN,UNKNOWN_CHARACTER,la donna altiera,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,42,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,42,UNKNOWN,UNKNOWN_CHARACTER,la donna altiera,True,DIRECT,la donna altiera,1.0
+10,42,UNKNOWN,UNKNOWN_CHARACTER,le sorelle,True,DIRECT,le sorelle,1.0
+10,43,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,43,FP,ALCINA,fata più bella,True,DIRECT,fata più bella,1.0
+10,43,UNKNOWN,UNKNOWN_CHARACTER,un vecchio nochiero,True,DIRECT,un vecchio nochiero,1.0
+10,44,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,44,UNKNOWN,UNKNOWN_CHARACTER,il nochier,True,DIRECT,il nochier,1.0
+10,44,UNKNOWN,UNKNOWN_CHARACTER,galeotto,True,DIRECT,galeotto,1.0
+10,45,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,45,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,45,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+10,46,TP,LOGISTILLA,Costei,True,DIRECT,Costei,1.0
+10,47,TP,LOGISTILLA,Ella,True,DIRECT,Ella,1.0
+10,48,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,49,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,50,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.381
+10,50,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+10,51,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,51,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,52,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+10,52,FP,ANDRONICA,Andronica,True,DIRECT,Andronica,1.0
+10,52,FP,FRONESIA,Fronesia,True,DIRECT,Fronesia,1.0
+10,52,FP,DICILLA,Dicilla,True,DIRECT,Dicilla,1.0
+10,52,FP,SOFROSINA,Sofrosina,True,DIRECT,Sofrosina,1.0
+10,53,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,54,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,54,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+10,55,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,55,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,56,FP,ALCINA,Alcina,False,FAILED,NOT_FOUND_IN_TEXT,0.588
+10,56,FP,CLOTO,Cloto,True,DIRECT,Cloto,1.0
+10,56,FP,DIDONE,Didon,True,DIRECT,Didon,1.0
+10,56,FP,CLEOPATRA,regina splendida del Nilo,True,DIRECT,regina splendida del Nilo,1.0
+10,57,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,57,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,63,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+10,64,TP,LOGISTILLA,Logistilla,True,DIRECT,Logistilla,1.0
+10,64,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,64,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+10,64,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+10,65,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,65,TP,ASTOLFO,duca Astolfo,True,DIRECT,duca Astolfo,1.0
+10,65,TP,LOGISTILLA,fata prudente,True,DIRECT,fata prudente,1.0
+10,65,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+10,66,TP,LOGISTILLA,la fata,True,DIRECT,la fata,1.0
+10,66,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,66,TP,ASTOLFO,quel duca,True,DIRECT,quel duca,1.0
+10,67,FP,LOGISTILLA,la fata,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,67,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,68,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,68,TP,LOGISTILLA,la fata gentil,True,DIRECT,la fata gentil,1.0
+10,68,TP,ASTOLFO,il guerriero inglese,True,DIRECT,il guerriero inglese,1.0
+10,68,TP,CARLO,magno Carlo,True,DIRECT,magno Carlo,1.0
+10,69,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,70,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+10,71,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+10,72,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,72,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+10,73,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+10,74,TP,RINALDO,il buon Rinaldo,True,DIRECT,il buon Rinaldo,1.0
+10,74,TP,CARLO,Carlo,True,DIRECT,Carlo,1.0
+10,75,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,90,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,90,TP,RUGGIERO,lui,True,DIRECT,lui,1.0
+10,91,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,91,TP,RUGGIERO,il buon Ruggier,True,DIRECT,il buon Ruggier,1.0
+10,92,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+10,92,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+10,93,FP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+10,94,TP,ANGELICA,quella,True,DIRECT,quella,1.0
+10,95,TP,ANGELICA,la bellissima donna,True,DIRECT,la bellissima donna,1.0
+10,96,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,96,FP,ANGELICA,la,True,DIRECT,la,1.0
+10,97,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.455
+10,97,TP,BRADAMANTE,sua Bradamante,True,DIRECT,sua Bradamante,1.0
+10,97,TP,ANGELICA,donzella,True,DIRECT,donzella,1.0
+10,98,FP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.333
+10,98,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+10,99,TP,ANGELICA,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+10,100,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+10,100,TP,ANGELICA,La donna,True,DIRECT,La donna,1.0
+10,101,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,102,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,103,FP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+10,104,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,107,FP,RUGGIERO,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+10,107,TP,ANGELICA,la donna legata al sasso nudo,True,DIRECT,la donna legata al sasso nudo,1.0
+10,108,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+10,108,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,108,TP,BRUNELLO,Brunello,True,DIRECT,Brunello,1.0
+10,108,TP,ALCINA,Alcina,True,DIRECT,Alcina,1.0
+10,108,TP,MELISSA,Melissa,True,DIRECT,Melissa,1.0
+10,109,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+10,109,TP,ANGELICA,lei,True,DIRECT,lei,1.0
+10,110,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,111,TP,ANGELICA,La bella donna,True,DIRECT,La bella donna,1.0
+10,111,TP,RUGGIERO,signor,True,DIRECT,signor,1.0
+10,111,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,112,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+10,112,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+10,113,FP,RUGGIERO,il destrier,True,DIRECT,il destrier,1.0
+10,114,TP,RUGGIERO,il bramoso cavallier,True,DIRECT,il bramoso cavallier,1.0
+10,114,TP,RUGGIERO,l'audace corso,True,DIRECT,l'audace corso,1.0
+10,114,TP,RUGGIERO,Del destrier sceso,True,DIRECT,Del destrier sceso,1.0
+10,115,TP,RUGGIERO,Frettoloso,True,DIRECT,Frettoloso,1.0
+11,2,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,2,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+11,2,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+11,3,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,3,FP,ZENOCRATE,Zenocrate,True,DIRECT,Zenocrate,1.0
+11,3,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+11,3,TP,BRUNELLO,Brunello,True,DIRECT,Brunello,1.0
+11,4,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+11,4,TP,ASTOLFO,Astolfo,True,DIRECT,Astolfo,1.0
+11,4,TP,MALAGIGI,Malagigi,True,DIRECT,Malagigi,1.0
+11,4,TP,MERLINO,Merlino,True,DIRECT,Merlino,1.0
+11,4,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,4,TP,DRAGONTINA,Dragontina,True,DIRECT,Dragontina,1.0
+11,5,TP,ANGELICA,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+11,5,TP,AGRAMANTE,Agramante,True,DIRECT,Agramante,1.0
+11,6,TP,ANGELICA,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+11,6,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,7,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,7,TP,ANGELICA,la donna,True,DIRECT,la donna,1.0
+11,8,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.48
+11,8,TP,ANGELICA,tu,True,DIRECT,tu,1.0
+11,9,FP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.375
+11,9,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+11,10,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+11,11,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+11,12,TP,ANGELICA,La bella donna,True,DIRECT,La bella donna,1.0
+11,13,TP,RUGGIERO,Ruggiero,True,DIRECT,Ruggiero,1.0
+11,14,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.385
+11,15,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+11,16,TP,RUGGIERO,Ruggiero,False,FAILED,NOT_FOUND_IN_TEXT,0.385
+11,16,UNKNOWN,UNKNOWN_CHARACTER,L'uno è gigante,True,DIRECT,L'uno è gigante,1.0
+11,16,UNKNOWN,UNKNOWN_CHARACTER,l'altro,True,DIRECT,l'altro,1.0
+11,17,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,17,UNKNOWN,UNKNOWN_CHARACTER,un cavaliere ardito,False,FAILED,NOT_FOUND_IN_TEXT,0.615
+11,17,UNKNOWN,UNKNOWN_CHARACTER,un gigante feroce,False,FAILED,NOT_FOUND_IN_TEXT,0.606
+11,18,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,18,UNKNOWN,UNKNOWN_CHARACTER,il più membruto,True,DIRECT,il più membruto,1.0
+11,18,UNKNOWN,UNKNOWN_CHARACTER,il cavallier,True,DIRECT,il cavallier,1.0
+11,19,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,19,TP,BRADAMANTE,Bradamante,True,DIRECT,Bradamante,1.0
+11,19,UNKNOWN,UNKNOWN_CHARACTER,l'empio gigante,True,DIRECT,l'empio gigante,1.0
+11,20,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+11,20,FP,BRADAMANTE,la donna,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,20,UNKNOWN,UNKNOWN_CHARACTER,quel,True,DIRECT,quel,1.0
+11,21,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+11,21,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,21,TP,CIMOSCO,Cimosco,True,DIRECT,Cimosco,1.0
+11,22,UNKNOWN,UNKNOWN_CHARACTER,il nimico empio de l'umana natura,True,FUZZY,"'l nimico empio de l'umana natura, il",0.914
+11,23,UNKNOWN,UNKNOWN_CHARACTER,un negromante,False,FAILED,NOT_FOUND_IN_TEXT,0.485
+11,23,FP,ALAMANNI,gli Alamanni,True,DIRECT,gli Alamanni,1.0
+11,28,TP,ORLANDO,il cavallier,True,DIRECT,il cavallier,1.0
+11,29,TP,ORLANDO,il paladino,True,DIRECT,il paladino,1.0
+11,30,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,30,FP,RE_D_IBERNIA,il re d'Ibernia,True,FUZZY,'l re d'ibernia in,0.848
+11,31,TP,ORLANDO,io,True,DIRECT,io,1.0
+11,32,FP,AURORA,Aurora,True,DIRECT,Aurora,1.0
+11,32,FP,TITON,Titon,True,DIRECT,Titon,1.0
+11,33,TP,ORLANDO,il paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,33,UNKNOWN,UNKNOWN_CHARACTER,una donna,True,DIRECT,una donna,1.0
+11,34,TP,ORLANDO,Tira in fretta ambi i remi,True,DIRECT,Tira in fretta ambi i remi,1.0
+11,35,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,36,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.625
+11,36,UNKNOWN,UNKNOWN_CHARACTER,la donzella,True,DIRECT,la donzella,1.0
+11,37,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,38,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,39,TP,ORLANDO,il paladin,False,FAILED,NOT_FOUND_IN_TEXT,0.72
+11,40,TP,ORLANDO,l'acqua il cavallier di Francia,True,DIRECT,l'acqua il cavallier di Francia,1.0
+11,41,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+11,41,FP,ORCA,l'orca,True,DIRECT,l'orca,1.0
+11,42,FP,ORCA,l'orca,True,DIRECT,l'orca,1.0
+11,43,FP,ORCA,l'orca,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+11,44,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+11,44,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,44,TP,NETTUNO,Nettuno,False,FAILED,NOT_FOUND_IN_TEXT,0.778
+11,45,FP,INO,Ino,True,DIRECT,Ino,1.0
+11,45,FP,MELICERTA,Melicerta,True,DIRECT,Melicerta,1.0
+11,45,FP,NEREIDI,Nereidi,False,FAILED,NOT_FOUND_IN_TEXT,0.778
+11,45,FP,GLAUCI,Glauci,True,DIRECT,Glauci,1.0
+11,45,FP,TRITONI,Tritoni,True,DIRECT,Tritoni,1.0
+11,45,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,46,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+11,46,FP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.556
+11,47,TP,PROTEO,Proteo,True,DIRECT,Proteo,1.0
+11,47,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,48,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,49,TP,ORLANDO,il paladin,True,DIRECT,il paladin,1.0
+11,50,TP,ORLANDO,il paladin,False,FAILED,NOT_FOUND_IN_TEXT,0.435
+11,51,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,52,TP,ORLANDO,il paladin,True,DIRECT,il paladin,1.0
+11,54,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,54,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,55,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,55,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,56,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,56,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+11,57,TP,OLIMPIA,voi,True,DIRECT,voi,1.0
+11,57,TP,OLIMPIA,voi,True,DIRECT,voi,1.0
+11,58,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+11,58,TP,OLIMPIA,sposo suo,True,DIRECT,sposo suo,1.0
+11,58,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+11,58,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+11,59,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,59,TP,OLIMPIA,lei,True,DIRECT,lei,1.0
+11,59,TP,OBERTO,Oberto,True,DIRECT,Oberto,1.0
+11,59,TP,OBERTO,Oberto il re d'Ibernia,True,DIRECT,Oberto il re d'Ibernia,1.0
+11,60,TP,OBERTO,Oberto,True,DIRECT,Oberto,1.0
+11,60,TP,ORLANDO,un cavallier,True,DIRECT,un cavallier,1.0
+11,61,TP,OBERTO,Il re d'Ibernia,True,DIRECT,Il re d'Ibernia,1.0
+11,61,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,61,TP,ORLANDO,pel conte,True,DIRECT,pel conte,1.0
+11,62,TP,OBERTO,il re,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,62,TP,ORLANDO,Lo,True,DIRECT,Lo,1.0
+11,63,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,63,TP,OBERTO,il re,True,DIRECT,il re,1.0
+11,63,TP,ORLANDO,lui,True,DIRECT,lui,1.0
+11,63,TP,ORLANDO,lui,True,DIRECT,lui,1.0
+11,63,FP,OLIMPIA,giovane,True,DIRECT,giovane,1.0
+11,63,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+11,64,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+11,64,TP,OLIMPIA,ella,True,DIRECT,ella,1.0
+11,67,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,68,FP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,69,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+11,70,FP,VENER,Vener,True,DIRECT,Vener,1.0
+11,70,FP,ELENA,Elena,True,DIRECT,Elena,1.0
+11,70,FP,MENELAO,Menelao,True,DIRECT,Menelao,1.0
+11,71,FP,ZEUSI,Zeusi,True,DIRECT,Zeusi,1.0
+11,71,FP,IUNONE,Iunone,True,DIRECT,Iunone,1.0
+11,72,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+11,72,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.462
+11,72,TP,OBERTO,Oberto,True,DIRECT,Oberto,1.0
+11,73,FP,OBERTO,Oberto,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+11,73,TP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+11,74,TP,OBERTO,Oberto,True,DIRECT,Oberto,1.0
+11,74,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,75,FP,OLIMPIA,Olimpia,False,FAILED,NOT_FOUND_IN_TEXT,0.421
+11,76,TP,OBERTO,il paladino,True,DIRECT,il paladino,1.0
+11,76,TP,BIRENO,Bireno,True,DIRECT,Bireno,1.0
+11,76,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,77,TP,OBERTO,il paladino,True,DIRECT,il paladino,1.0
+11,78,TP,OBERTO,il paladino,False,FAILED,NOT_FOUND_IN_TEXT,0.609
+11,78,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,79,FP,OBERTO,costui,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+11,79,TP,BIRENO,Bireno,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+11,80,TP,OLIMPIA,Olimpia,True,DIRECT,Olimpia,1.0
+11,80,TP,OBERTO,Oberto,True,DIRECT,Oberto,1.0
+11,80,TP,OBERTO,il paladin,False,FAILED,NOT_FOUND_IN_TEXT,0.75
+11,81,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,82,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+11,83,TP,ORLANDO,l'orecchie gli ferìa,True,DIRECT,l'orecchie gli ferìa,1.0
+11,83,TP,ORLANDO,"Spinge il cavallo, e piglia il brando fido",True,DIRECT,"Spinge il cavallo, e piglia il brando fido",1.0
+12,1,FP,CERERE,Cerere,True,DIRECT,Cerere,1.0
+12,1,FP,IDEA,Idea,True,DIRECT,Idea,1.0
+12,1,FP,ENCELADO,Encelado,True,DIRECT,Encelado,1.0
+12,2,FP,VULCANO,Vulcano,True,DIRECT,Vulcano,1.0
+12,3,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,3,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,4,TP,ORLANDO,L'ha,True,DIRECT,L'ha,1.0
+12,4,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+12,5,TP,ORLANDO,il valoroso principe d'Anglante,True,DIRECT,il valoroso principe d'Anglante,1.0
+12,5,UNKNOWN,UNKNOWN_CHARACTER,una mestissima donzella,True,DIRECT,una mestissima donzella,1.0
+12,5,UNKNOWN,UNKNOWN_CHARACTER,un cavalliero,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,6,TP,ANGELICA,Angelica gentil,True,DIRECT,Angelica gentil,1.0
+12,6,TP,ORLANDO,Egli,True,DIRECT,Egli,1.0
+12,7,UNKNOWN,UNKNOWN_CHARACTER,quel fellon,True,DIRECT,quel fellon,1.0
+12,7,TP,ORLANDO,l'altro,True,DIRECT,l'altro,1.0
+12,8,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,8,UNKNOWN,UNKNOWN_CHARACTER,il cavalliero,True,DIRECT,il cavalliero,1.0
+12,8,UNKNOWN,UNKNOWN_CHARACTER,la donzella,True,DIRECT,la donzella,1.0
+12,9,FP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+12,10,TP,ORLANDO,il conte Orlando,True,DIRECT,il conte Orlando,1.0
+12,10,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,11,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,11,TP,BRANDIMARTE,Brandimarte,True,DIRECT,Brandimarte,1.0
+12,11,TP,GRADASSO,il re Gradasso,True,DIRECT,il re Gradasso,1.0
+12,11,TP,SACRIPANTE,re Sacripante,True,DIRECT,re Sacripante,1.0
+12,11,TP,ORLANDO,lui,True,DIRECT,lui,1.0
+12,12,FP,ORLANDO,loro,False,FAILED,NOT_FOUND_IN_TEXT,0.545
+12,13,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,14,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,14,FP,ANGELICA,quell parlar divino,True,FUZZY,e quel parlar divino,0.923
+12,15,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,15,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,16,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,16,TP,ANGELICA,quella d'Angelica,True,DIRECT,quella d'Angelica,1.0
+12,17,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+12,17,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,17,FP,GIGANTE,gigante,True,DIRECT,gigante,1.0
+12,17,FP,DONNA,donna,True,DIRECT,donna,1.0
+12,18,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.526
+12,18,FP,GIGANTE,gigante,True,DIRECT,gigante,1.0
+12,18,FP,DONNA,donna,True,DIRECT,donna,1.0
+12,19,TP,RUGGIERO,Ruggier,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+12,20,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+12,20,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,20,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,20,FP,DONNA_DI_DORDONA,donna di Dordona,True,DIRECT,donna di Dordona,1.0
+12,20,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+12,21,FP,ATLANTE_DI_CARENA,Atlante di Carena,True,DIRECT,Atlante di Carena,1.0
+12,21,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+12,22,FP,ATLANTE_DI_CARENA,Atlante,True,DIRECT,Atlante,1.0
+12,22,TP,RUGGIERO,Ruggier,True,DIRECT,Ruggier,1.0
+12,23,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,24,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,24,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,24,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+12,25,TP,RUGGIERO,Ruggiero,True,FUZZY,"ruggier, con",0.8
+12,25,TP,GRADASSO,Gradasso,True,DIRECT,Gradasso,1.0
+12,25,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+12,25,TP,ORLANDO,conte Orlando,True,DIRECT,conte Orlando,1.0
+12,25,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,25,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,26,TP,ANGELICA,lei,True,DIRECT,lei,1.0
+12,26,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,26,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,26,TP,ATLANTE,Atlante,True,DIRECT,Atlante,1.0
+12,27,TP,ORLANDO,conte Orlando,True,DIRECT,conte Orlando,1.0
+12,27,TP,SACRIPANTE,re dei fier Circassi,True,DIRECT,re dei fier Circassi,1.0
+12,28,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+12,28,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,28,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,28,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,29,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,29,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,29,TP,ANGELICA,donna,True,DIRECT,donna,1.0
+12,30,TP,ORLANDO,conte,False,FAILED,NOT_FOUND_IN_TEXT,0.571
+12,30,TP,SACRIPANTE,re dei fier Circassi,False,FAILED,NOT_FOUND_IN_TEXT,0.449
+12,30,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,31,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,31,TP,ORLANDO,paladino,True,DIRECT,paladino,1.0
+12,31,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,31,TP,ARGALIA,Argalia,True,DIRECT,Argalia,1.0
+12,32,FP,ORLANDO,loro,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+12,32,FP,FERRAÙ,loro,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+12,32,FP,SACRIPANTE,loro,False,FAILED,NOT_FOUND_IN_TEXT,0.667
+12,33,TP,ORLANDO,guerrieri,True,DIRECT,guerrieri,1.0
+12,33,TP,SACRIPANTE,guerrieri,True,DIRECT,guerrieri,1.0
+12,33,TP,FERRAÙ,guerrieri,True,DIRECT,guerrieri,1.0
+12,33,TP,ANGELICA,de la donzella,True,DIRECT,de la donzella,1.0
+12,34,TP,ANGELICA,"l'annel, che le schivò più d'un disagio",True,DIRECT,"l'annel, che le schivò più d'un disagio",1.0
+12,34,TP,ORLANDO,lor,True,DIRECT,lor,1.0
+12,34,TP,SACRIPANTE,lor,True,DIRECT,lor,1.0
+12,34,TP,FERRAÙ,lor,True,DIRECT,lor,1.0
+12,35,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,35,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,35,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.471
+12,36,TP,ORLANDO,quelli scherniti,True,DIRECT,quelli scherniti,1.0
+12,36,TP,SACRIPANTE,quelli scherniti,True,DIRECT,quelli scherniti,1.0
+12,36,TP,FERRAÙ,quelli scherniti,True,DIRECT,quelli scherniti,1.0
+12,36,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,37,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,37,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,37,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,37,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,38,TP,ORLANDO,cavallier,True,DIRECT,cavallier,1.0
+12,38,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,38,TP,SACRIPANTE,cavallier,True,DIRECT,cavallier,1.0
+12,39,TP,FERRAÙ,Ferraù,False,FAILED,NOT_FOUND_IN_TEXT,0.4
+12,39,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,39,TP,SACRIPANTE,Circasso,True,DIRECT,Circasso,1.0
+12,40,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.429
+12,40,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,41,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,41,TP,SACRIPANTE,re di Circassia,True,DIRECT,re di Circassia,1.0
+12,42,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,42,TP,ORLANDO,Orlando paladino,True,DIRECT,Orlando paladino,1.0
+12,43,TP,ORLANDO,conte,True,DIRECT,conte,1.0
+12,43,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,43,TP,AGOLANTE,figlio d'Agolante,True,DIRECT,figlio d'Agolante,1.0
+12,44,TP,FERRAÙ,Spagnuol,True,DIRECT,Spagnuol,1.0
+12,44,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,45,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,45,TP,FERRAÙ,brutto marrano,True,DIRECT,brutto marrano,1.0
+12,45,TP,ORLANDO,paladin,True,DIRECT,paladin,1.0
+12,46,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.533
+12,46,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,47,TP,ORLANDO,duo guerrieri,True,DIRECT,duo guerrieri,1.0
+12,47,TP,FERRAÙ,duo guerrieri,True,DIRECT,duo guerrieri,1.0
+12,48,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,49,TP,ORLANDO,il principe d'Anglante,True,DIRECT,il principe d'Anglante,1.0
+12,50,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,50,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,50,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,51,FP,RE_DI_CIRCASSIA,il re di Circassia,True,DIRECT,il re di Circassia,1.0
+12,51,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+12,51,TP,GALAFRONE,Galafron,True,DIRECT,Galafron,1.0
+12,51,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,51,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,52,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+12,53,TP,ANGELICA,ella,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,53,FP,CONTE,al conte,True,DIRECT,al conte,1.0
+12,53,TP,ORLANDO,i cavallieri,True,DIRECT,i cavallieri,1.0
+12,53,TP,FERRAÙ,i cavallieri,True,DIRECT,i cavallieri,1.0
+12,54,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,54,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,54,FP,CAVALLIERE,il cavallier,True,DIRECT,il cavallier,1.0
+12,55,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,55,TP,ORLANDO,Orlando,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,55,FP,CAVALLIERE,il cavallier,False,FAILED,NOT_FOUND_IN_TEXT,0.786
+12,55,FP,BRIGLIADORO,Brigliadoro,True,DIRECT,Brigliadoro,1.0
+12,55,FP,CIRCASSO,il Circasso,True,DIRECT,il Circasso,1.0
+12,55,TP,ANGELICA,la donzella,True,DIRECT,la donzella,1.0
+12,56,FP,CONTE,il conte,True,DIRECT,il conte,1.0
+12,56,FP,CIRCASSO,il Circasso,True,DIRECT,il Circasso,1.0
+12,56,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,56,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,57,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,58,TP,FERRAÙ,Il cavallier di Spagna,True,DIRECT,Il cavallier di Spagna,1.0
+12,58,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,59,TP,FERRAÙ,egli,True,DIRECT,egli,1.0
+12,59,TP,ANGELICA,ella,True,DIRECT,ella,1.0
+12,59,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,60,TP,FERRAÙ,il pagano,True,DIRECT,il pagano,1.0
+12,60,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,60,TP,FERRAÙ,il pagano,True,DIRECT,il pagano,1.0
+12,61,TP,FERRAÙ,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+12,61,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,61,TP,FERRAÙ,lui,False,FAILED,NOT_FOUND_IN_TEXT,0.444
+12,62,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,62,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,62,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,63,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,63,TP,ORLANDO,il conte,False,FAILED,NOT_FOUND_IN_TEXT,0.583
+12,64,TP,ANGELICA,io,True,DIRECT,io,1.0
+12,64,TP,ORLANDO,il conte,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,64,TP,FERRAÙ,Spagnuol,True,DIRECT,Spagnuol,1.0
+12,65,TP,ANGELICA,Angelica,False,FAILED,NOT_FOUND_IN_TEXT,0.455
+12,66,TP,FERRAÙ,Ferraù,True,DIRECT,Ferraù,1.0
+12,66,TP,SACRIPANTE,Sacripante,True,DIRECT,Sacripante,1.0
+12,66,FP,RUGGIERO,principe d'Anglante,True,DIRECT,principe d'Anglante,1.0
+12,67,FP,RUGGIERO,egli,True,DIRECT,egli,1.0
+12,68,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,69,TP,MANILARDO,Manilardo,True,DIRECT,Manilardo,1.0
+12,69,FP,RE_DI_NORIZIA,re di Norizia,True,DIRECT,re di Norizia,1.0
+12,69,TP,ALZIRDO,Alzirdo,True,DIRECT,Alzirdo,1.0
+12,70,TP,AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+12,71,TP,AGRAMANTE,re Agramante,False,FAILED,NOT_FOUND_IN_TEXT,0.5
+12,71,TP,MARSILIO,re Marsilio,True,DIRECT,re Marsilio,1.0
+12,72,TP,AGRAMANTE,re Agramante,True,DIRECT,re Agramante,1.0
+12,73,FP,RE_DI_TREMISENNE,re di Tremisenne,True,DIRECT,re di Tremisenne,1.0
+12,73,FP,RE_DI_NORIZIA,re de la Norizia,True,FUZZY,quel de la norizia ne,0.811
+12,73,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,74,TP,ALZIRDO,Alzirdo,True,DIRECT,Alzirdo,1.0
+12,74,TP,ORLANDO,quell conte,True,FUZZY,quel conte che,0.8
+12,75,TP,ALZIRDO,Alzirdo,True,DIRECT,Alzirdo,1.0
+12,75,TP,ORLANDO,principe d'Anglante,True,DIRECT,principe d'Anglante,1.0
+12,76,TP,ALZIRDO,giovene,True,DIRECT,giovene,1.0
+12,76,TP,ORLANDO,conte,True,DIRECT,conte,1.0
+12,77,TP,ORLANDO,conte,True,DIRECT,conte,1.0
+12,78,TP,ORLANDO,quel,True,DIRECT,quel,1.0
+12,79,FP,ORLANDO,quella,True,DIRECT,quella,1.0
+12,80,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,80,FP,MORTE,Morte,True,DIRECT,Morte,1.0
+12,82,FP,RE_DI_NORIZIA,re di Norizia,True,DIRECT,re di Norizia,1.0
+12,83,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,83,TP,MANILARDO,Manilardo,True,DIRECT,Manilardo,1.0
+12,84,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,85,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,86,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,86,TP,ANGELICA,Angelica,True,DIRECT,Angelica,1.0
+12,87,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,88,TP,ORLANDO,conte,True,DIRECT,conte,1.0
+12,89,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,89,FP,BRIGLIADORO,Brigliadoro,True,DIRECT,Brigliadoro,1.0
+12,91,UNKNOWN,UNKNOWN_CHARACTER,una donna,True,DIRECT,una donna,1.0
+12,92,TP,ORLANDO,il conte,True,DIRECT,il conte,1.0
+12,92,UNKNOWN,UNKNOWN_CHARACTER,una vecchia,True,DIRECT,una vecchia,1.0
+12,93,TP,ORLANDO,Orlando,True,DIRECT,Orlando,1.0
+12,94,UNKNOWN,UNKNOWN_CHARACTER,la vergine,True,DIRECT,la vergine,1.0

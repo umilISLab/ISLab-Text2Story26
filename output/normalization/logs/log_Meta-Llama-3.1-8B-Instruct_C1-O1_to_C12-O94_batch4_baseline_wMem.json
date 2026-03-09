@@ -1,0 +1,139 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 251,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 49,
+        "score": 0.933
+    },
+    {
+        "retained_name": "DUCA_D_ALBANIA",
+        "retained_count": 9,
+        "subsumed_name": "DUCHEA_D_ALBANIA",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 8,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 6,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 2,
+        "score": 0.889
+    },
+    {
+        "retained_name": "BRIGLIADORO",
+        "retained_count": 6,
+        "subsumed_name": "BRIGLIADOR",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "retained_name": "CAVALLIER",
+        "retained_count": 5,
+        "subsumed_name": "CAVALLIERO",
+        "subsumed_count": 4,
+        "score": 0.947
+    },
+    {
+        "retained_name": "CAVALLIER",
+        "retained_count": 5,
+        "subsumed_name": "CAVALIERE",
+        "subsumed_count": 3,
+        "score": 0.889
+    },
+    {
+        "retained_name": "CAVALLIER",
+        "retained_count": 5,
+        "subsumed_name": "CAVALLIERI",
+        "subsumed_count": 1,
+        "score": 0.947
+    },
+    {
+        "retained_name": "PALADINO",
+        "retained_count": 5,
+        "subsumed_name": "PALADIN",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SARACIN",
+        "retained_count": 4,
+        "subsumed_name": "SARACINO",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "UN_CAVALLIER",
+        "retained_count": 4,
+        "subsumed_name": "UN_CAVALLIERO",
+        "subsumed_count": 1,
+        "score": 0.96
+    },
+    {
+        "retained_name": "BRANDIMARTE",
+        "retained_count": 3,
+        "subsumed_name": "BRANDIMANTE",
+        "subsumed_count": 1,
+        "score": 0.909
+    },
+    {
+        "retained_name": "GALAFRON",
+        "retained_count": 2,
+        "subsumed_name": "GALAFRONE",
+        "subsumed_count": 1,
+        "score": 0.941
+    },
+    {
+        "retained_name": "MESSAGGIER",
+        "retained_count": 1,
+        "subsumed_name": "MESSAGGIERO",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "retained_name": "INCANTATOR",
+        "retained_count": 1,
+        "subsumed_name": "INCANTATORE",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "retained_name": "TITONE",
+        "retained_count": 1,
+        "subsumed_name": "TITON",
+        "subsumed_count": 1,
+        "score": 0.909
+    },
+    {
+        "retained_name": "SUA_DONNA",
+        "retained_count": 1,
+        "subsumed_name": "UNA_DONNA",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "NOCHIER",
+        "retained_count": 1,
+        "subsumed_name": "NOCHIERO",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "RE_DI_TREMISEN",
+        "retained_count": 1,
+        "subsumed_name": "RE_DI_TREMISENNE",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 19
+    }
+]

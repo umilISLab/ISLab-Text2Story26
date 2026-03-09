@@ -1,0 +1,83 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 203,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 2,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SARACIN",
+        "retained_count": 9,
+        "subsumed_name": "SARACINO",
+        "subsumed_count": 3,
+        "score": 0.933
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 6,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 4,
+        "score": 0.923
+    },
+    {
+        "retained_name": "PALADIN",
+        "retained_count": 6,
+        "subsumed_name": "PALADINO",
+        "subsumed_count": 6,
+        "score": 0.933
+    },
+    {
+        "retained_name": "CAVALIERE",
+        "retained_count": 5,
+        "subsumed_name": "CAVALLIERE",
+        "subsumed_count": 2,
+        "score": 0.947
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 3,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 3,
+        "score": 0.889
+    },
+    {
+        "retained_name": "AMON",
+        "retained_count": 2,
+        "subsumed_name": "AMONE",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "GALAFRON",
+        "retained_count": 2,
+        "subsumed_name": "GALAFRONE",
+        "subsumed_count": 1,
+        "score": 0.941
+    },
+    {
+        "retained_name": "OTON",
+        "retained_count": 1,
+        "subsumed_name": "OTONE",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "FIGLIA_DEL_RE_DI_SCOZIA",
+        "retained_count": 1,
+        "subsumed_name": "FIGLIO_DEL_RE_DI_SCOZIA",
+        "subsumed_count": 1,
+        "score": 0.957
+    },
+    {
+        "retained_name": "RE_DI_NORICIA",
+        "retained_count": 1,
+        "subsumed_name": "RE_DI_NORIZIA",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 11
+    }
+]

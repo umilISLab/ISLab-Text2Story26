@@ -1,0 +1,1493 @@
+canto,stanza,character_name,textual_mention
+1,1,Mori,i Mori
+1,1,Africa,Africa
+1,1,Francia,Francia
+1,1,Agramante,Agramante
+1,1,Troiano,Troiano
+1,1,re Carlo imperator romano,re Carlo imperator romano
+1,2,Orlando,Orlando
+1,2,colei,colei
+1,3,Ippolito,Ippolito
+1,3,Erculea prole,Erculea prole
+1,3,ornamento e splendor del secol nostro,ornamento e splendor del secol nostro
+1,4,Ruggier,Ruggier
+1,4,vostri avi illustri,vostri avi illustri
+1,5,Orlando,Orlando
+1,5,la bella Angelica,la bella Angelica
+1,6,Orlando,Orlando
+1,6,re Carlo,re Carlo
+1,6,Marsilio,Marsilio
+1,6,re Agramante,re Agramante
+1,6,la sua donna,sua donna
+1,7,il savio imperator,il savio imperator
+1,7,quella,quella
+1,8,il conte Orlando,il conte Orlando
+1,8,il suo cugin Rinaldo,il suo cugin Rinaldo
+1,8,questa donzella,questa donzella
+1,8,il duca di Bavera,il duca di Bavera
+1,9,unknown_character,quel d'essi
+1,9,unknown_character,quell'altro
+1,9,Rinaldo,suo cugino Rinaldo
+1,9,Orlando,Orlando
+1,9,Angelica,Angelica
+1,9,re Carlo,re Carlo
+1,9,duca di Baviera,duca di Baviera
+1,10,Angelica,la donzella
+1,10,unknown_character,il vincitor
+1,10,Fortuna,Fortuna
+1,11,Angelica,Angelica
+1,11,unknown_character,il guerrier
+1,11,unknown_character,serpe crudo
+1,12,Angelica,la donna
+1,12,unknown_character,il suo destrier
+1,12,Baiardo,Baiardo
+1,12,unknown_character,figliuol d'Amon
+1,12,unknown_character,signor di Montalbano
+1,13,Angelica,la donna
+1,13,Rinaldo,Rinaldo
+1,14,Ferraguto,Ferraù
+1,15,Angelica,la donzella ispaventata
+1,15,Ferraguto,il Saracino
+1,16,Angelica,la donzella
+1,16,Rinaldo,Rinaldo
+1,16,Ferraguto,l'elmo
+1,17,unknown_character,l'un
+1,17,unknown_character,l'altro
+1,18,Rinaldo,il signor di Montalbano
+1,18,Ferraù,il cavallier di Spagna
+1,19,Rinaldo,me
+1,19,Ferraù,tu
+1,19,Angelica,la bella donna
+1,20,Rinaldo,tu
+1,20,Ferraù,tu
+1,20,Angelica,lei
+1,21,il pagano,il pagano
+1,21,Rinaldo,Rinaldo
+1,21,il buon figliol d'Amone,il buon figliol d'Amone
+1,22,Rinaldo,Rinaldo
+1,22,il Saracino,il Saracino
+1,23,Rinaldo,Rinaldo
+1,23,il Saracino,Ferraù
+1,24,il Saracino,Ferraù
+1,29,Ferraù,al Saracino
+1,29,Argalia,l'Argalia
+1,30,Ferraù,questo giuramento
+1,30,Lanfusa,per la vita di Lanfusa
+1,30,Orlando,quell'altro fatto prima
+1,30,Orlando,quel buono che già in Aspramonte
+1,30,Almonte,al fiero Almonte
+1,31,Rinaldo,al buon Rinaldo
+1,32,Rinaldo,Rinaldo
+1,32,Baiardo,Baiardo mio
+1,33,Rinaldo,Rinaldo
+1,36,Rinaldo,Rinaldo
+1,38,unknown_character,la bella donna
+1,39,unknown_character,un cavallier
+1,40,unknown_character,Signore
+1,40,unknown_character,il cavallier dolente
+1,42,unknown_character,la verginella
+1,43,unknown_character,la verginella
+1,44,Fortuna,"Fortuna crudel, Fortuna ingrata"
+1,45,Sacripante,costui
+1,46,Sacripante,quel d'amor travagliato Sacripante
+1,46,Angelica,ella
+1,47,Sacripante,costui
+1,47,Angelica,Angelica bella
+1,48,Sacripante,costui
+1,48,Angelica,Angelica
+1,49,Angelica,la bella donna
+1,49,Sacripante,colui ch'in amarla non assonna
+1,50,Angelica,lei
+1,50,Sacripante,costui
+1,51,Angelica,chi l'ama
+1,51,Sacripante,lo distrugge
+1,52,Angelica,se stessa
+1,53,Sacripante,il Saracin
+1,54,Angelica,"sua donna, sua diva"
+1,55,Angelica,lei
+1,55,Orlando,Orlando
+1,56,unknown_character,l'uom
+1,56,unknown_character,quel che vuole
+1,56,unknown_character,il miser
+1,57,Sacripante,il cavallier d'Anglante
+1,59,Sacripante,egli
+1,60,Re Sacripante,Re Sacripante
+1,60,unknown_character,un cavallier
+1,61,Sacripante,lo sfida a battaglia
+1,61,unknown_character,che crede ben fargli votar l'arcione
+1,62,unknown_character,quel
+1,62,unknown_character,l'orgogliose minaccie a mezzo taglia
+1,63,unknown_character,quell'altro
+1,63,Sacripante,Quel del re saracin
+1,64,unknown_character,l'altro
+1,65,Sacripante,il pagano a pie rimaso
+1,65,Angelica,Angelica
+1,66,Sacripante,il saracino
+1,67,Angelica,costei
+1,67,Sacripante,signor
+1,68,Sacripante,Sacripante
+1,68,unknown_character,un messaggier
+1,73,Baiardo,Baiardo
+1,74,Circasso,il Circasso
+1,75,Rinaldo,Rinaldo
+1,76,Sacripante,Sacripante
+1,76,donzella,la donzella
+1,81,Rinaldo,Rinaldo
+1,81,Angelica,l'angelica
+1,81,Sacripante,Sacripante
+2,2,Amor,Ingiustissimo Amor
+2,2,unknown_character,nostri desiri
+2,3,Rinaldo,Rinaldo
+2,3,Angelica,Angelica
+2,3,Saracin,il Saracin
+2,4,Rinaldo,tu
+2,4,Saracin,Saracin
+2,4,unknown_character,questa donna
+2,13,unknown_character,egli
+2,13,unknown_character,la donzella
+2,14,unknown_character,la donzella
+2,14,unknown_character,il fraticel
+2,15,unknown_character,quel
+2,16,unknown_character,un di voi
+2,16,Rinaldo,Rinaldo
+2,16,unknown_character,l'altro
+2,16,unknown_character,la donzella
+2,17,Orlando,Orlando
+2,17,Angelica,Angelica
+2,18,Rinaldo,Rinaldo
+2,18,unknown_character,il suo cavallo
+2,19,Rinaldo,Rinaldo
+2,19,Baiardo,Baiardo
+2,19,unknown_character,il cavallier
+2,20,Rinaldo,Rinaldo
+2,20,unknown_character,il suo signor
+2,25,re d'Africa,re d'Africa
+2,26,Rinaldo,Rinaldo
+2,26,Bretagna,Bretagna
+2,26,Carlo,Carlo
+2,27,Rinaldo,Rinaldo
+2,27,Carlo,Carlo
+2,28,Vento,Vento
+2,28,Rinaldo,gli
+2,29,Rinaldo,Rinaldo
+2,29,Vento,Vento
+2,31,Bradamante,quella inclita donzella
+2,31,re Sacripante,re Sacripante
+2,31,Carlo,Carlo
+2,31,duca Amone,duca Amone
+2,31,Beatrice,Beatrice
+2,32,unknown_character,un cavalliero
+2,32,Africa,d'Africa
+2,32,re Agramante,re Agramante
+2,32,Ruggiero,del seme di Ruggiero
+2,32,Agolante,figlia d'Agolante
+2,33,Bradamante,Bradamante
+2,33,il re di Circassia,il re di Circassia
+2,34,un cavallier,un cavallier
+2,34,la giovane,la giovane
+2,35,un cavallier,un cavallier
+2,36,quel cavallier,quel cavallier
+2,36,la donzella,la donzella
+2,43,la donna,la donna
+2,44,il mio ben,il mio ben
+2,45,Gradasso,Gradasso
+2,45,Ruggier,Ruggier
+2,46,nano,il nano
+2,46,io,io
+2,47,io,io
+2,48,Gradasso,Gradasso
+2,48,Ruggier,Ruggier
+2,48,unknown_character,l'uno e l'altro
+2,48,unknown_character,il cavalliero armato
+2,50,Gradasso,Gradasso
+2,50,unknown_character,il cavalliero
+2,51,Gradasso,Gradasso
+2,52,Ruggier,Ruggier
+2,52,Gradasso,Gradasso
+2,53,Gradasso,Gradasso
+2,53,Ruggier,Ruggier
+2,54,unknown_character,duo guerrieri in terra
+2,54,unknown_character,uno in cielo
+2,73,the knight,il cavaliere
+2,73,the woman,la donna
+2,74,Bradamante,Bradamante
+2,74,Pinabel,Pinabel
+2,75,Pinabel,Pinabello
+2,75,the innocent young woman,l'innocente giovane
+2,76,the innocent young woman,l'innocente giovane
+3,4,Pinabello di Maganza,Pinabello di Maganza
+3,5,Pinabello,Il traditor
+3,5,Bradamante,di Bradamante
+3,6,Bradamante,la donna
+3,8,unknown_character,una donna
+3,9,Bradamante,Bradamante
+3,10,Merlino,Merlino
+3,10,Donna del Lago,Donna del Lago
+3,11,unknown_character,lei
+3,12,Bradamante,tuo
+3,13,stassi d'Amon,stassi d'Amon
+3,13,la donzella,la donzella
+3,16,Bradamante,Bradamante
+3,16,il vivo spirto,il vivo spirto
+3,17,Bradamante,Bradamante
+3,18,Bradamante,la tua
+3,18,unknown_character,i suoi capitani e i cavallier robusti
+3,18,Italia,Italia
+3,19,Bradamante,tu
+3,19,Ruggiero,Ruggiero
+3,20,Bradamante,Bradamante
+3,20,unknown_character,la maga
+3,20,unknown_character,spirti
+3,25,Desiderio,il re de' Longobardi Desiderio
+3,25,Uberto,"quel che gli è dietro, è il tuo nipote Uberto"
+3,26,Alberto,Vedi qui Alberto
+3,26,Ugo,Ugo il figlio è con lui
+3,26,Azzo,Azzo è quell'altro
+3,26,Albertazzo,Ecco Albertazzo
+3,27,Ugo,Vedi un altro Ugo
+3,28,Folco,Vedi Folco
+3,29,Azzo,Questo ch'or a nui viene è il secondo Azzo
+3,29,Bertoldo,"tra dui figli, Bertoldo"
+3,29,Albertazzo,et Albertazzo
+3,29,Enrico,Vinto da l'un sarà il secondo Enrico
+3,29,Matilde,"la contessa gloriosa, saggia e casta Matilde"
+3,30,Rinaldo,"Ecco di quel Bertoldo il caro pegno, Rinaldo tuo"
+3,31,Azzo,Ecco un altro Azzo
+3,31,Verona,Verona avrà in poter col suo bel tenorio
+3,31,Ancona,dal quarto Otone e dal secondo Onorio. Lungo sarà s'io mostro ogni persona del sangue tuo
+3,32,Obizzo,Obizzo vedi
+3,32,Folco,e Folco
+3,32,Ezellin,"di costui parlo (e mostrolle Azzo quinto) onde Ezellin fia rotto, preso, estinto"
+3,33,Ezellino,Ezellino
+3,33,Mario,Mario
+3,33,Silla,Silla
+3,33,Neron,Neron
+3,33,Caio,Caio
+3,33,Antonio,Antonio
+3,33,Federico imperator secondo,Federico imperator secondo
+3,33,Azzo,Azzo
+3,34,this diocese,la bella terra che siede sul fiume
+3,34,the Apostolic See,l'Apostolica sede
+3,35,Aldrobandino,Aldrobandino
+3,35,the Pope,il pontefice
+3,35,Oton quarto,Oton quarto
+3,35,Fiorenza,Fiorenza
+3,36,the Pope,il sommo Pastore
+3,36,unknown_character,i conti di Celano
+3,37,Azzo,"Azzo, il suo fratel"
+3,38,Rinaldo,Rinaldo
+3,38,Morte or Fortuna,Morte o Fortuna
+3,39,Obizzo,Obizzo
+3,39,Reggio,Reggio
+3,39,Modona,Modona
+3,39,Azzo sesto,Azzo sesto
+3,39,la figlia del secondo re Carlo di Siciglia,l'Andria con la figlia del secondo re Carlo di Siciglia
+3,40,Obizzo,Obizzo
+3,40,Aldrobandin,Aldrobandin
+3,40,Nicolò zoppo,Nicolò zoppo
+3,40,Alberto,Alberto
+3,40,Favenza,Favenza
+3,40,Adria,Adria
+3,42,Nicolò,Nicolò
+3,43,unknown_character,Terzo Oto
+3,43,unknown_character,Reggio
+3,43,unknown_character,Parma
+3,45,Leonello,Leonello
+3,45,Borso,Borso
+3,46,Ercole,Ercole
+3,47,unknown_character,i gesti di costui
+3,49,Leonello,aligero Leon
+3,49,Ercole,Ercol
+3,50,Alfonso,il giusto Alfonso
+3,50,Ippolito,Ippolito benigno
+3,51,Alfonso,Alfonso
+3,52,Alfonso,egli
+3,52,unknown_character,colei da l'altro
+3,54,unknown_character,il gran Pastore
+3,54,unknown_character,il castellano
+3,56,Ippolito,Ippolito
+3,58,Sigismondo,Vedi poi l'uno e l'altro Sigismondo
+3,58,Alfonso,"Vedi poi l'uno e l'altro Sigismondo
+Vedi d'Alfonso i cinque figli cari,"
+3,59,Ippolito,"quest'altro (acciò tutti gl'impari)
+Ippolito è,"
+3,59,Francesco,"Francesco, i terzo;"
+3,59,Alfonso,Alfonsi gli altri dui
+3,60,unknown_character,"Chi son li dua sì tristi,"
+3,66,Bradamante,Bradamante
+3,66,Pallade,Pallade
+3,66,Marte,Marte
+3,66,re Carlo,il re Carlo
+3,66,re Agramante,il re Agramante
+3,67,Bradamante,tu
+3,67,Ruggiero,Ruggiero
+3,68,Bradamante,ti
+3,68,unknown_character,l'aversario
+3,69,re Agramante d'Africa,Il re Agramante d'Africa
+3,69,un suo baron detto Brunello,un suo baron detto Brunello
+3,70,Brunel,Brunel
+3,70,tuo Ruggiero,tuo Ruggiero
+3,70,suo re Agramante,suo re Agramante
+3,71,tuo Ruggiero,tuo Ruggiero
+3,72,costui c'ha l'annel seco,costui c'ha l'annel seco
+3,73,Brunello,lui
+3,73,il mago,il mago
+3,74,Brunello,quel
+3,74,l'annel,l'annel
+3,75,Bradamante,l'una
+3,75,Brunello,Brunel
+3,76,Bradamante,la donna
+3,76,Brunello,Brunel
+3,77,Bradamante,Bradamante
+3,77,Brunello,Brunello
+4,2,Ruggier,Ruggier
+4,2,la bella amica,la bella amica
+4,3,Brunel,Brunel
+4,3,la donna,la donna
+4,3,"o gloriosa Madre, o Re del ciel","o gloriosa Madre, o Re del ciel"
+4,5,unknown_character,un cavaliere
+4,6,unknown_character,le misere donzelle
+4,7,unknown_character,l'oste
+4,8,unknown_character,un de' tuoi
+4,9,Brunello,Brunello
+4,10,Brunello,Brunello
+4,10,oste,l'oste
+4,12,Brunello,Brunello
+4,12,mago,il mago
+4,13,la donna,la donna
+4,13,Brunello,Brunel
+4,14,la donna,ella
+4,14,Brunello,Brunel
+4,15,la donna,la donna
+4,15,Brunello,Brunel
+4,15,negromante,il negromante
+4,16,la donna,la donna
+4,16,incantator,l'incantator
+4,18,hippogrifo,un hippogrifo
+4,19,hippogrifo,l'ippogrifo
+4,20,il mago,il mago
+4,20,la donna,la donna
+4,21,la donna,la donna
+4,21,il negromante,il negromante
+4,22,il mago,il mago
+4,22,gli altri,gli altri
+4,23,il mago,il mago
+4,23,la donna,la donna
+4,24,il mago,il vano incantator
+4,24,la donna,ella
+4,29,il vecchio incantatore,il vecchio incantatore
+4,30,Ruggiero,Ruggiero
+4,30,Atlante,"che, come il ciel mi mostra, in tempo breve morrà cristiano a tradimento deve."
+4,31,Ruggiero,Ruggier
+4,32,tu,"Ben seminato avea, ben cogliea il frutto; ma tu sei giunto a disturbarmi il tutto."
+4,37,Atlante,Atlante
+4,37,donzella,la donzella
+4,38,Atlante,Atlante
+4,39,Atlante,il mago
+4,39,unknown_character,la sua compagna
+4,40,Gradasso,Gradasso
+4,40,Sacripante,Sacripante
+4,40,Prasildo,Prasildo
+4,40,Iroldo,Iroldo
+4,40,Bradamante,Bradamante
+4,40,Ruggiero,Ruggiero
+4,49,Ruggiero,Ruggiero
+4,49,ippogrifo,ippogrifo
+4,51,Rinaldo,Rinaldo
+4,53,Rinaldo,Rinaldo
+4,53,Baiardo,il suo Baiardo
+4,54,Rinaldo,il cavallier
+4,55,Rinaldo,Rinaldo
+4,56,Rinaldo,Rinaldo
+4,57,Rinaldo,tuo valor
+4,57,unknown_character,la più degna impresa
+4,57,unknown_character,baron che Lurcanio si chiama
+4,57,unknown_character,figlia del re nostro
+4,58,unknown_character,Lurcanio
+4,58,unknown_character,suo amante
+4,58,Ginevra,sua figlia
+4,59,Ginevra,Ginevra
+4,59,unknown_character,uom
+4,60,Ginevra,Ginevra bella
+4,60,unknown_character,il re
+4,63,Ginevra,Ginevra
+4,64,Ginevra,Ginevra
+4,64,unknown_character,il suo amator
+4,65,Ginevra,ella
+4,66,unknown_character,uno
+4,66,unknown_character,l'altro
+4,68,Rinaldo,Rinaldo
+4,68,Baiardo,il suo Baiardo
+4,69,Baiardo,Baiardo
+4,70,Rinaldo,Rinaldo
+4,70,donzella,una donzella
+4,71,malandrin,dui col ferro nudo a canto
+4,71,scudiero,lo scudiero
+4,72,unknown_character,la donna
+5,4,Rinaldo,Rinaldo
+5,4,donzella,la donzella
+5,4,unknown_character,i duoi ladroni
+5,7,la donzella,la donzella
+5,7,il duca d'Albania,il duca d'Albania
+5,8,la donzella,io
+5,8,Ginevra bella,Ginevra bella
+5,17,un_fratello,un suo fratel ben giovinetto
+5,17,il re,il re
+5,17,Bretagna,la Bretagna
+5,18,il re,il re
+5,18,Ginevra,la figlia
+5,18,Ariodante,quel cavallier chiamato Ariodante
+5,19,il duca,il duca
+5,19,Ginevra,ella
+5,19,Ariodante,Ariodante
+5,20,narrator,io
+5,20,Ariodante,l'amator mio
+5,20,Ginevra,costei
+5,20,Ariodante,Ariodante
+5,25,Dalinda,ella
+5,25,Polinesso,lui
+5,26,Dalinda,io
+5,26,Ginevra,panni di Ginevra
+5,26,Polinesso,lui
+5,27,Ariodante,il mio amante
+5,27,Ariodante,io
+5,27,Ginevra,Ginevra
+5,28,Ariodante,io
+5,28,Ariodante,tu
+5,28,Ginevra,di Ginevra
+5,29,Ariodante,Ariodante
+5,29,duca d'Albania,tu
+5,29,Ginevra,lei
+5,30,Ariodante,io
+5,30,duca d'Albania,te
+5,30,Ginevra,ella
+5,30,re,il re
+5,31,duca d'Albania,io
+5,31,Ariodante,tu
+5,32,Ariodante,Ariodante
+5,32,duca d'Albania,io
+5,33,Ginevra,Ginevra
+5,33,re,re
+5,34,re,re
+5,34,suo signore,suo signore
+5,36,Polinesso,Polinesso
+5,36,Ginevra,Ginevra
+5,37,Ginevra,lei
+5,37,Ariodante,tu
+5,38,Ginevra,lei
+5,38,Ariodante,io
+5,39,Ariodante,io
+5,39,Ginevra,lei
+5,40,Ariodante,Ariodante
+5,40,unknown_character,noi
+5,40,unknown_character,l'impresa
+5,40,unknown_character,questo
+5,40,Ariodante,sua
+5,40,Ariodante,sua
+5,41,Polinesso,tu
+5,41,Ariodante,Ariodante
+5,41,Ginevra,costei
+5,42,Polinesso,Polinesso
+5,42,Ariodante,il rivale
+5,42,Ginevra,"questa finzion, che vuol mostrargli / quel di Ginevra"
+5,43,Ariodante,Ariodante
+5,43,Polinesso,lo cercasse far quivi venire
+5,43,Ginevra,quel di Ginevra
+5,44,Ariodante,di volervi venir prese partito
+5,44,Lurcanio,"un suo fratello avea saggio et ardito, / il più famoso in arme de la corte, / detto Lurcanio"
+5,45,Ariodante,lui
+5,45,Lurcanio,frate
+5,46,Ariodante,Ariodante
+5,46,Polinesso,il fraudolente e fello
+5,47,Ginevra,Ginevra
+5,48,Lurcanio,lui
+5,48,Ariodante,il fratello
+5,49,Ariodante,io
+5,49,Ginevra,abito c'ho detto
+5,50,Ariodante,Ariodante
+5,50,Polinesso,Polinesso
+5,50,Lurcanio,dua fratelli
+5,50,re,al rezzo
+5,51,Polinesso,Polinesso
+5,51,Ariodante,io
+5,52,Lurcanio,Lurcanio
+5,52,Polinesso,duca
+5,52,Ariodante,fratel
+5,53,Lurcanio,fratel
+5,53,Ariodante,una femina
+5,54,Lurcanio,fratel
+5,54,Ariodante,lei
+5,55,Ariodante,Ariodante
+5,55,Lurcanio,fratel
+5,56,unknown_character,il suo fratello
+5,57,Ariodante,Ariodante
+5,57,Ginevra,Ginevra
+5,58,Ariodante,me che a caso riscontrò per via
+5,58,Ginevra,Ginevra
+5,59,Ariodante,lo vidi a capo in giù sott'acqua andare
+5,59,Ginevra,Ginevra
+5,60,Ariodante,Ariodante
+5,61,costui,costui
+5,61,il re,"Il rumor scorse di costui per tutto, che per dolor s'avea dato la morte. Di questo il re non tenne il viso asciutto,"
+5,62,il re,Di tutti il suo fratel mostrò più lutto;
+5,62,Ginevra,"e che non fu se non quell'atto bieco che di lei vide, ch'a morir lo spinse;"
+5,63,signor,"E inanzi al re, quando era più di gente la sala piena, se ne venne, e disse: ""Sappi, signor,"""
+5,63,la figlia tua,"Erane amante, e perché le sue voglie disoneste non fur, nol vo' coprire: per virtù meritarla aver per moglie, da te sperava, e per fedel servire;"
+5,64,l'altra,"ma mentre il lasso ad odorar le foglie stava lontano, altrui vide salire,"
+5,64,egli,"salir su l'arbor riserbato, e tutto essergli tolto il disiato frutto"""
+5,69,Zerbino,Zerbino
+5,70,il re,Il re
+5,70,Ginevra,sua figlia
+5,71,duca,il duca
+5,71,Polinesso,Polinesso
+5,72,Polinesso,Polinesso
+5,73,Ginevra,le fraudi sue volpine
+5,73,Polinesso,"questo ingrato, perfido e crudele"
+5,74,Polinesso,lui
+5,74,Dalinda,Dalinda
+5,74,Rinaldo,il paladino
+5,75,Rinaldo,questo
+5,75,Ginevra,la donzella
+5,76,Rinaldo,Rinaldo
+5,76,unknown_character,il re
+5,77,Ginevra,Ginevra
+5,77,unknown_character,un cavallier istrano
+5,77,unknown_character,lo scudier
+5,78,unknown_character,il popul tutto
+5,78,Dalinda,Dalinda
+5,78,Rinaldo,Rinaldo
+5,79,unknown_character,il portinar
+5,79,Rinaldo,Rinaldo
+5,79,Dalinda,la donzella
+5,79,unknown_character,li dui guerrier
+5,79,Lurcanio,Lurcanio
+5,80,Lurcanio,Lurcanio
+5,80,Ginevra,Ginevra
+5,85,Rinaldo,Rinaldo
+5,85,re,il re
+5,85,Ginevra,Ginevra
+5,85,Polinesso,Polinesso
+5,86,Rinaldo,Rinaldo
+5,86,Polinesso,Polinesso
+5,87,re,il re
+5,87,Ginevra,Ginevra
+5,87,Polinesso,Polinesso
+5,88,Polinesso,Polinesso
+5,88,Rinaldo,Rinaldo
+6,5,Ariodante,Ariodante
+6,5,Ginevra,Ginevra
+6,5,re,il re
+6,6,Ariodante,Ariodante
+6,6,Ginevra,Ginevra
+6,7,Ginevra,ella
+6,7,unknown_character,il padre
+6,7,Lurcanio,Lurcanio
+6,8,unknown_character,fratel
+6,8,Ginevra,Ginevra
+6,8,Lurcanio,Lurcanio
+6,13,Ariodante,Ariodante
+6,13,Lurcanio,il fratello
+6,13,Ginevra,Ginevra
+6,13,Polinesso,Polinesso
+6,14,Ariodante,Ariodante
+6,14,Ginevra,la figliuola
+6,14,Lurcanio,il fratel proprio
+6,15,Rinaldo,Rinaldo
+6,15,Duchessa d'Albania,la duchea d'Albania
+6,15,Ginevra,la sua figlia
+6,15,Polinesso,Polinesso
+6,16,Rinaldo,Rinaldo
+6,16,Dalinda,Dalinda
+6,16,Ruggiero,Ruggiero
+6,17,Ruggier,Ruggier
+6,18,Ruggier,l'augel
+6,19,unknown_character,"quella ove, dopo lungo strazio"
+6,19,unknown_character,la vergine Aretusa
+6,20,Ruggier,Ruggier
+6,20,unknown_character,il più gentil paese
+6,23,Ruggiero,Ruggier
+6,24,Ruggiero,Ruggier
+6,25,Ruggiero,Ruggiero
+6,26,Ruggiero,il destrier ch'avea lasciato
+6,27,unknown_character,quel mirto offeso
+6,28,unknown_character,quel mirto offeso
+6,29,Ruggiero,Ruggiero
+6,29,unknown_character,"spirto umano, o boschereccia dea"
+6,30,Ruggiero,Ruggiero
+6,30,unknown_character,bella fronda
+6,30,unknown_character,tuo vivace mirto
+6,31,Ruggiero,Ruggiero
+6,31,unknown_character,bella donna
+6,32,Ruggiero,tuа cortesia
+6,32,unknown_character,quel mirto
+6,38,Alcina,Alcina
+6,39,Alcina,"Ci venne incontra con allegra faccia, con modi graziosi e riverenti"
+6,40,Alcina,e ci mostrò quella maggior balena
+6,40,unknown_character,sirena
+6,41,Rinaldo,Rinaldo
+6,41,Dudon,Dudon
+6,41,Alcina,la fata Alcina
+6,41,Astolfo,la balena
+6,42,Rinaldo,Rinaldo
+6,42,Alcina,Alcina
+6,43,Alcina,Alcina
+6,44,Alcina,Alcina
+6,44,unknown_character,questa isola bella
+6,44,unknown_character,una sua sorella
+6,49,Rinaldo,io
+6,49,Alcina,Alcina
+6,50,Rinaldo,io
+6,50,Alcina,la fata
+6,51,Alcina,ella
+6,51,unknown_character,altri amanti
+6,52,unknown_character,signor
+6,52,Alcina,Alcina
+6,54,Ruggier,Ruggier
+6,54,Astolfo,Astolfo
+6,55,Ruggier,Lo fe' al meglio che seppe; e domandolli
+6,55,Logistilla,di Logistilla
+6,56,Ruggier,Ruggier
+6,56,unknown_character,"gente ardita, grossa e fiera compagnia"
+6,56,Alcina,Alcina
+6,57,Ruggier,Ruggier
+6,57,Astolfo,la sorte di Astolfo
+6,58,Ruggier,Ruggier
+6,58,Astolfo,il suo cavallo
+6,60,Ruggier,il guerrier forte
+6,63,capitano,il capitano
+6,64,Ruggiero,Ruggier
+6,64,unknown_character,"Un ch'avea umana forma i piedi e 'l ventre,/e collo avea di cane, orecchie e testa"
+6,70,Ruggiero,Ruggiero
+6,70,donne,donne
+6,72,Ruggier,Ruggier
+6,72,donzelle,donzelle
+6,75,Amori,Amori
+6,76,Ruggier,Ruggier
+6,76,quel that solea ubidire al vecchio Mauro,a un giovene che dietro lo menassi
+6,77,Ruggiero,Ruggier
+6,77,unknown_character,quelle due belle giovani amorose
+6,78,unknown_character,Erifilla
+6,80,Ruggiero,Ruggier
+6,81,Ruggiero,Ruggier
+6,81,le due giovani amorose,le donne
+6,81,Erifilla,la donna altiera
+7,2,Ruggiero,Ruggiero
+7,3,Erifilla,Erifilla
+7,4,Erifilla,Erifilla
+7,4,unknown_character,un grande Apulia
+7,5,Erifilla,Erifilla
+7,5,Ruggiero,Ruggier
+7,6,Erifilla,la gigantessa
+7,6,Ruggiero,Ruggier
+7,7,Erifilla,Erifilla
+7,7,Ruggiero,il buon Ruggier
+7,9,Alcina,La bella Alcina
+7,9,Ruggiero,Ruggier
+7,11,Alcina,"Di persona era tanto ben formata, quanto me' finger san pittori industri; con bionda chioma lunga et annodata: oro non è che più risplenda e lustri."
+7,12,Alcina,"Sotto due negri e sottilissimi archi son duo negri occhi, anzi duo chiari soli, pietosi a riguardare, a mover parchi;"
+7,13,Alcina,la bella Alcina
+7,13,Ruggiero,Ruggiero
+7,14,Alcina,"Bianca nieve è il bel collo, e 'l petto latte"
+7,15,Alcina,Mostran le braccia sua misura giusta
+7,16,Alcina,Avea in ogni sua parte un laccio teso
+7,16,Ruggiero,Ruggier
+7,21,Ruggiero,Ruggiero
+7,21,Alcina,Alcina
+7,21,Astolfo,Astolfo
+7,22,Ruggiero,Ruggiero
+7,23,Ruggiero,Ruggiero
+7,24,Ruggiero,Ruggiero
+7,25,Alcina,la bella donna
+7,26,Alcina,Alcina
+7,27,Ruggiero,il successor d'Astolfo
+7,28,Ruggiero,Ruggiero
+7,28,Alcina,lei
+7,29,Ruggiero,Ruggiero
+7,29,Alcina,Alcina
+7,30,Ruggiero,Ruggier
+7,30,Alcina,Alcina
+7,31,Ruggiero,Ruggier
+7,31,Alcina,l'innamorata Alcina
+7,37,Ruggiero,"ossa di Merlin profeta, e gridar tanto intorno a quella conca"
+7,38,Bradamante,"conca, dove eran l'ossa di Merlin profeta"
+7,38,Merlino,vocal tomba di Merlino
+7,39,Bradamante,quella maga che sempre vicino tenuto a Bradamante avea il pensiero
+7,40,Ruggiero,"su quel cavallo che reggier non potea, ch'era sfrenato"
+7,42,Ruggiero,gentil cavallier
+7,43,Ruggiero,esso
+7,44,Ruggiero,esso
+7,44,Alcina,Alcina
+7,45,colei,colei
+7,45,la sua maga,la sua maga
+7,45,Bradamante,Bradamante
+7,45,Ruggiero,il suo amante
+7,46,la giovane,la giovane
+7,46,la benigna maga,la benigna maga
+7,46,Ruggiero,il suo amante
+7,47,donna,donna
+7,47,Bradamante,Bradamante
+7,47,Ruggiero,l'annello del dito
+7,47,Alcina,Alcina
+7,48,Bradamante,Bradamante
+7,48,Ruggiero,il suo Ruggiero
+7,53,Ruggiero,lo
+7,53,Alcina,Alcina
+7,54,Ruggiero,gli
+7,54,Alcina,ne l'uno e ne l'altro già virile/braccio
+7,55,Ruggiero,Ruggier
+7,55,Alcina,colei
+7,56,Ruggiero,Ruggier
+7,56,Alcina,colei
+7,57,Ruggiero,Ruggiero
+7,57,Alcina,Alcina
+7,58,Ruggiero,te
+7,59,Ruggiero,tu
+7,59,Alcina,Alcina
+7,60,Ruggiero,tu
+7,62,Ippolito,Ippolito
+7,62,unknown_character,il fratel
+7,64,Alcina,costei che t'hai fatto regina
+7,64,Alcina,costei
+7,64,Alcina,Alcina
+7,69,Bradamante,Bradamante
+7,69,Ruggiero,Ruggiero
+7,70,Alcina,Alcina
+7,70,Ruggiero,Ruggier
+7,72,Ruggiero,Ruggier
+7,72,Melissa,Melissa
+7,72,Alcina,fata
+7,73,Alcina,Alcina
+7,73,Ecuba,Ecuba
+7,73,la Cumea,la Cumea
+7,74,Ruggiero,Ruggiero
+7,74,Alcina,Alcina
+7,75,Ruggiero,Ruggiero
+7,75,Alcina,Alcina
+7,75,Melissa,Melissa
+7,76,Ruggiero,Ruggiero
+7,76,Balisarda,Balisarda
+8,2,Angelica,chi l'annello d'Angelica
+8,3,Ruggiero,Ruggier
+8,3,unknown_character,le guardie
+8,4,Ruggiero,Ruggier
+8,4,unknown_character,un servi de la fata
+8,4,unknown_character,il can fido compagno
+8,5,Ruggiero,Ruggiero
+8,5,unknown_character,gli
+8,6,Ruggiero,Ruggiero
+8,6,unknown_character,colui
+8,6,unknown_character,l'augello
+8,7,Ruggiero,Ruggier
+8,7,unknown_character,quel
+8,8,Ruggiero,lo
+8,8,unknown_character,il can
+8,8,unknown_character,l'augello
+8,8,unknown_character,lo destrier
+8,9,Ruggiero,Ruggiero
+8,9,unknown_character,il servo
+8,9,unknown_character,quel villan
+8,10,Ruggiero,Ruggiero
+8,10,unknown_character,un servo
+8,10,unknown_character,un cane
+8,11,Ruggiero,Ruggier
+8,11,unknown_character,l'arme
+8,12,Ruggiero,Ruggier
+8,12,Alcina,Alcina
+8,13,Ruggiero,Ruggier
+8,13,Alcina,Alcina
+8,14,Melissa,Melissa
+8,15,Ruggiero,buon Ruggier
+8,16,Ruggiero,Ruggier
+8,16,duca degl'Inglesi,duca degl'Inglesi
+8,17,Ruggier,Ruggier
+8,17,Melissa,Melissa
+8,18,Melissa,Melissa
+8,18,Ruggier,Ruggier
+8,18,Astolfo,Astolfo
+8,18,Alcina,Alcina
+8,19,Ruggier,Ruggiero
+8,19,fata saggia,fata saggia
+8,21,Ruggiero,Ruggier
+8,22,Rinaldo,Rinaldo
+8,22,re,re
+8,22,la figliola,la figliola
+8,23,Rinaldo,Rinaldo
+8,23,re,re
+8,24,Rinaldo,figlio
+8,24,re,re
+8,25,Ruggiero,Ruggiero
+8,25,re,il re
+8,25,Beroicche,Beroicche
+8,26,Rinaldo,Rinaldo
+8,26,Carlo,Carlo
+8,26,Dio,Dio
+8,26,Tamigi,il bel Tamigi
+8,27,Rinaldo,Rinaldo
+8,27,Carlo,Carlo
+8,27,Otone,Oton
+8,27,principe di Vallia,il principe di Vallia
+8,27,Francia,Francia e Carlo
+8,27,Calesio,Calesio
+8,28,Rinaldo,Rinaldo
+8,28,principe di Vallia,il principe
+8,28,Amon,Amon
+8,28,re,al suo re
+8,28,gente marziale,gente marziale
+8,28,Bretagna,Bretagna
+8,28,isole intorno,de l'isole intorno
+8,33,eremita,l'eremita
+8,33,Angelica,Angelica
+8,34,Angelica,Angelica
+8,34,demone,il demon
+8,35,Angelica,la donna
+8,35,demone,il demonio
+8,36,Angelica,ella
+8,38,Angelica,Angelica
+8,39,Angelica,Angelica
+8,40,Angelica,me
+8,40,Fortuna,Fortuna
+8,42,Angelica,donna
+8,42,Angelica,io
+8,42,Angelica,mia
+8,42,Argalia,Argalia mio frate
+8,43,Angelica,io
+8,43,Angelica,m'hai tolto
+8,43,Angelica,onor
+8,43,Galafrone,il genitor mio Galafrone
+8,43,Agricane,re di Tartaria Agricane
+8,43,Angelica,io
+8,44,Angelica,la donna
+8,44,Angelica,io
+8,44,Angelica,mi
+8,44,unknown_character,l'eremita accanto
+8,45,Angelica,Angelica
+8,45,l'eremita,l'eremita
+8,46,Angelica,la donna
+8,46,l'eremita,padre
+8,47,Angelica,ella
+8,47,l'eremita,l'eremita
+8,48,Angelica,già resupina ne l'arena giace
+8,48,l'eremita,il vecchio
+8,49,Angelica,Angelica
+8,49,unknown_character,l'eremita
+8,50,unknown_character,quel pigro rozzon
+8,50,Angelica,la donna
+8,53,il padre,il padre
+8,53,la testa,la testa
+8,54,Proteo,Proteo
+8,54,la sua donna,la sua donna
+8,55,le persone,le persone
+8,56,una donzella,una donzella
+8,56,la morta,la morta
+8,57,Proteo,Proteo
+8,57,una fanciulla,una si porte
+8,58,Proteo,Proteo
+8,58,donne,contra le donne
+8,58,l'orca monstruosa,l'orca monstruosa
+8,59,misere donzelle,misere donzelle
+8,59,le genti,per far de le straniere
+8,60,donne,Molte donne
+8,70,Carlo,il vecchio Carlo
+8,71,Orlando,Orlando
+8,72,Orlando,sua
+8,72,unknown_character,la donna sua
+8,77,Angelica,speranza mia
+8,77,Angelica,tu soletta
+8,77,Angelica,l'animo casto
+8,77,Angelica,il fior
+8,78,Orlando,io
+8,78,Orlando,l'alma disperata
+8,79,Orlando,tu le palpèbre
+8,79,Orlando,Orlando
+8,80,Angelica,il bello avorio
+8,80,Angelica,la nativa purpura
+8,80,Angelica,le due chiare stelle
+8,82,Orlando,l'infelice
+8,82,Angelica,la donna sua
+8,83,Orlando,il suo
+8,83,Angelica,la donzella
+8,84,Orlando,egli
+8,84,Angelica,di lei
+8,84,Brigliadoro,Brigliadoro
+8,85,Orlando,lui
+8,85,unknown_character,uno amostante
+8,86,Orlando,il paladin
+8,86,unknown_character,lo zio
+8,86,Brandimarte,il fido suo compagno
+8,87,Carlo,Carlo
+8,87,Orlando,il suo nipote
+8,88,Brandimarte,Brandimarte
+8,88,Orlando,Orlando
+8,88,Fiordiligi,Fiordiligi
+8,89,Orlando,Era questa una donna che fu molto da lui diletta
+8,90,Orlando,"di costumi, di grazia e di bel volto dotata e d'accortezza e di prudenza: e se licenzia or non n'aveva tolto"
+8,91,Orlando,"Il qual, poi che mutato ebbe d'Almonte le gloriose insegne"
+8,91,unknown_character,a un capitan che vi facea la scorta
+9,1,Amore,questo crudele e traditore Amore
+9,1,Orlando,Orlando
+9,1,Orlando,il suo signore
+9,2,io,io
+9,2,my beloved,il mio ben
+9,3,the count,il conte
+9,3,Durindana,Durindana
+9,4,Orlando,Orlando
+9,4,his beloved,la sua donna
+9,5,Il conte Orlando,Il conte Orlando
+9,5,l'esercito moresco,l'esercito moresco
+9,5,gli avversari,gli avversari
+9,5,chiunque possa essere sveglio,chiunque possa essere sveglio
+9,6,Il conte Orlando,Il conte Orlando
+9,6,la donna amata,la donna amata
+9,6,Uvernia,Uvernia
+9,6,Guascogna,Guascogna
+9,6,Provenza,Provenza
+9,6,Bretagna,Bretagna
+9,6,Picardi,Picardi
+9,6,Spagna,Spagna
+9,7,Orlando,Orlando
+9,7,la pianta,la pianta
+9,7,gli augelli,gli augelli
+9,8,Orlando,Orlando
+9,8,il fiume,il fiume
+9,8,i Normandi,i Normandi
+9,8,i Britoni,i Britoni
+9,8,il mar cheto,il mar cheto
+9,8,l'impeto de l'acqua,l'impeto de l'acqua
+9,9,Orlando,il paladin
+9,10,Orlando,cavallier
+9,10,unknown_character,una donzella
+9,11,Orlando,cavallier
+9,18,unknown_character,un vecchio
+9,19,unknown_character,una donzella
+9,20,Orlando,Orlando
+9,20,unknown_character,la donzella
+9,25,Bireno,il mio fedele amante
+9,25,Arbante,nomato Arbante
+9,26,Bireno,all'amante mio
+9,27,unknown_character,il superbo re di Frisa
+9,28,unknown_character,l'antica gente
+9,28,unknown_character,la nuova
+9,33,re di Frisa,il qual m'ha dui fratelli e 'l padre morto
+9,33,suo figlio Arbante,a cui già la promessa aveva fatta
+9,34,gente mia,"tormi: chi priega, e chi mi fa protesto"
+9,35,Frisone,presero accordo col Frisone
+9,36,Arbante,mi faccia moglie
+9,37,unknown_character,mio padre
+9,37,unknown_character1,un fratello
+9,37,unknown_character2,l'altro
+9,38,unknown_character,Bireno
+9,38,unknown_region,Fiandra
+9,38,unknown_character,il re di Frisa
+9,39,unknown_character,Bireno
+9,39,unknown_region,Biscaglia
+9,39,unknown_character,il re di Frisa
+9,40,unknown_character,il re frisone
+9,40,unknown_character,il duca
+9,41,sposo,lo sposo
+9,41,io,io
+9,42,re Cimosco,re Cimosco
+9,42,il re di Frisa,il re di Frisa
+9,42,fratello,l'uno e l'altro mio fratello
+9,42,io,me
+9,43,compagno,il mio compagno
+9,43,fratello,suo fratello
+9,44,re di Frisa,il re di Frisa
+9,45,unknown_character,il figliuol
+9,46,Bireno,Bireno
+9,47,Bireno,Bireno
+9,48,unknown_character,i guardiani
+9,48,unknown_character,quell'empio
+9,49,Bireno,il mio caro consorte
+9,50,Bireno,per lui
+9,50,mio padre,mio padre e' miei fratelli
+9,50,unknown_character,i miei fratelli
+9,51,Bireno,per lui
+9,52,Bireno,Bireno
+9,57,Orlando,Orlando
+9,57,la donzella,la donzella
+9,58,Orlando,Orlando
+9,58,Bireno,Bireno
+9,59,Orlando,Orlando
+9,59,unknown_character,colei che si querela
+9,59,unknown_character,il re di Frisa
+9,60,Orlando,il paladino
+9,60,unknown_character,quel Brigliador
+9,61,Orlando,Orlando
+9,61,people of Dordrecht,di molta gente armata
+9,62,Orlando,un cavalliero errante
+9,62,king of Dordrecht,il re
+9,62,donzella,la donna
+9,63,king of Dordrecht,quel
+9,63,Bireno,Bireno
+9,64,Orlando,il paladino
+9,64,thirty men,trenta uomini
+9,65,il traditore,il traditore
+9,65,i cavalli e i fanti,cavalli e i fanti
+9,65,il re di Frisa,il re di Frisa
+9,66,il re di Frisa,il re di Frisa
+9,67,il re Cimosco,il re Cimosco
+9,67,Orlando,Orlando
+9,68,il cavallier d'Anglante,il cavallier d'Anglante
+9,68,unknown_character,uno
+9,69,Orlando,Orlando
+9,70,Orlando,Orlando
+9,71,Cimosco,Cimosco
+9,71,Orlando,Orlando
+9,71,unknown_character,il re frison
+9,72,Orlando,Orlando
+9,72,unknown_character,il suo destrier
+9,72,unknown_character,quella plebe bassa
+9,72,unknown_character,il fellon
+9,73,Orlando,paladin
+9,74,Cimosco,Cimosco
+9,74,unknown_character,conte
+9,76,unknown_character,baron
+9,76,unknown_character,suo fedel campion
+9,77,Orlando,Orlando
+9,77,il cavalliero,il cavalliero
+9,77,il re frison,il re frison
+9,79,Orlando,Orlando
+9,79,il re frison,il re frison
+9,80,Orlando,Orlando
+9,80,il re frison,lo
+9,90,unknown_character,lo
+9,91,unknown_character,lo
+9,94,unknown_character,le nozze
+10,10,Olimpia,Olimpia
+10,10,Bireno,Bireno
+10,5,Bireno,che di tanta bontà fu a lei mercede
+10,5,Olimpia,che di tanta bontà fu a lei mercede
+10,8,questi gioveni,questi gioveni
+10,8,donne,"de la vittoria, che, di donne, serve"
+10,10,Bireno,Bireno
+10,10,fratel,fratel
+10,10,unknown_character,il re di Frisa
+10,11,Bireno,Bireno
+10,11,Olimpia,Olimpia
+10,12,Bireno,egli
+10,12,Olimpia,lei
+10,13,Bireno,"ne morrà, se troppo in lungo il mena:\npur fin che giunga il dì c'ha statuito"
+10,13,Olimpia,"Olimpia, non che l'ami"
+10,14,Bireno,non è chi questo in mala parte note
+10,14,Olimpia,l'altra
+10,15,Bireno,I modi di Bireno
+10,17,Olimpia,Olimpia
+10,17,Bireno,l'infedel Bireno
+10,18,Olimpia,Olimpia
+10,19,Bireno,il falso amante
+10,20,Olimpia,la meschina Olimpia
+10,20,Bireno,Bireno
+10,25,Bireno,"dove non potea la debil voce, supliva il pianto e 'l batter palma a palma. - Dove fuggi, crudel, così veloce? Non ha il tuo legno la debita salma."
+10,26,Olimpia,"i venti che portavano le vele per l'alto mar di quel giovene infido, portavano anco i prieghi e le querele de l'infelice Olimpia, e 'l pianto e 'l grido"
+10,27,Bireno,o perfido Bireno
+10,27,Olimpia,Iersera desti insieme a dui ricetto; perché insieme al levar non siamo dui?
+10,28,Olimpia,"Uomo non veggio qui, non ci veggio opra donde io possa stimar ch'uomo qui sia; nave non veggio, a cui salendo sopra, speri allo scampo mio ritrovar via"
+10,34,Olimpia,Olimpia
+10,34,unknown_character,Ecuba
+10,34,unknown_character,Polidoro
+10,35,Ruggier,Ruggier
+10,36,Olimpia,Olimpia
+10,36,unknown_character,le tre donne
+10,36,unknown_character,Alcina
+10,38,Ruggiero,Ruggiero
+10,39,Ruggiero,Ruggiero
+10,39,unknown_character,l'altra
+10,40,unknown_character,la terza d'elle
+10,40,Ruggiero,Ruggier
+10,49,Ella,Ella
+10,49,Ruggier,Ruggier
+10,50,il nocchier di Logistilla,il nocchier di Logistilla
+10,50,Ruggier,Ruggier
+10,51,un ch'era alla veletta,un ch'era alla veletta
+10,51,l'armata d'Alcina,l'armata d'Alcina
+10,51,Ruggier,Ruggier
+10,52,Logistilla,Logistilla
+10,52,Andronica,la valorosa Andronica
+10,52,Fronesia,la saggia Fronesia
+10,52,Dicilla,l'onestissima Dicilla
+10,52,Sofrosina,Sofrosina casta
+10,52,unknown_character,"che, come aggia"
+10,53,Alcina,Alcina
+10,54,Alcina,Alcina
+10,55,Alcina,Alcina
+10,55,Ruggiero,Ruggier
+10,56,Alcina,Alcina
+10,56,Cloto,Cloto
+10,56,Didon,Didon
+10,56,la regina splendida del Nilo,la regina splendida del Nilo
+10,57,Ruggiero,Ruggiero
+10,57,Alcina,Alcina
+10,63,Logistilla,Logistilla
+10,64,Astolfo,Astolfo
+10,64,Ruggier,Ruggier
+10,64,Melissa,Melissa
+10,69,Ruggiero,Ruggier
+10,70,unknown_character,una fata
+10,71,unknown_character,l'Imavo
+10,71,unknown_character,Sericana
+10,71,unknown_character,Sarmazia
+10,71,unknown_character,Asia
+10,71,unknown_character,Europa
+10,71,unknown_character,Russi
+10,71,unknown_character,Pruteni
+10,71,unknown_character,Pomeria
+10,72,Ruggiero,Ruggier
+10,72,unknown_character,i Pollacchi
+10,72,unknown_character,gli Ungari
+10,72,unknown_character,i Germani
+10,74,Rinaldo,Rinaldo
+10,75,Ruggiero,Ruggier
+10,75,unknown_character,un cavallier
+10,77,Leonetto,il gran capitano
+10,78,Ricardo,"Ricardo, di Varvecia conte"
+10,78,unknown_character,del duca di Glocestra
+10,78,unknown_character,del duca di Chiarenza
+10,78,unknown_character,del duca d'Eborace
+10,79,unknown_character,del duca di Nortfozia
+10,79,unknown_character,del buon conte di Cancia
+10,79,unknown_character,del conte di Pembrozia
+10,79,unknown_character,del duca di Sufolcia
+10,79,unknown_character,del conte d'Esenia
+10,79,unknown_character,del conte di Norbelanda
+10,80,unknown_character,il conte d'Arindelia
+10,80,unknown_character,il marchese di Barclei
+10,80,unknown_character,il conte di Marchia
+10,80,unknown_character,il conte di Ritmonda
+10,80,unknown_character,di Dorsezia
+10,80,unknown_character,di Antona
+10,81,Raimondo,"Raimondo, il conte di Devonia"
+10,81,il can quel d'Erbia,il can quel d'Erbia
+10,81,un orso quel d'Osonia,un orso quel d'Osonia
+10,81,il ricco prelato di Battonia,la croce che là vedi cristallina
+10,81,duca Ariman di Sormosedia,"un bigio, un verde, un giallo, e di nero e d'azzur listato un panno"
+10,82,Gofredo,Gofredo
+10,82,Enrigo,Enrigo
+10,82,Ermante,Ermante
+10,82,Odoardo,Odoardo
+10,83,duca di Bocchingamia,Duca di Bocchingamia
+10,83,Enrigo,Enrigo ha la contea di Sarisberia
+10,83,Burgenia,signoreggia Burgenia il vecchio Ermante
+10,83,Croisberia,quello Odoardo è conte di Croisberia
+10,83,Zerbin,"trenta mila Scotti, da Zerbin"
+10,84,il re di Scozia,Vedi tra duo unicorni il gran leone
+10,84,Zerbino,Zerbino ivi s'accampa
+10,84,Roscia,"Non è in cui tal virtù, tal grazia luca, o tal possanza: et è di Roscia duca"
+10,85,conte d'Ottonlei,il conte d'Ottonlei
+10,86,Alcabrun,Alcabrun
+10,86,duca di Trasfordia,il duca di Trasfordia
+10,86,Lurcanio,Lurcanio
+10,86,duca d'Albania,il duca d'Albania
+10,86,conte di Boccania,l'insegna del conte di Boccania
+10,87,Forbesse,Signoreggia Forbesse
+10,87,Armano,Armano
+10,87,conte d'Erelia,il conte d'Erelia
+10,87,conte di Childera,il conte di Childera
+10,87,conte di Desmonda,il conte di Desmonda
+10,88,unknown_character,Carlo
+10,90,Ruggier,Ruggier
+10,90,bestia,"uno et un altro a lui, per mirar quella bestia sopra cui siede, unica o rara"
+10,91,Ruggier,Ruggier
+10,91,Inglesi,gl'Inglesi
+10,92,Ibernia,Ibernia
+10,92,santo vecchiarel,il santo vecchiarel
+10,92,Angelica,Angelica
+10,96,Ruggiero,Ruggiero
+10,97,Ruggiero,Ruggiero
+10,97,Bradamante,Bradamante
+10,98,Ruggiero,O donna
+10,98,Bradamante,ella
+10,99,Bradamante,ella
+10,100,unknown_character,la bestia orrenda
+10,100,Bradamante,la donna
+10,106,unknown_character,l'uno
+10,106,unknown_character,l'altro
+10,107,Ruggiero,Ruggier
+10,107,unknown_character,la donna
+10,108,Ruggiero,Ruggier
+10,108,Bradamante,Bradamante
+10,108,unknown_character,Melissa
+10,108,Alcina,Alcina rea
+10,109,Angelica,Angelica
+10,109,Ruggiero,Ruggiero
+10,110,Ruggiero,Ruggier
+10,110,mostro marino,mostro
+10,111,Ruggiero,signor
+10,111,bella donna,la donna
+10,112,Ruggiero,Ruggier
+10,112,mostro marino,la fera
+10,112,bella donna,la donzella
+10,114,Ruggiero,bramoso cavallier
+11,2,Ruggiero,Ruggier
+11,2,Angelica,Angelica gentil
+11,3,Ruggiero,Ruggier
+11,3,Angelica,la donna
+11,3,Bradamante,Bradamante
+11,3,Zenocrate,Zenocrate
+11,4,Angelica,Questo è l'annel ch'ella portò
+11,4,Brunello,Brunello
+11,4,Astolfo,Astolfo paladino
+11,4,Malagigi,Malagigi
+11,4,Merlino,Merlino
+11,4,Orlando,Orlando
+11,4,Dragontina,Dragontina
+11,5,Brunel,Brunel
+11,5,Agramante,Agramante
+11,6,Angelica,la donna
+11,6,Ruggiero,Ruggier
+11,7,Ruggiero,Ruggier
+11,7,Angelica,la donna
+11,8,Ruggiero,io
+11,8,Angelica,ingrata damigella
+11,13,Ruggiero,Ruggiero
+11,14,Ruggiero,Questo
+11,15,Ruggiero,"indosso l'arme, e lo scudo alle spalle"
+11,16,unknown_character,l'uno
+11,16,unknown_character,l'altro
+11,22,unknown_character,l'umana natura
+11,22,Eva,Eva
+11,23,unknown_character,gli Alamanni
+11,23,unknown_character,il demonio
+11,28,Ruggiero,il cavallier ch'in fretta
+11,29,Orlando,paladino
+11,30,Orlando,Orlando
+11,30,unknown_character,suo nochiero
+11,30,unknown_character,il re d'Ibernia
+11,31,Orlando,egli
+11,31,unknown_character,suo nochiero
+11,32,Orlando,egli
+11,33,Orlando,Orlando
+11,33,unknown_character,"un donga, nuda come nacque"
+11,34,Orlando,Orlando
+11,35,Orlando,Orlando
+11,35,unknown_character,la fera
+11,36,Orlando,Orlando
+11,36,unknown_character,la donzella
+11,36,unknown_character,l'orca
+11,37,Orlando,Orlando
+11,37,unknown_character,l'orca
+11,38,Orlando,Orlando
+11,38,unknown_character,l'orca
+11,39,Orlando,il paladin
+11,39,unknown_character,l'orca
+11,40,Orlando,il cavallier di Francia
+11,40,unknown_character,l'acqua
+11,45,Melicerta,Melicerta
+11,45,Ino,Ino
+11,45,Nereide,le Nereide
+11,45,Glauci,Glauci
+11,45,Tritoni,Tritoni
+11,45,Orlando,Orlando
+11,45,unknown_character,il pesce orrendo
+11,46,unknown_character,l'isola
+11,46,unknown_character,quella battaglia strana
+11,47,Orlando,Orlando
+11,47,unknown_character,l'onda
+11,48,Orlando,Orlando
+11,48,unknown_character,chi d'una fromba
+11,48,unknown_character,chi d'un arco
+11,48,unknown_character,chi d'asta
+11,48,unknown_character,chi di spada
+11,49,Orlando,il paladin
+11,49,unknown_character,l'orso
+11,50,Orlando,Orlando
+11,50,unknown_character,quei villani
+11,51,Orlando,Orlando
+11,51,unknown_character,gli altri
+11,52,unknown_character,quei d'Irlanda
+11,52,unknown_character,quel popul
+11,54,Orlando,Orlando
+11,54,Olimpia,Olimpia
+11,55,Orlando,Orlando
+11,55,Olimpia,Olimpia
+11,56,Orlando,voi
+11,56,Olimpia,io
+11,61,Orlando,Orlando
+11,61,Oberto,il conte
+11,62,Orlando,Orlando
+11,62,Oberto,lo re
+11,63,Orlando,Orlando
+11,63,Oberto,il re
+11,63,Olimpia,la giovane
+11,63,Bireno,Bireno
+11,64,Orlando,Orlando
+11,64,Olimpia,la donna
+11,66,Amore,Amore
+11,66,unknown_character,il garzon
+11,67,Olimpia,Olimpia
+11,68,Olimpia,le nievi intatte
+11,68,Olimpia,le poppe ritondette
+11,70,Vener,Vener
+11,70,Elena,Elena
+11,72,Bireno,Bireno
+11,72,Oberto,Oberto
+11,77,Olimpia,che ella non v'era si chiarì di corto
+11,77,Bireno,di vendicarsi di Bireno
+11,78,Olimpia,Olimpia
+11,78,re,al re
+11,79,Olimpia,Olimpia Oberto
+11,79,unknown_character,il re
+11,79,unknown_character,l'altro di Scozia
+12,1,Cerere,Cerere
+12,1,la madre Idea,la madre Idea
+12,1,Encelado,Encelado
+12,2,Cerere,Cerere
+12,2,Angelica,Angelica
+12,3,Orlando,Orlando
+12,3,Cerere,l'Eleusina dea
+12,3,Angelica,Angelica
+12,4,unknown_character,una voce
+12,4,unknown_character,un gran destriero
+12,10,Orlando,il conte Orlando
+12,10,unknown_character,Angelica
+12,10,unknown_character,quel ladro
+12,11,Orlando,il conte Orlando
+12,11,Ferraù,Ferraù
+12,11,Brandimarte,Brandimarte
+12,11,Gradasso,il re Gradasso
+12,11,Sacripante,re Sacripante
+12,13,Orlando,Orlando
+12,14,Orlando,Orlando
+12,14,Angelica,Angelica
+12,15,Orlando,Orlando
+12,15,Angelica,Angelica
+12,16,Orlando,Orlando
+12,16,Angelica,questa...che chieggia aiuto
+12,17,Ruggier,Ruggier
+12,17,Orlando,Orlando
+12,18,il gran gigante,il gran gigante
+12,18,la donna,la donna
+12,19,Ruggier,Ruggier
+12,19,Orlando,Orlando
+12,19,Gradasso,Gradasso
+12,20,Ruggier,la donna di Dordona
+12,20,Angelica,Angelica
+12,29,Ferraù,Ferraù
+12,29,Orlando,Orlando
+12,29,Angelica,lei
+12,30,Ferraù,Ferraù
+12,30,Orlando,Orlando
+12,31,Ferraù,Ferraù
+12,31,Orlando,Orlando
+12,33,Atlante,Atlante
+12,33,guerrieri,i guerrieri
+12,33,Angelica,la donzella
+12,34,Angelica,l'annel
+12,34,Orlando,Orlando
+12,34,Sacripante,Sacripante
+12,35,Angelica,lei
+12,35,Orlando,Orlando
+12,35,Sacripante,Sacripante
+12,36,Angelica,Angelica
+12,36,Orlando,quelli
+12,36,Sacripante,quelli
+12,37,Angelica,la donzella
+12,37,Orlando,Orlando
+12,37,Ferraù,Ferraù
+12,37,Sacripante,Sacripante
+12,38,Ferraù,Ferraù
+12,38,Orlando,agli altri dui
+12,39,Orlando,Orlando
+12,39,Ferraù,Ferraù
+12,40,Orlando,io
+12,40,Ferraù,Ferraù
+12,41,Orlando,Orlando
+12,41,re di Circassia (Sacripante),il re
+12,42,Ferraù,Ferraù
+12,42,Orlando,voi
+12,43,Ferraù,ti
+12,43,Orlando,Orlando
+12,44,Ferraù,Già molte
+12,44,Orlando,Orlando
+12,45,Orlando,Orlando
+12,45,Ferraù,Ferraù
+12,46,Orlando,l'elmo
+12,46,Ferraù,Ferraù
+12,47,Orlando,Orlando
+12,47,Ferraù,Ferraù
+12,48,Ferraù,Ferraù
+12,49,Orlando,il principe d'Anglante
+12,50,Orlando,Orlando
+12,50,Ferraù,Ferraù
+12,51,Angelica,Angelica
+12,51,il re di Circassia,il re di Circassia
+12,52,unknown_character,ella
+12,52,Orlando,i duo guerrier
+12,53,il conte,il conte
+12,53,Orlando,Orlando
+12,54,Ferraù,Ferraù
+12,54,Orlando,Orlando
+12,54,il cavallier,il cavallier
+12,55,Ferraù,Ferraù
+12,55,il Circasso,il Circasso
+12,56,Ferraù,Ferraù
+12,56,il Circasso,il Circasso
+12,56,Angelica,Angelica
+12,57,Angelica,Angelica
+12,58,Angelica,Angelica
+12,58,Ferrāu,Il cavallier di Spagna
+12,59,Ferrāu,Ferraū
+12,60,Ferrāu,Lo
+12,60,Orlando,l'elmo del conte
+12,61,Ferraù,Ferraù
+12,61,Angelica,Angelica
+12,61,Orlando,elmo d'Orlando
+12,62,Ferraù,Ferraù
+12,62,conte,conte
+12,62,Orlando,elmetto che fu d'Orlando
+12,63,Angelica,Angelica
+12,63,conte,quel conte
+12,63,Orlando,l'elmo di Orlando
+12,64,she,io
+12,64,Orlando,l'elmo suo di Orlando
+12,65,Angelica,Angelica
+12,66,the prince d'Anglante,il principe d'Anglante
+12,66,Ferraù,Ferraù
+12,66,Sacripante,Sacripante
+12,67,the prince d'Anglante,il principe d'Anglante
+12,68,Orlando,Orlando
+12,69,Manilardo,Manilardo
+12,69,il Saracin canuto,il Saracin canuto
+12,69,re di Norizia,re di Norizia
+12,69,Alzirdo,Alzirdo
+12,69,il re di Tremisen,il re di Tremisen
+12,70,Agramante,Agramante
+12,70,questi,questi
+12,70,l'altro,l'altro
+12,71,Agramante,Agramante
+12,71,quelli,quelli
+12,71,il re Marsilio,il re Marsilio
+12,72,Agramante,Agramante
+12,72,quelli,quelli
+12,73,il re di Tremisenne,il re di Tremisenne
+12,73,quello de la Norizia,quello de la Norizia
+12,73,Orlando,Orlando
+12,73,colei,colei
+12,74,Alzirdo,Alzirdo
+12,74,il dio de l'arme,il dio de l'arme
+12,75,Alzirdo,Alzirdo
+12,75,il principe d'Anglante,il principe d'Anglante
+12,76,la turba,la turba
+12,76,il conte,il conte
+12,77,Orlando,il conte
+12,78,Orlando,quel
+12,79,Orlando,quella fulminea spada
+12,80,Orlando,In man d'Orlando
+12,80,Morte,Morte
+12,81,Orlando,lui
+12,82,Virtude,Virtude
+12,82,re di Norizia,il re di Norizia
+12,82,Orlando,il paladin di Francia
+12,83,Orlando,egli
+12,83,re Manilardo,re Manilardo
+12,84,Orlando,gli altri
+12,89,Orlando,Orlando
+12,89,Brigliadoro,Brigliadoro
+12,91,una donna,una donna
+12,92,Orlando,Orlando
+12,92,una vecchia,una vecchia
+12,93,Orlando,Orlando
+12,93,una giovane donna,la vergine
+12,93,una vecchia,una vecchia
+12,93,un uom tanto feroce,un uom tanto feroce
+12,94,Orlando,Signor
+12,94,una giovane donna,la vergine

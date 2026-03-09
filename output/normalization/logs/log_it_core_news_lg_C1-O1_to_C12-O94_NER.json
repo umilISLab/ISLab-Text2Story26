@@ -1,0 +1,111 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 40,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 22,
+        "score": 0.933
+    },
+    {
+        "retained_name": "AMON",
+        "retained_count": 5,
+        "subsumed_name": "AMONE",
+        "subsumed_count": 3,
+        "score": 0.889
+    },
+    {
+        "retained_name": "SIGNOR",
+        "retained_count": 5,
+        "subsumed_name": "SIGNORE",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 5,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 4,
+        "score": 0.923
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 3,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 3,
+        "score": 0.889
+    },
+    {
+        "retained_name": "SARACIN",
+        "retained_count": 2,
+        "subsumed_name": "SARACINI",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "LEGGIER",
+        "retained_count": 2,
+        "subsumed_name": "LEGGER",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "VIEN",
+        "retained_count": 2,
+        "subsumed_name": "AVIEN",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "OTON",
+        "retained_count": 2,
+        "subsumed_name": "OTONE",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "MONTALBANO",
+        "retained_count": 1,
+        "subsumed_name": "MONTEALBANO",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "retained_name": "LASCIÀN",
+        "retained_count": 1,
+        "subsumed_name": "LASCIN",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "TIEN_RUGGIER",
+        "retained_count": 1,
+        "subsumed_name": "TENEA_RUGGIER",
+        "subsumed_count": 1,
+        "score": 0.88
+    },
+    {
+        "retained_name": "MAURO",
+        "retained_count": 1,
+        "subsumed_name": "AURO",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "RE_DI",
+        "retained_count": 1,
+        "subsumed_name": "RE_D",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "MORI",
+        "retained_count": 1,
+        "subsumed_name": "MORIR",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 15
+    }
+]

@@ -1,0 +1,26 @@
+pipeline:
+  mode: "summarizer"  # Toggle: "baseline" or "summarizer"
+  data_path: "data/orlando_furioso.json"
+  summary_file: "output/summarization/Qwen2.5-72B-Instruct_C1-O1_to_C12-O94_batch4_summarizer.json" #or "output/summarization/Meta-Llama-3.1-70B-Instruct_C1-O1_to_C12-O94_batch4_summarizer.json"
+  min_canto: 1
+  min_stanza: 1
+  max_canto: 12
+  max_stanza: 94
+  batch_size: 4
+  use_memory: true
+
+
+llm:
+  model: "meta-llama/Meta-Llama-3.1-70B-Instruct" #other models: "Qwen/Qwen2.5-72B-Instruct", "mistralai/Mixtral-8x7B-Instruct-v0.1", "meta-llama/Meta-Llama-3.1-8B-Instruct" 
+  temperature: 0.1
+
+
+normalization:
+  similarity_threshold: 0.83
+  target_path: "output/baseline/Qwen2.5-72B-Instruct_C1-O1_to_C12-O94_batch8_baseline_wMemQwen.csv"
+  
+
+evaluation:
+  ground_truth_path: "data/GroundTruth_OF_1-12.csv"
+  target_path: "output/normalization/plain/Qwen2.5-72B-Instruct_C1-O1_to_C12-O94_batch8_baseline_wMemQwen_normalized.csv"
+  similarity_threshold: 0.83

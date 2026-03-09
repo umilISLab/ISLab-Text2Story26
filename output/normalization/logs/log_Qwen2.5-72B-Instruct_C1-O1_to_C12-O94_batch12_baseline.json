@@ -1,0 +1,69 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 196,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 7,
+        "score": 0.933
+    },
+    {
+        "retained_name": "PALADINO",
+        "retained_count": 7,
+        "subsumed_name": "PALADIN",
+        "subsumed_count": 3,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SARACIN",
+        "retained_count": 6,
+        "subsumed_name": "SARACINO",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "MERLIN",
+        "retained_count": 6,
+        "subsumed_name": "MERLINO",
+        "subsumed_count": 5,
+        "score": 0.923
+    },
+    {
+        "retained_name": "AMON",
+        "retained_count": 3,
+        "subsumed_name": "AMONE",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 3,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "BRIGLIADORO",
+        "retained_count": 3,
+        "subsumed_name": "BRIGLIADOR",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "retained_name": "DEMON",
+        "retained_count": 2,
+        "subsumed_name": "DEMONI",
+        "subsumed_count": 1,
+        "score": 0.909
+    },
+    {
+        "retained_name": "GALAFRONE",
+        "retained_count": 1,
+        "subsumed_name": "GALAFRON",
+        "subsumed_count": 1,
+        "score": 0.941
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 9
+    }
+]

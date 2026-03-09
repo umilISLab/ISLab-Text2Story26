@@ -1,0 +1,1318 @@
+canto,stanza,character_name
+1,1,Troiano
+1,1,Carlo
+1,1,Agramante
+1,1,"Mori
+d'Africa"
+1,3,Ippolito
+1,3,Erculea
+1,5,Orlando
+1,5,Tartaria
+1,5,Carlo
+1,5,Lamagna
+1,6,Orlando
+1,6,Marsilio
+1,6,Agramante
+1,7,estinguer vòlse
+1,7,"eoi
+avea difesa"
+1,8,Orlando
+1,8,Rinaldo
+1,8,Carlo
+1,10,Fortuna
+1,10,venìa
+1,11,Angelica
+1,11,venìa
+1,12,Baiardo
+1,12,paladin gagliardo
+1,12,Amon
+1,13,palafreno
+1,14,Ferraù
+1,16,Rinaldo
+1,17,reggerian gl'incudi
+1,17,Cominciâr
+1,18,Montalbano
+1,18,por
+1,19,tardar
+1,19,Disse
+1,21,Amone
+1,21,Angelica galoppa
+1,22,Eran
+1,22,destrier
+1,22,van
+1,23,Ferraù
+1,23,Rinaldo
+1,26,aggrevi
+1,26,Ferraù
+1,27,Angelica
+1,27,Fortuna
+1,28,Orlando
+1,28,Rinaldo
+1,30,Orlando
+1,30,Lanfusa
+1,30,Aspramonte
+1,31,Rinaldo
+1,32,Angelica
+1,32,Rinaldo
+1,33,cerri sentia
+1,33,Rinaldo
+1,34,triema
+1,34,veduta
+1,36,Quivi
+1,36,Rinaldo
+1,40,Sospirando piangea
+1,40,Signore
+1,43,côrre
+1,44,Ah
+1,44,Fortuna
+1,45,Sacripante
+1,46,Orlando
+1,46,Moro
+1,47,Angelica
+1,47,Carlo
+1,48,Angelica
+1,49,assonna
+1,52,Diana
+1,54,tosto
+1,55,Orlando
+1,55,re de' Sericani
+1,57,tacito
+1,57,Fortuna
+1,57,Sacripante
+1,58,matutina rosa
+1,60,cimiero
+1,60,Re Sacripante
+1,61,Sacripante
+1,63,saracin
+1,65,Angelica
+1,66,Muto
+1,68,Sacripante
+1,68,parea
+1,69,Rispose Sacripante
+1,69,"-
+Et"
+1,70,Bradamante
+1,71,tacito
+1,71,Angelica
+1,71,destrier
+1,72,adorno
+1,72,guernito
+1,73,Baiardo
+1,75,Baiardo
+1,75,Rinaldo
+1,76,Sacripante
+1,76,Baiardo
+1,76,destrier
+1,77,Amone
+1,78,Angelica
+1,78,Rinaldo
+1,79,Sacripante
+1,79,Rinaldo
+1,80,vui
+1,81,Rinaldo
+2,2,Rinaldo Angelica
+2,3,convegna
+2,3,Scendi
+2,3,caro costallo
+2,3,Rinaldo al Saracin
+2,8,Vulcano
+2,8,Baiardo
+2,8,leggier
+2,10,Sacripante
+2,10,Rinaldo
+2,10,Taglial Fusberta
+2,11,Rinaldo
+2,11,tardar
+2,12,Rinaldo
+2,12,Volta
+2,13,parea
+2,14,fraticel
+2,14,Rinaldo
+2,15,legger
+2,16,Orlando
+2,17,Orlando
+2,18,giurar
+2,18,isdegno
+2,18,Rinaldo
+2,18,giungea Orlando
+2,19,Dio
+2,19,ntoppa
+2,20,Rinaldo
+2,20,giva
+2,20,guidar
+2,22,Ferraù
+2,22,Rinaldo
+2,23,"Rinaldo
+de la donzella"
+2,23,Baiardo anco
+2,23,Rinaldo
+2,24,Carlo
+2,25,cavamenti
+2,26,Spaccia Rinaldo
+2,26,Carlo
+2,27,gir
+2,27,Rinaldo
+2,27,Carlo
+2,28,bagnar
+2,29,van
+2,30,Rinaldo
+2,30,Bradamante
+2,31,Amone
+2,31,Rinaldo
+2,31,Beatrice
+2,31,Sacripante
+2,31,Carlo
+2,32,d'Agolante
+2,32,leone
+2,32,Agramante
+2,32,Ruggiero
+2,32,Fortuna
+2,33,Bradamante gìa
+2,34,Quivi
+2,34,adorno
+2,34,ber
+2,35,tacito
+2,36,altier
+2,37,Carlo Marsilio attendea
+2,37,Signor
+2,37,venìa
+2,38,Tosto
+2,39,pulcin
+2,40,parea
+2,40,Amore
+2,42,mirabil parmi
+2,43,Quivi
+2,43,gracchia
+2,44,gir
+2,44,oda de l'aquila di giuso
+2,45,Ambi
+2,46,Vengon
+2,50,Gradasso
+2,50,colombo
+2,51,chinar
+2,51,Gradasso
+2,51,volator
+2,52,Ruggier
+2,53,Ruggier percote
+2,56,vòto il campo
+2,58,vòlse
+2,58,conte Pinabel
+2,58,Anselmo d'Altaripa
+2,59,replicar
+2,59,Ruggier
+2,60,Fortuna
+2,60,aventuroso
+2,60,Cavallier
+2,61,Rispose il cavallier
+2,62,Ruggiero
+2,62,Aspetta
+2,63,"Castella
+avean"
+2,63,Bradamante
+2,64,Amon
+2,65,Ruggier de
+2,65,suspesa
+2,66,Pinabel
+2,66,Indi
+2,67,Maganza
+2,69,Disse
+2,73,parea
+2,74,disiosa
+2,74,Pinabel
+2,74,Bradamante
+2,75,Sorride Pinabello
+2,76,vòlse Pinabello
+3,2,Febo
+3,4,Levando
+3,4,Pinabello di Maganza
+3,5,Bradamante
+3,6,Lasciàn
+3,8,crocca
+3,8,Dio
+3,9,Bradamante
+3,9,Merlino
+3,10,Merlino
+3,10,glil suase
+3,12,Merlin
+3,13,Stassi
+3,13,Amon
+3,14,Merlin
+3,15,adorno
+3,15,verisimil parmi
+3,16,Favorisca Fortuna
+3,16,Bradamante
+3,18,terran
+3,18,Augusto
+3,18,Numa fenno
+3,19,Ruggiero
+3,20,Bradamante
+3,20,Merlino
+3,23,Bradamante
+3,23,oportuno
+3,24,Ruggiero
+3,24,Pontier
+3,25,Uberto
+3,25,d'Este
+3,25,Desiderio
+3,25,re de' Longobardi
+3,25,Imperio
+3,26,Alberto
+3,26,Beringario
+3,26,Albertazzo
+3,26,Ugo
+3,26,Azzo
+3,27,"Cesare Otone
+Alda"
+3,27,Ugo
+3,27,Roman
+3,27,Otone
+3,28,Sansogna
+3,28,Folco
+3,29,Matilde
+3,29,Enrico
+3,29,Vinto
+3,29,Bertoldo et Albertazzo
+3,29,Azzo
+3,30,Enrico
+3,30,Rinaldo
+3,30,Federico Barbarossa
+3,30,Bertoldo
+3,31,Onorio
+3,31,Azzo
+3,31,Otone
+3,32,Obizzo
+3,32,Enrichi
+3,32,Folco
+3,32,Ughi
+3,32,Azzo
+3,32,Azzi
+3,33,Silla
+3,33,Caio et Antonio
+3,33,Federico
+3,33,Ezellino
+3,33,Neron
+3,33,Mario
+3,33,Azzo
+3,34,Febo
+3,35,Oton
+3,35,Aldrobandino
+3,36,supplicii
+3,36,Pastore
+3,37,Fortuna
+3,37,Et Azzo
+3,38,Fortuna
+3,38,Rinaldo
+3,38,Or Obizzo
+3,38,Morte
+3,39,Tal
+3,39,Carlo di Siciglia
+3,40,Alberto
+3,40,Aldrobandin
+3,40,Obizzo
+3,40,aggiungeran Favenza
+3,40,Nicolò zoppo
+3,41,Taccio d'Argenta
+3,42,sudar
+3,43,Tardi
+3,44,torcer
+3,45,Borso
+3,46,Ercole
+3,47,re de' Catalani
+3,49,Leon
+3,50,Ippolito
+3,50,Alfonso
+3,50,privan
+3,51,Astrea
+3,51,Alfonso
+3,52,Medea
+3,55,Iulio
+3,56,Maron
+3,56,Ippolito
+3,56,Augusto
+3,58,Ippolito
+3,58,Alfonso
+3,58,Sigismondo
+3,58,re di Francia
+3,59,Francesco
+3,59,Alfonsi
+3,60,Ippolito
+3,60,Alfonso
+3,60,usar
+3,60,Bradamante
+3,61,gir
+3,61,Parve
+3,61,Veniano
+3,62,Indi
+3,63,Tosto
+3,64,Quivi
+3,64,Merlin
+3,66,Ruggiero
+3,66,Bradamante
+3,66,Carlo
+3,66,Agramante
+3,69,tien Ruggier
+3,69,Agramante d'Africa
+3,69,Brunel
+3,69,Brunello
+3,70,Ruggiero
+3,70,Brunel
+3,71,Ruggiero
+3,71,Agramante
+3,75,Quivi
+3,75,assonna
+3,75,Brunel
+3,75,Amon
+3,76,Brunel
+3,77,Signor
+4,2,Brunel
+4,4,leggier
+4,7,Pireneo
+4,9,Brunello
+4,10,Brunello
+4,11,Apennin
+4,12,Brunel
+4,13,Quivi
+4,13,Brunel
+4,14,Brunel
+4,15,Brunel
+4,17,correr parea
+4,19,Quivi
+4,21,smontar vòlse
+4,22,Potea
+4,22,correr
+4,23,Dico
+4,23,quivi caderse
+4,23,assimigliâr
+4,24,nocesse
+4,30,Ruggiero
+4,30,Disio
+4,30,Agramante
+4,30,Atlante
+4,33,Ruggiero
+4,34,almen
+4,34,volermel tôrre
+4,37,Atlante
+4,38,han foco
+4,39,alora
+4,40,Quivi
+4,40,Rinaldo
+4,40,Sacripante
+4,40,Bradamante
+4,40,Ruggiero
+4,40,Iroldo
+4,41,Ruggiero
+4,42,dismontaro
+4,44,condutti
+4,44,Sacripante
+4,44,Ruggiero
+4,44,han speme
+4,44,Gradasso
+4,45,trar Ruggier
+4,45,Atlante
+4,46,Frontino
+4,47,Ruggiero
+4,47,Ganimede
+4,48,destrier Frontin
+4,48,correr
+4,50,Rinaldo
+4,51,Rinaldo
+4,52,Lancillotto
+4,52,Artù
+4,52,Galvano
+4,52,Galasso
+4,53,Rinaldo
+4,53,Baiardo truova
+4,54,Capitò
+4,55,merta
+4,55,Rinaldo
+4,55,amplo ristoro
+4,56,Risposongli
+4,57,cavallier
+4,58,Lurcanio
+4,58,verrone
+4,59,sostegna
+4,63,desire
+4,63,Debitamente
+4,63,Pensò Rinaldo
+4,63,maladetto
+4,66,sforza
+4,67,Rinaldo
+4,68,Rinaldo
+4,69,Avean
+4,70,giva il morir
+4,70,Rinaldo
+4,71,Voltaro
+4,72,umil
+5,2,Megera
+5,3,Parmi
+5,4,Cotali
+5,4,Rinaldo
+5,8,Credendo
+5,11,discoperti
+5,13,legitimi imenei
+5,15,vòlsi contradirgli
+5,16,Idio
+5,18,Grato
+5,18,Ariodante
+5,19,sperar
+5,20,Ariodante
+5,21,converse
+5,24,anco mi giuova
+5,25,verrone
+5,27,fesson
+5,27,Ariodante
+5,28,impetrarla son
+5,29,Ariodante
+5,31,Oh
+5,32,Venner
+5,32,Ariodante
+5,35,Dio
+5,35,desio
+5,36,Ariodante
+5,37,tel dirò
+5,39,Ariodante
+5,40,venìa
+5,40,Ariodante
+5,42,Polinesso
+5,43,por
+5,43,Ariodante
+5,44,Lurcanio
+5,45,vòlse
+5,45,nui
+5,45,Seco chiamollo
+5,46,Vien
+5,46,Ariodante
+5,49,vedean
+5,50,Vien Polinesso
+5,50,Ariodante
+5,52,Cade
+5,53,Ah
+5,54,merta
+5,55,Ariodante
+5,57,Ariodante
+5,58,Vien
+5,58,Colui
+5,60,venìa
+5,60,Ariodante
+5,63,Sappi
+5,66,Lurcanio
+5,67,accusator sostegna
+5,68,re bandir
+5,69,Zerbino
+5,72,guidardon
+5,72,Hai
+5,73,rivele
+5,76,Rinaldo
+5,78,Rinaldo
+5,78,Rinaldo la conforta
+5,79,Montealbano
+5,79,Rinaldo
+5,79,Aperto
+5,82,Baiardo
+5,82,Rinaldo
+5,83,Rinaldo
+5,83,Magno
+5,84,falsitade
+5,85,Rinaldo gli parea
+5,85,Rinaldo
+5,86,Rinaldo
+5,86,ver
+5,87,Crudel
+5,87,Dio
+5,87,Polinesso
+5,88,Rinaldo
+5,89,Rinaldo
+5,89,umil
+5,90,Rinaldo
+5,91,Dio
+5,91,Ginevra
+5,92,almen
+6,1,Miser
+6,2,schivar
+6,2,Polinesso
+6,3,Ariodante
+6,4,apparea
+6,4,Ariodante
+6,5,Ariodante
+6,6,Quivi
+6,7,Lurcanio
+6,9,Ariodante
+6,10,fôra acerba
+6,13,appresentò
+6,13,Concluso ch'
+6,13,hallo
+6,14,Seco
+6,14,Ariodante
+6,15,Rinaldo
+6,15,Polinesso
+6,16,Rinaldo per Dalinda impetrò
+6,16,Dio
+6,16,Ruggiero
+6,17,Ercole
+6,19,Aretusa
+6,21,Vaghi
+6,22,vedean lepri
+6,25,guernito
+6,26,Quivi
+6,26,crollar
+6,29,Ruggiero
+6,31,Ruggiero
+6,32,sudar
+6,33,Rinaldo
+6,33,Orlando
+6,33,Oton
+6,33,Astolfo
+6,33,Leggiadro
+6,34,Rinaldo
+6,36,monstruose schiene
+6,37,Veggiamo
+6,38,tormi
+6,38,Morgana Alcina
+6,39,Cavallier
+6,40,n'incresce
+6,41,Rinaldo
+6,42,Rinaldo
+6,42,converse
+6,42,Noto
+6,43,instrutto
+6,44,scelerate
+6,44,instrutto
+6,47,contemplar
+6,50,Conobbi
+6,53,vadi improviso
+6,54,Astolfo
+6,57,Seco
+6,57,Alcina sopra
+6,58,Pensò
+6,59,Lontan
+6,60,tosto
+6,61,simie
+6,62,pal di ferro
+6,62,destrier galoppa
+6,64,Nol
+6,64,Ruggiero abaia
+6,67,cieco davante
+6,67,stuol conquiso
+6,67,aviso
+6,67,Atlante
+6,67,fattosel
+6,68,Eccoti
+6,69,adorno
+6,70,Ruggiero
+6,70,ritornarsi
+6,73,Amore
+6,76,Quivi
+6,76,Mauro
+6,76,auro
+6,80,vui
+6,81,veniro
+7,1,vulgo
+7,2,agogna
+7,4,fren spumar
+7,7,venìa
+7,7,Ripon
+7,11,Spargeasi
+7,12,Amor
+7,14,Bianca nieve
+7,14,van
+7,15,ponno celar
+7,16,Ruggier n'
+7,17,Astolfo
+7,18,Alcina
+7,18,Ruggier
+7,20,Tal
+7,20,Nino
+7,20,Ganimede
+7,20,Cleopatra
+7,21,Tolte
+7,21,furon lor
+7,22,Ruggiero
+7,22,Finîr
+7,23,Ruggiero
+7,23,Aracne
+7,23,lini
+7,24,credeasi
+7,26,Ruggiero
+7,28,Ruggiero
+7,33,Bradamante
+7,33,Agramante
+7,33,Ruggiero
+7,33,Carlo
+7,33,travaglio
+7,34,saracin
+7,34,venìa
+7,37,vivea Ruggiero
+7,37,Pensò
+7,37,Merlin
+7,38,Bradamante
+7,38,Merlino
+7,38,alpestro
+7,39,Di Ruggier
+7,43,superchio amore
+7,43,Atlante
+7,44,Nestorre
+7,45,Ruggiero
+7,45,Bradamante
+7,45,Amon
+7,46,Ruggiero
+7,48,Ruggiero
+7,48,Bradamante
+7,49,Ruggiero
+7,51,Quivi
+7,52,Ruggiero
+7,52,Alcina
+7,52,Atlante
+7,53,godea il matin fresco
+7,53,Soletto
+7,54,annelletto
+7,55,Ruggier
+7,56,Atlante
+7,59,Alessandro
+7,59,Scipio
+7,59,Iulio
+7,59,Alcina mancipio
+7,60,defraudi
+7,62,Ippolito
+7,62,dovesson pondo
+7,65,Ruggiero
+7,66,Melissa
+7,67,avea d'Atlante
+7,69,Bradamante
+7,72,Melissa
+7,73,Ecuba
+7,73,Pallido
+7,74,Ruggiero
+7,75,Melissa
+7,75,Alcina suspette
+7,76,sel messe al collo
+7,76,abbarbagliar solea
+7,77,Melissa
+7,78,Potea
+7,79,Melissa
+7,79,Ruggier
+7,80,Assaltò
+7,80,Alcina aviso
+8,2,Ruggiero
+8,2,Tal
+8,4,adorno
+8,4,Ruggier
+8,5,Ruggiero
+8,5,Risponder
+8,6,Del palafreno
+8,7,Voltasi
+8,8,strido
+8,9,Ruggiero
+8,9,Vede Ruggiero
+8,11,Lieto Ruggier
+8,11,cadon
+8,12,aviso
+8,12,Squarciossi
+8,12,Ruggier
+8,14,gir
+8,14,suggelli tôrre
+8,15,Persi
+8,15,Ruggier seguiron
+8,16,Melissa
+8,16,Ruggier
+8,17,d'Astolfo
+8,17,Melissa
+8,17,Ruggier
+8,18,Alcina
+8,18,Melissa
+8,18,fôro
+8,19,Ruggiero
+8,20,Percuote
+8,20,Stassi
+8,21,Ruggiero
+8,21,Quivi
+8,21,Rinaldo
+8,22,Rinaldo
+8,22,Carlo
+8,23,Carlo
+8,25,Rinaldo
+8,26,Rinaldo
+8,27,contrasegni
+8,27,Rinaldo
+8,27,Otone
+8,27,Carlo
+8,28,Oton
+8,28,Rinaldo d'Amon
+8,29,Rinaldo
+8,30,Rinaldo
+8,30,Dissi
+8,34,Angelica
+8,34,gìa
+8,35,Guasconi
+8,37,Ella volgea
+8,40,Dicea
+8,40,Fortuna
+8,41,peccai
+8,43,Tartaria Agricane
+8,43,re di
+8,43,Galafrone
+8,44,recuso
+8,44,D'
+8,45,Paulo
+8,48,aprilla
+8,50,rozzon
+8,50,Indarno
+8,50,Fortuna
+8,51,Ebuda
+8,51,marin
+8,51,Proteo
+8,52,Proteo
+8,54,Proteo marin
+8,55,consigliar
+8,56,Proteo
+8,57,Proteo
+8,58,Proteo
+8,59,van
+8,60,lor martoro
+8,60,Van
+8,61,Angelica
+8,62,re Agricane
+8,63,Sacripante
+8,66,Maraviglia
+8,67,Angelica
+8,67,venenoso erra
+8,67,potrian
+8,67,Atlante
+8,68,Orlando
+8,69,Troiano
+8,69,santo Imperio
+8,70,Carlo
+8,70,Creator
+8,71,Orlando
+8,72,parea
+8,72,Carlo
+8,72,Costei
+8,73,Orlando
+8,73,Namo
+8,74,Carlo
+8,75,nol fei
+8,75,Namo
+8,77,Orlando
+8,77,venìa
+8,78,Orlando
+8,79,Orlando
+8,80,Amor
+8,81,struggea i fiori
+8,85,quartiero
+8,86,Titone uscìo
+8,86,amar solea
+8,86,Brandimarte
+8,86,tacito
+8,86,Dio
+8,87,biasmevol note
+8,87,Carlo
+8,88,Orlando
+8,88,vòlse
+8,88,Brandimarte
+8,88,Fiordiligi
+8,90,tornar nol
+8,91,abassar
+9,1,Orlando
+9,1,Dio
+9,1,Amore
+9,2,negro
+9,4,Orlando
+9,5,parea
+9,5,francesco
+9,6,Quivi
+9,6,Picardi
+9,7,Orlando
+9,7,van
+9,8,bianco gìa
+9,9,por
+9,10,Orlando priega
+9,11,re d'Ibernia
+9,11,Ebuda
+9,11,desire
+9,11,por
+9,12,Ebuda
+9,13,van
+9,14,Angelica
+9,14,Orlando vòlse
+9,16,Landriglier
+9,16,Ingleterra
+9,17,nochier
+9,17,suto
+9,18,Tosto
+9,20,Orlando
+9,20,Udito
+9,21,fattol seder
+9,22,Standomi
+9,23,apparea fuori
+9,23,Mori
+9,23,giva
+9,25,Arbante
+9,26,Amor
+9,26,ruinar
+9,26,gagliarda
+9,31,Difendendosi
+9,32,Arbante
+9,34,tormi
+9,35,Arbante
+9,36,Fo
+9,37,teneri citelli
+9,38,Communico
+9,38,Bireno
+9,39,Bireno
+9,39,conquiso
+9,40,Fortuna
+9,40,frisone
+9,42,Cimosco
+9,43,Demmo
+9,43,salvian
+9,43,Dio
+9,44,Superbo
+9,44,Bireno
+9,51,por
+9,52,Bireno
+9,53,Bireno
+9,54,"fia
+Bireno"
+9,55,truovo
+9,55,Bireno
+9,56,morrò
+9,57,Orlando
+9,57,interroppe
+9,58,desire
+9,58,Bireno
+9,59,Orlando
+9,59,Zilanda
+9,60,Brigliador
+9,61,Orlando
+9,61,Dordreche
+9,62,Orlando
+9,62,Arbante
+9,63,Bireno
+9,66,convegna
+9,67,Cimosco
+9,67,lascin
+9,67,vòlse Orlando
+9,69,Orlando
+9,72,Orlando
+9,74,drizzi
+9,76,destrier
+9,76,errar
+9,77,Orlando
+9,77,Cade
+9,79,Orlando
+9,79,fuggir voltosse
+9,79,re frison
+9,82,Selandi
+9,83,Orlando
+9,84,Bireno
+9,84,Indi
+9,85,Orlando
+9,85,Bireno accarezzi
+9,85,parea bastar
+9,86,Bireno
+9,88,Bireno
+9,91,Belzebù
+9,91,ruinar
+9,91,ti rasigno
+9,94,de' quai
+10,2,Olimpia
+10,2,Bireno
+10,4,Bireno avea
+10,4,Bireno
+10,5,Dio
+10,9,Sol
+10,10,Bireno
+10,11,alora alora
+10,11,Bireno
+10,12,Olimpia
+10,13,Olimpia
+10,14,Fortuna
+10,14,consolar
+10,15,Bireno empii
+10,16,Sursero
+10,17,Tratti
+10,17,Bireno
+10,18,nol ponno
+10,18,Olimpia
+10,19,veggiar facean
+10,20,Bireno
+10,22,"Bireno
+rispondean"
+10,22,Bireno
+10,23,Quivi surgea
+10,32,fratelli miei
+10,32,Debbo
+10,34,Ecuba
+10,34,Polidoro
+10,34,adosso
+10,35,Percuote
+10,35,Ruggier
+10,35,lasciànla doler
+10,37,empiesse agevol òra
+10,37,allessandrini
+10,39,Ruggiero
+10,39,venìa
+10,40,elle
+10,42,Ruggier
+10,43,Ruggiero
+10,44,Dio
+10,44,venìa
+10,46,Costei
+10,48,por
+10,49,ripa
+10,52,Sofrosina
+10,53,Alcina
+10,54,Alcina alor
+10,54,stimossi
+10,56,Cloto
+10,56,Morir
+10,57,Ruggiero
+10,57,Dico
+10,57,Alcina
+10,57,Dio
+10,60,"adorno
+contendon"
+10,60,Febo
+10,62,gesmini
+10,64,Melissa
+10,64,Ruggier
+10,65,Ruggiero
+10,65,Astolfo
+10,65,Melissa
+10,66,Ruggiero
+10,67,Ruggier
+10,68,n'
+10,68,Ruggier
+10,69,Erode
+10,69,Ruggier
+10,70,Eolo instiga
+10,71,Pomeria
+10,71,Sarmazia
+10,72,Pollacchi
+10,72,Bradamante
+10,72,Ruggier
+10,73,Signor
+10,73,gìa
+10,74,Rinaldo
+10,74,"tamburini
+venian"
+10,74,Carlo
+10,77,Leonetto
+10,78,Ricardo
+10,78,duca d'Eborace
+10,78,cervio
+10,79,conte di Cancia
+10,79,conte di Pembrozia
+10,79,duca di Sufolcia
+10,79,duca di Nortfozia
+10,79,conte d'Esenia
+10,80,Dorsezia
+10,80,conte d'Arindelia
+10,80,Antona
+10,81,Battonia
+10,81,Ariman di Sormosedia
+10,81,Vigorina
+10,81,Raimondo
+10,82,"Ermante et Odoardo
+guidan pedoni"
+10,82,Mira
+10,83,Burgenia
+10,83,Ermante
+10,83,Zerbin
+10,83,Odoardo
+10,83,Scotti
+10,84,Zerbino
+10,84,Roscia
+10,84,luca
+10,85,duca di
+10,85,Marra
+10,85,Alcabrun
+10,86,conte di Boccania
+10,86,duo veltri
+10,87,conte di Desmonda
+10,88,Carlo
+10,89,Moro
+10,89,Moratto
+10,90,soccorrer Francia
+10,91,Ruggier
+10,92,Angelica
+10,94,venìa
+10,96,Ruggiero
+10,96,Creduto
+10,97,Bradamante
+10,97,destrier
+10,101,Tenea Ruggier
+10,103,errar
+10,108,Bradamante
+10,108,Ruggier
+10,108,Brunello
+10,109,Angelica
+10,111,"tuttavolta priega
+ch'invan"
+10,113,Filomena piagna
+10,114,Quivi
+10,114,Del destrier
+10,115,Signor
+10,115,Frettoloso
+11,2,Angelica
+11,2,Bradamante
+11,3,Zenocrate
+11,3,Albracca Brunello
+11,4,Orlando
+11,4,Merlino
+11,5,Fortuna
+11,5,Brunel
+11,5,Agramante
+11,6,sel
+11,6,Ruggier
+11,10,Quivi
+11,10,Angelica
+11,11,umil gonna
+11,12,Fillide
+11,12,Taccia
+11,12,Neera
+11,13,Ruggiero
+11,16,franco cavalliero
+11,18,Ruggier
+11,19,Vede Ruggier de
+11,19,Bradamante
+11,20,Ruggier
+11,21,Orlando
+11,21,Cimosco
+11,21,venìa
+11,25,colubrina
+11,27,empii
+11,28,maladetto Giuda
+11,28,marin
+11,28,Dio
+11,29,parea
+11,30,re d'Ibernia
+11,30,Orlando
+11,31,gomona meco
+11,32,discender
+11,32,Sole
+11,32,Titon
+11,35,Orlando
+11,35,altier
+11,36,gomona
+11,37,Orlando
+11,37,Tosto
+11,38,Orlando
+11,40,abonda
+11,42,gittar
+11,42,colca
+11,43,Rimbombano
+11,44,Orlando
+11,45,Orlando
+11,45,van
+11,45,Ino
+11,45,Melicerta
+11,46,Proteo nimico
+11,46,marin
+11,47,Orlando
+11,47,Proteo vada
+11,51,Orlando
+11,51,slegar
+11,51,Tosto
+11,52,popul facean
+11,54,Orlando
+11,55,Orlando
+11,55,Ebuda
+11,55,Fortuna
+11,56,Orlando
+11,57,trarmi
+11,58,Diana
+11,59,re d'Ibernia
+11,59,Oberto
+11,59,marin
+11,59,Oberto sopraviene
+11,60,ito
+11,60,Ebuda
+11,60,Oberto
+11,61,re d'Ibernia
+11,61,Orlando
+11,63,Orlando
+11,63,Bireno
+11,63,Oberto Orlando
+11,66,ferigna scorza
+11,68,Spazio
+11,69,Fidia
+11,70,Elena
+11,70,Menelao
+11,71,vòlse
+11,71,tôrre
+11,71,por
+11,71,Zeusi
+11,72,Oberto
+11,72,Bireno
+11,74,Oberto
+11,75,Fiorentini
+11,77,andaro
+11,79,re d'
+11,80,Oberto
+11,81,Orlando
+11,82,Friso
+11,82,Zefiro
+11,82,Orlando
+11,82,rimenar
+11,83,gìa
+12,1,Idea
+12,1,Encelado
+12,2,Vulcano
+12,2,tiravan dui serpenti
+12,3,Orlando
+12,3,Angelica
+12,4,Lamagna
+12,5,Piange
+12,5,principe d'Anglante
+12,8,Orlando
+12,8,Orlando disdegnoso
+12,9,cerco invan
+12,10,Orlando
+12,10,Angelica
+12,11,Sacripante
+12,11,pien di travaglio
+12,11,Brandimarte
+12,11,Ferraù
+12,11,Gradasso
+12,13,Orlando
+12,15,Orlando
+12,15,Aita
+12,16,Orlando
+12,16,Angelica
+12,16,Talor
+12,17,Orlando
+12,18,Tosto
+12,19,Orlando
+12,19,revisto
+12,20,Orlando
+12,20,Angelica
+12,21,Atlante
+12,22,Atlante
+12,24,Orlando
+12,24,Sacripante
+12,25,Orlando
+12,25,Sacripante
+12,25,Atlante
+12,25,Fortuna
+12,25,Ferraù
+12,26,Quivi
+12,26,Orlando
+12,26,rivolve
+12,26,Sacripante
+12,26,Atlante
+12,27,Orlando
+12,27,sel
+12,28,Orlando
+12,28,Sacripante
+12,28,Ferraù
+12,29,giva
+12,29,Atlante
+12,29,Corser
+12,30,Ferraù
+12,30,entraro
+12,31,Orlando
+12,31,Troiano
+12,31,Ferraù
+12,33,correr
+12,35,Orlando
+12,35,Sacripante
+12,35,bastar
+12,36,Angelica
+12,37,Orlando
+12,37,Sacripante
+12,37,Ferraù
+12,37,Angelica
+12,38,gir
+12,38,Ferraù
+12,39,Disse Orlando al Circasso
+12,39,conocchie
+12,40,Ferraù
+12,41,Orlando
+12,42,Orlando
+12,42,Suggiunse Ferraù
+12,43,Orlando
+12,43,d'Agolante
+12,43,tel
+12,43,Aspramonte
+12,44,Orlando astretto
+12,45,Orlando
+12,45,Mentitor
+12,46,Ferraù
+12,47,vigor
+12,47,tentarsi
+12,47,guerrieri incominciaro
+12,48,Ferraù
+12,49,principe d'Anglante
+12,50,Orlando
+12,50,Angelica
+12,50,Ferraù
+12,51,Orlando
+12,51,Angelica
+12,51,Ferraù
+12,51,seguitata
+12,54,Orlando
+12,54,Ferraù
+12,54,Ritrassi Orlando
+12,55,Ferraù
+12,55,tôrse
+12,56,Angelica
+12,56,Ferraù
+12,57,Angelica
+12,58,Angelica
+12,58,ritor
+12,58,letizia corse
+12,59,Ferraù
+12,59,Bestemiando Macone
+12,60,Orlando
+12,60,Armossene
+12,61,Angelica
+12,62,Orlando
+12,62,Ferraù
+12,64,Orlando
+12,64,Idio
+12,64,ridur
+12,65,Sdegnata
+12,65,oportuno
+12,66,Angelica
+12,66,Ferraù
+12,66,principe d'Anglante
+12,66,Sacripante
+12,68,Febo
+12,70,Agramante
+12,71,Marsilio
+12,72,Agramante
+12,72,giaccio
+12,73,Orlando
+12,73,Tremisenne
+12,75,Giva
+12,75,giostrar
+12,75,principe d'Anglante
+12,76,Levasi
+12,77,nascosa grotta
+12,78,Lance
+12,79,Saracini
+12,79,capel
+12,80,Orlando
+12,80,Morte
+12,82,Vide
+12,83,Orlando
+12,83,Fortuna
+12,83,Manilardo
+12,84,Orlando
+12,84,amazza
+12,84,Stordito
+12,85,Orlando
+12,85,Angelica
+12,86,Orlando
+12,86,Angelica
+12,87,Orlando
+12,88,celar
+12,89,Orlando
+12,89,tacito
+12,90,venìa
+12,92,Orlando
+12,92,facean gran
+12,93,improviso udiron
+12,93,Orlando
+12,94,Signor
+12,94,avien

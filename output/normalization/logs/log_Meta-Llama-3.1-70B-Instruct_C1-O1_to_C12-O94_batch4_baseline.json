@@ -1,0 +1,41 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 100,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 82,
+        "score": 0.933
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 7,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 3,
+        "score": 0.889
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 6,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 3,
+        "score": 0.923
+    },
+    {
+        "retained_name": "SARACINO",
+        "retained_count": 2,
+        "subsumed_name": "SARACIN",
+        "subsumed_count": 2,
+        "score": 0.933
+    },
+    {
+        "retained_name": "OTON",
+        "retained_count": 2,
+        "subsumed_name": "OTONE",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 5
+    }
+]

@@ -1,0 +1,55 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 142,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 53,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SARACINO",
+        "retained_count": 9,
+        "subsumed_name": "SARACIN",
+        "subsumed_count": 8,
+        "score": 0.933
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 6,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "DEMONIO",
+        "retained_count": 2,
+        "subsumed_name": "DEMONI",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "PALADINO",
+        "retained_count": 2,
+        "subsumed_name": "PALADIN",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "retained_name": "AMORI",
+        "retained_count": 1,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "BRIGLIADORO",
+        "retained_count": 1,
+        "subsumed_name": "BRIGLIADOR",
+        "subsumed_count": 1,
+        "score": 0.952
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 7
+    }
+]

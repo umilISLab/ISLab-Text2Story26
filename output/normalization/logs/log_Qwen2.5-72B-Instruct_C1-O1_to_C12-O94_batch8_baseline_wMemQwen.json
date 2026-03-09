@@ -1,0 +1,55 @@
+[
+    {
+        "retained_name": "RE_DI_FRISA",
+        "retained_count": 13,
+        "subsumed_name": "RE_DI_FRISIA",
+        "subsumed_count": 3,
+        "score": 0.957
+    },
+    {
+        "retained_name": "MERLINO",
+        "retained_count": 9,
+        "subsumed_name": "MERLIN",
+        "subsumed_count": 3,
+        "score": 0.923
+    },
+    {
+        "retained_name": "CONTE_D_OLANDA",
+        "retained_count": 4,
+        "subsumed_name": "CONTESSA_D_OLANDA",
+        "subsumed_count": 3,
+        "score": 0.903
+    },
+    {
+        "retained_name": "RE_DI_NORIZIA",
+        "retained_count": 2,
+        "subsumed_name": "RE_DI_NORICIA",
+        "subsumed_count": 1,
+        "score": 0.923
+    },
+    {
+        "retained_name": "DUCA_DEGL_INGLESI",
+        "retained_count": 1,
+        "subsumed_name": "DUCA_DEGLI_INGLESI",
+        "subsumed_count": 1,
+        "score": 0.971
+    },
+    {
+        "retained_name": "FIGLIOLA_DEL_RE_DI_SCOZIA",
+        "retained_count": 1,
+        "subsumed_name": "FIGLIO_DEL_RE_DI_SCOZIA",
+        "subsumed_count": 1,
+        "score": 0.958
+    },
+    {
+        "retained_name": "GALAFRONE",
+        "retained_count": 1,
+        "subsumed_name": "GALAFRON",
+        "subsumed_count": 1,
+        "score": 0.941
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 7
+    }
+]

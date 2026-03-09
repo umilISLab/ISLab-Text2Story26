@@ -1,0 +1,34 @@
+[
+    {
+        "retained_name": "RUGGIER",
+        "retained_count": 48,
+        "subsumed_name": "RUGGIERO",
+        "subsumed_count": 48,
+        "score": 0.933
+    },
+    {
+        "retained_name": "UNKNOWN_CHARACTER_1",
+        "retained_count": 3,
+        "subsumed_name": "UNKNOWN_CHARACTER_2",
+        "subsumed_count": 2,
+        "score": 0.947
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 3,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 2,
+        "score": 0.889
+    },
+    {
+        "retained_name": "CAVALLIERO",
+        "retained_count": 1,
+        "subsumed_name": "CAVALLIER",
+        "subsumed_count": 1,
+        "score": 0.947
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 4
+    }
+]

@@ -1,0 +1,9 @@
+torch 
+transformers 
+pyyaml
+pydantic
+sentence-transformers
+scikit-learns
+spacy
+spacy-transformers
+pandas

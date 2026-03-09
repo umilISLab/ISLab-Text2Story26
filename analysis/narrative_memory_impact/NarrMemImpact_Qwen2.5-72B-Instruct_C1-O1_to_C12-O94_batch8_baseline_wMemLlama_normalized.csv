@@ -1,0 +1,2441 @@
+canto,stanza,batch_index,batch_pos,character_name,textual_mention,status,is_proper_name_present,batch_has_mention,is_first_mention_in_batch,mention_chronology
+1,1,1,1,AGRAMANTE,Agramante,MATCH (TP),yes,yes,yes,at_mention
+1,1,1,1,TROIANO,Troiano,MATCH (TP),yes,yes,yes,at_mention
+1,1,1,1,CARLO,re Carlo imperator romano,MATCH (TP),yes,yes,yes,at_mention
+1,2,1,2,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+1,3,1,3,IPPOLITO,Ippolito,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,3,1,3,UNKNOWN_CHARACTER,generosa Erculea prole,UNKNOWN,,no,no,never_mentioned_in_batch
+1,4,1,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+1,5,1,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+1,5,1,5,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,5,1,5,CARLO,re Carlo,MATCH (TP),yes,yes,no,after_mention
+1,6,1,6,MARSILIO,re Marsilio,MATCH (TP),yes,yes,yes,at_mention
+1,6,1,6,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,no,after_mention
+1,6,1,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+1,7,1,7,ANGELICA,Quella,MATCH (TP),no,yes,no,after_mention
+1,7,1,7,CARLO,il savio imperator,MATCH (TP),no,yes,no,after_mention
+1,7,1,7,ORLANDO,,MISS (FN),no,yes,no,after_mention
+1,8,1,8,ORLANDO,conte Orlando,MATCH (TP),yes,yes,no,after_mention
+1,8,1,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,8,1,8,CARLO,Carlo,MATCH (TP),yes,yes,no,after_mention
+1,8,1,8,ANGELICA,,MISS (FN),no,yes,no,after_mention
+1,8,1,8,NAMO,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,8,1,8,UNKNOWN_CHARACTER,duca di Bavera,UNKNOWN,,no,no,never_mentioned_in_batch
+1,9,2,1,RINALDO,il duca,HALLUCINATION (FP),,yes,no,before_mention
+1,9,2,1,ANGELICA,,MISS (FN),no,yes,no,before_mention
+1,9,2,1,NAMO,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,10,2,2,ANGELICA,la donzella,MATCH (TP),no,yes,no,before_mention
+1,10,2,2,RINALDO,,MISS (FN),no,yes,no,before_mention
+1,11,2,3,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,11,2,3,RINALDO,,MISS (FN),no,yes,no,before_mention
+1,12,2,4,RINALDO,costui,MATCH (TP),no,yes,no,before_mention
+1,12,2,4,BAIARDO,destrier Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,12,2,4,ANGELICA,,MISS (FN),yes,yes,no,after_mention
+1,12,2,4,AMONE,,MISS (FN),yes,yes,yes,at_mention
+1,13,2,5,ANGELICA,La donna,MATCH (TP),no,yes,no,after_mention
+1,14,2,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+1,15,2,7,FERRAÙ,il Saracino,MATCH (TP),no,yes,no,after_mention
+1,15,2,7,ANGELICA,Angelica bella,MATCH (TP),yes,yes,no,after_mention
+1,16,2,8,FERRAÙ,il Saracino,MATCH (TP),no,yes,no,after_mention
+1,16,2,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,16,2,8,ANGELICA,,MISS (FN),no,yes,no,after_mention
+1,16,2,8,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,17,3,1,RINALDO,l'un,MATCH (TP),no,yes,no,before_mention
+1,17,3,1,FERRAÙ,l'altro,MATCH (TP),no,yes,no,before_mention
+1,17,3,1,ANGELICA,,MISS (FN),no,yes,no,before_mention
+1,18,3,2,RINALDO,il signor di Montalbano,MATCH (TP),no,yes,no,before_mention
+1,18,3,2,FERRAÙ,il cavallier di Spagna,MATCH (TP),no,yes,no,before_mention
+1,19,3,3,RINALDO,Me,MATCH (TP),no,yes,no,before_mention
+1,19,3,3,FERRAÙ,pagan,MATCH (TP),no,yes,no,before_mention
+1,19,3,3,ANGELICA,bella donna,MATCH (TP),no,yes,no,before_mention
+1,20,3,4,RINALDO,tu,MATCH (TP),no,yes,no,before_mention
+1,20,3,4,ANGELICA,lei,MATCH (TP),no,yes,no,before_mention
+1,20,3,4,FERRAÙ,,MISS (FN),no,yes,no,before_mention
+1,21,3,5,FERRAÙ,pagan,MATCH (TP),no,yes,no,before_mention
+1,21,3,5,RINALDO,il buon figliol d'Amone,MATCH (TP),no,yes,no,before_mention
+1,21,3,5,ANGELICA,d'Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,22,3,6,RINALDO,Rinaldo,MATCH (TP),no,yes,no,before_mention
+1,22,3,6,FERRAÙ,Saracino,MATCH (TP),no,yes,no,before_mention
+1,23,3,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,23,3,7,FERRAÙ,il Saracino,MATCH (TP),yes,yes,yes,at_mention
+1,23,3,7,ANGELICA,donzella,MATCH (TP),no,yes,no,after_mention
+1,24,3,8,FERRAÙ,Ferraù,MATCH (TP),no,yes,no,after_mention
+1,24,3,8,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+1,25,4,1,FERRAÙ,Ferraù,MATCH (TP),no,yes,no,before_mention
+1,25,4,1,ARGALIA,,MISS (FN),no,yes,no,before_mention
+1,25,4,1,UNKNOWN_CHARACTER,un cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+1,26,4,2,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+1,26,4,2,ARGALIA,,MISS (FN),no,yes,no,before_mention
+1,26,4,2,UNKNOWN_CHARACTER,un cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+1,27,4,3,FERRAÙ,pagan,MATCH (TP),no,yes,no,after_mention
+1,27,4,3,ANGELICA,d'Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,27,4,3,ARGALIA,,MISS (FN),no,yes,no,before_mention
+1,27,4,3,UNKNOWN_CHARACTER,quell'io,UNKNOWN,,no,no,never_mentioned_in_batch
+1,28,4,4,ORLANDO,Orlando paladino,MATCH (TP),yes,yes,yes,at_mention
+1,28,4,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,28,4,4,ALMONTE,Almonte,MATCH (TP),yes,yes,yes,at_mention
+1,28,4,4,MAMBRINO,Mambrino,MATCH (TP),yes,yes,yes,at_mention
+1,28,4,4,ARGALIA,,MISS (FN),no,yes,no,before_mention
+1,29,4,5,FERRAÙ,Saracino,MATCH (TP),no,yes,no,after_mention
+1,29,4,5,ARGALIA,l'Argalia,MATCH (TP),yes,yes,yes,at_mention
+1,30,4,6,FERRAÙ,Saracino,MATCH (TP),no,yes,no,after_mention
+1,30,4,6,LANFUSA,Lanfusa,MATCH (TP),yes,yes,yes,at_mention
+1,30,4,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+1,30,4,6,ALMONTE,Almonte,MATCH (TP),yes,yes,no,after_mention
+1,31,4,7,FERRAÙ,Saracino,MATCH (TP),no,yes,no,after_mention
+1,31,4,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+1,31,4,7,ORLANDO,,MISS (FN),no,yes,no,after_mention
+1,32,4,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+1,32,4,8,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+1,32,4,8,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,33,5,1,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,33,5,1,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,35,5,3,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,36,5,4,ANGELICA,lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,36,5,4,RINALDO,,MISS (FN),yes,yes,no,after_mention
+1,37,5,5,ANGELICA,la bella donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,38,5,6,ANGELICA,la bella donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,38,5,6,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,38,5,6,UNKNOWN_CHARACTER,un cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+1,39,5,7,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,39,5,7,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,39,5,7,UNKNOWN_CHARACTER,il cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+1,40,5,8,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,40,5,8,UNKNOWN_CHARACTER,il cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+1,41,6,1,SACRIPANTE,io,HALLUCINATION (FP),,yes,no,before_mention
+1,44,6,4,SACRIPANTE,io,MATCH (TP),no,yes,no,before_mention
+1,44,6,4,ANGELICA,,MISS (FN),no,yes,no,before_mention
+1,45,6,5,SACRIPANTE,"costui, il re di Circassia",MATCH (TP),yes,yes,yes,at_mention
+1,45,6,5,ANGELICA,costei,MATCH (TP),no,yes,no,before_mention
+1,46,6,6,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+1,46,6,6,CARLO,re Carlo,MATCH (TP),no,yes,no,before_mention
+1,46,6,6,ANGELICA,ella,MATCH (TP),no,yes,no,before_mention
+1,46,6,6,SACRIPANTE,costui,HALLUCINATION (FP),,yes,no,after_mention
+1,47,6,7,SACRIPANTE,costui,MATCH (TP),no,yes,no,after_mention
+1,47,6,7,ANGELICA,Angelica bella,MATCH (TP),yes,yes,yes,at_mention
+1,47,6,7,CARLO,,MISS (FN),yes,yes,yes,at_mention
+1,48,6,8,SACRIPANTE,costui,MATCH (TP),no,yes,no,after_mention
+1,48,6,8,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+1,49,7,1,ANGELICA,la bella donna,MATCH (TP),no,yes,no,before_mention
+1,49,7,1,SACRIPANTE,colui ch'in amarla non assonna,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,50,7,2,ANGELICA,le,MATCH (TP),no,yes,no,before_mention
+1,50,7,2,SACRIPANTE,costui,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,51,7,3,ANGELICA,chi l'ama,MATCH (TP),no,yes,no,before_mention
+1,51,7,3,SACRIPANTE,l'affanno,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,52,7,4,ANGELICA,Diana in scena o Citerea,MATCH (TP),no,yes,no,before_mention
+1,52,7,4,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,53,7,5,SACRIPANTE,il Saracin,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,53,7,5,ANGELICA,l'alta presenza,MATCH (TP),yes,yes,yes,at_mention
+1,54,7,6,SACRIPANTE,"Al patrio regno, al suo natio ricetto",MATCH (TP),no,no,no,never_mentioned_in_batch
+1,54,7,6,ANGELICA,"la sua donna, la sua diva",MATCH (TP),no,yes,no,after_mention
+1,55,7,7,ANGELICA,Ella,MATCH (TP),no,yes,no,after_mention
+1,55,7,7,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+1,55,7,7,SACRIPANTE,al re de' Sericani e Nabatei,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,56,7,8,SACRIPANTE,lui,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,57,8,1,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+1,57,8,1,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,58,8,2,SACRIPANTE,,MISS (FN),no,yes,no,after_mention
+1,59,8,3,SACRIPANTE,egli,MATCH (TP),no,yes,no,after_mention
+1,60,8,4,SACRIPANTE,Re Sacripante,MATCH (TP),yes,yes,no,after_mention
+1,60,8,4,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,60,8,4,UNKNOWN_CHARACTER,un cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+1,61,8,5,SACRIPANTE,lui,MATCH (TP),yes,yes,no,after_mention
+1,61,8,5,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,61,8,5,UNKNOWN_CHARACTER,Quel,UNKNOWN,,no,no,never_mentioned_in_batch
+1,62,8,6,SACRIPANTE,i duo guerrieri,MATCH (TP),no,yes,no,after_mention
+1,62,8,6,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,62,8,6,UNKNOWN_CHARACTER,i duo guerrieri,UNKNOWN,,no,no,never_mentioned_in_batch
+1,63,8,7,SACRIPANTE,quello del re saracin,MATCH (TP),no,yes,no,after_mention
+1,63,8,7,UNKNOWN_CHARACTER,quello del guerrier pagan,UNKNOWN,,no,no,never_mentioned_in_batch
+1,64,8,8,SACRIPANTE,il pagano,MATCH (TP),no,yes,no,after_mention
+1,64,8,8,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+1,64,8,8,UNKNOWN_CHARACTER,L'incognito campion,UNKNOWN,,no,no,never_mentioned_in_batch
+1,65,9,1,SACRIPANTE,il pagano,MATCH (TP),no,yes,no,before_mention
+1,65,9,1,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,66,9,2,SACRIPANTE,il pagano,MATCH (TP),no,yes,no,before_mention
+1,66,9,2,ANGELICA,,MISS (FN),no,yes,no,after_mention
+1,67,9,3,ANGELICA,costei,MATCH (TP),no,yes,no,after_mention
+1,67,9,3,SACRIPANTE,il Saracino,MATCH (TP),no,yes,no,before_mention
+1,67,9,3,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+1,68,9,4,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+1,68,9,4,ANGELICA,,MISS (FN),no,yes,no,after_mention
+1,68,9,4,UNKNOWN_CHARACTER,un messaggier,UNKNOWN,,no,no,never_mentioned_in_batch
+1,69,9,5,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,no,after_mention
+1,69,9,5,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+1,69,9,5,UNKNOWN_CHARACTER,egli,UNKNOWN,,no,no,never_mentioned_in_batch
+1,70,9,6,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+1,70,9,6,SACRIPANTE,il Saracin,MATCH (TP),no,yes,no,after_mention
+1,71,9,7,SACRIPANTE,il Saracin,MATCH (TP),no,yes,no,after_mention
+1,71,9,7,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+1,71,9,7,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+1,72,9,8,SACRIPANTE,il Saracin,MATCH (TP),no,yes,no,after_mention
+1,72,9,8,ANGELICA,,MISS (FN),no,yes,no,after_mention
+1,73,10,1,ANGELICA,la donna,MATCH (TP),no,yes,no,before_mention
+1,73,10,1,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,74,10,2,SACRIPANTE,il Circasso,MATCH (TP),no,yes,no,before_mention
+1,74,10,2,BAIARDO,il destrier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,75,10,3,ANGELICA,la donzella,MATCH (TP),no,yes,no,before_mention
+1,75,10,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,75,10,3,BAIARDO,il destrier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,76,10,4,ANGELICA,"la donzella, lei",MATCH (TP),no,yes,no,before_mention
+1,76,10,4,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+1,76,10,4,BAIARDO,quel destrier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+1,77,10,5,ANGELICA,tutta,MATCH (TP),no,yes,no,before_mention
+1,77,10,5,RINALDO,il figliuol del duca Amone,MATCH (TP),no,yes,no,after_mention
+1,78,10,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+1,78,10,6,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+1,79,10,7,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+1,79,10,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+1,79,10,7,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,no,after_mention
+1,80,10,8,SACRIPANTE,il Saracino,MATCH (TP),no,yes,no,after_mention
+1,80,10,8,ANGELICA,vui,MATCH (TP),no,yes,no,after_mention
+1,80,10,8,RINALDO,costui,MATCH (TP),no,yes,no,after_mention
+1,80,10,8,AGRICANE,,MISS (FN),yes,yes,yes,at_mention
+1,81,11,1,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+1,81,11,1,SACRIPANTE,Saracin,MATCH (TP),no,no,no,never_mentioned_in_batch
+1,81,11,1,ANGELICA,l'angelica faccia,MATCH (TP),yes,yes,yes,at_mention
+2,2,1,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+2,2,1,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+2,3,1,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,3,1,3,SACRIPANTE,Saracin,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,3,1,3,ANGELICA,donna,MATCH (TP),no,yes,no,after_mention
+2,4,1,4,SACRIPANTE,Saracin,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,4,1,4,RINALDO,te,MATCH (TP),no,yes,no,after_mention
+2,4,1,4,ANGELICA,lei,MATCH (TP),no,yes,no,after_mention
+2,5,1,5,SACRIPANTE,Circasso,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,5,1,5,RINALDO,Chiaramonte,MATCH (TP),no,yes,no,after_mention
+2,6,1,6,SACRIPANTE,"Circasso, Saracin",MATCH (TP),no,no,no,never_mentioned_in_batch
+2,6,1,6,RINALDO,,MISS (FN),no,yes,no,after_mention
+2,7,1,7,SACRIPANTE,Circasso,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,8,1,8,SACRIPANTE,pagan,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,8,1,8,RINALDO,cavallier,MATCH (TP),no,yes,no,after_mention
+2,9,2,1,RINALDO,l'uno,MATCH (TP),no,yes,no,before_mention
+2,9,2,1,SACRIPANTE,l'altro,MATCH (TP),no,yes,no,before_mention
+2,10,2,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+2,10,2,2,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+2,11,2,3,ANGELICA,la timida donzella,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,11,2,3,RINALDO,quel Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,12,2,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,12,2,4,ANGELICA,la donzella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,12,2,4,UNKNOWN_CHARACTER,un eremita,UNKNOWN,,no,no,never_mentioned_in_batch
+2,13,2,5,ANGELICA,la donzella,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,13,2,5,UNKNOWN_CHARACTER,l'eremita,UNKNOWN,,no,no,never_mentioned_in_batch
+2,14,2,6,ANGELICA,la donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,14,2,6,RINALDO,,MISS (FN),yes,yes,no,after_mention
+2,14,2,6,UNKNOWN_CHARACTER,il fraticel,UNKNOWN,,no,no,never_mentioned_in_batch
+2,15,2,7,RINALDO,,MISS (FN),no,yes,no,after_mention
+2,15,2,7,SACRIPANTE,,MISS (FN),no,yes,no,after_mention
+2,15,2,7,UNKNOWN_CHARACTER,un spirto,UNKNOWN,,no,no,never_mentioned_in_batch
+2,16,2,8,ORLANDO,il conte Orlando,MATCH (TP),yes,yes,yes,at_mention
+2,16,2,8,ANGELICA,la donzella,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,16,2,8,RINALDO,,MISS (FN),no,yes,no,after_mention
+2,16,2,8,SACRIPANTE,,MISS (FN),no,yes,no,after_mention
+2,16,2,8,UNKNOWN_CHARACTER,un di voi,UNKNOWN,,no,no,never_mentioned_in_batch
+2,17,3,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+2,17,3,1,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+2,17,3,1,RINALDO,voi,MATCH (TP),no,yes,no,before_mention
+2,17,3,1,SACRIPANTE,voi,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,18,3,2,RINALDO,il buon Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+2,18,3,2,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+2,18,3,2,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,19,3,3,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+2,19,3,3,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,19,3,3,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,20,3,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,20,3,4,BAIARDO,destrier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,20,3,4,ANGELICA,,MISS (FN),no,yes,no,after_mention
+2,21,3,5,RINALDO,cavalliero,MATCH (TP),no,yes,no,after_mention
+2,21,3,5,BAIARDO,destriero,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,21,3,5,BARONE,barone,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,21,3,5,ANGELICA,,MISS (FN),no,yes,no,after_mention
+2,22,3,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,22,3,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+2,22,3,6,CIRCASSO,Circasso,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,22,3,6,ANGELICA,,MISS (FN),no,yes,no,after_mention
+2,22,3,6,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,23,3,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,23,3,7,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,23,3,7,ANGELICA,,MISS (FN),no,yes,no,after_mention
+2,24,3,8,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+2,24,3,8,ORLANDO,signor d'Anglante,MATCH (TP),no,yes,no,after_mention
+2,24,3,8,CARLO,re Carlo,MATCH (TP),yes,yes,yes,at_mention
+2,25,4,1,CARLO,Carlo,MATCH (TP),no,yes,no,before_mention
+2,25,4,1,RE_D_AFRICA,re d'Africa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,25,4,1,AGRAMANTE,,MISS (FN),no,yes,no,before_mention
+2,26,4,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+2,26,4,2,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+2,27,4,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,27,4,3,CARLO,Carlo,MATCH (TP),yes,yes,no,after_mention
+2,28,4,4,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+2,29,4,5,VENTO,Vento,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,30,4,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+2,30,4,6,BRADAMANTE,,MISS (FN),yes,yes,yes,at_mention
+2,31,4,7,BRADAMANTE,Bradamante,MATCH (TP),no,yes,no,after_mention
+2,31,4,7,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+2,31,4,7,BEATRICE,Beatrice,MATCH (TP),yes,yes,yes,at_mention
+2,31,4,7,CARLO,Carlo,MATCH (TP),yes,yes,no,after_mention
+2,31,4,7,DUCA_AMONE,duca Amone,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,31,4,7,RINALDO,,MISS (FN),yes,yes,no,after_mention
+2,31,4,7,AMONE,,MISS (FN),yes,yes,yes,at_mention
+2,32,4,8,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,yes,at_mention
+2,32,4,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+2,32,4,8,AGOLANTE,Agolante,MATCH (TP),yes,yes,yes,at_mention
+2,32,4,8,BRADAMANTE,costei,MATCH (TP),no,yes,no,after_mention
+2,32,4,8,RUGGIERO_II,,MISS (FN),yes,yes,yes,at_mention
+2,32,4,8,GALIACELLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,33,5,1,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+2,33,5,1,RUGGIERO,Ruggiero,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,33,5,1,AGOLANTE,Agolante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,33,5,1,RUGGIERO_II,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,33,5,1,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,34,5,2,BRADAMANTE,la giovane,MATCH (TP),no,yes,no,after_mention
+2,34,5,2,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,35,5,3,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,35,5,3,UNKNOWN_CHARACTER,un cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+2,36,5,4,BRADAMANTE,la donzella,MATCH (TP),no,yes,no,after_mention
+2,36,5,4,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,36,5,4,UNKNOWN_CHARACTER,quel cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+2,37,5,5,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+2,37,5,5,MARSILIO,Marsilio,MATCH (TP),yes,yes,yes,at_mention
+2,37,5,5,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+2,37,5,5,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,37,5,5,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,37,5,5,UNKNOWN_CHARACTER,un che,UNKNOWN,,no,no,never_mentioned_in_batch
+2,37,5,5,UNKNOWN_CHARACTER,una giovane bella,UNKNOWN,,no,no,never_mentioned_in_batch
+2,38,5,6,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,38,5,6,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,38,5,6,UNKNOWN_CHARACTER,la bella e cara donna mia,UNKNOWN,,no,no,never_mentioned_in_batch
+2,38,5,6,UNKNOWN_CHARACTER,una de l'infernali anime orrende,UNKNOWN,,no,no,never_mentioned_in_batch
+2,38,5,6,UNKNOWN_CHARACTER,il ladro,UNKNOWN,,no,no,never_mentioned_in_batch
+2,39,5,7,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,39,5,7,UNKNOWN_CHARACTER,il rapace nibio,UNKNOWN,,no,no,never_mentioned_in_batch
+2,39,5,7,UNKNOWN_CHARACTER,il misero pulcin,UNKNOWN,,no,no,never_mentioned_in_batch
+2,39,5,7,UNKNOWN_CHARACTER,la chioccia,UNKNOWN,,no,no,never_mentioned_in_batch
+2,40,5,8,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,40,5,8,UNKNOWN_CHARACTER,quel rapace,UNKNOWN,,no,no,never_mentioned_in_batch
+2,40,5,8,UNKNOWN_CHARACTER,quegli altri miei,UNKNOWN,,no,no,never_mentioned_in_batch
+2,41,6,1,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,41,6,1,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+2,42,6,2,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,43,6,3,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,43,6,3,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,43,6,3,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+2,43,6,3,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+2,43,6,3,UNKNOWN_CHARACTER,il rio ladron,UNKNOWN,,no,no,never_mentioned_in_batch
+2,44,6,4,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,44,6,4,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+2,45,6,5,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+2,45,6,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+2,45,6,5,NANO,nano,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,45,6,5,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,46,6,6,NANO,nano,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,46,6,6,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+2,46,6,6,GRADASSO,,MISS (FN),no,yes,no,after_mention
+2,46,6,6,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,46,6,6,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+2,47,6,7,GRADASSO,quei,MATCH (TP),no,yes,no,after_mention
+2,47,6,7,RUGGIERO,quei,MATCH (TP),no,yes,no,after_mention
+2,47,6,7,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,47,6,7,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+2,48,6,8,GRADASSO,Gradasso,MATCH (TP),yes,yes,no,after_mention
+2,48,6,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+2,48,6,8,CAVALLIERO_ARMATO,cavalliero armato,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,48,6,8,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,49,7,1,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,49,7,1,UNKNOWN_CHARACTER,il negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+2,50,7,2,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+2,50,7,2,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,51,7,3,GRADASSO,Gradasso,MATCH (TP),yes,yes,no,after_mention
+2,51,7,3,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,52,7,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+2,52,7,4,GRADASSO,Gradasso,MATCH (TP),yes,yes,no,after_mention
+2,52,7,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,53,7,5,GRADASSO,Gradasso,MATCH (TP),yes,yes,no,after_mention
+2,53,7,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+2,54,7,6,GRADASSO,Gradasso,MATCH (TP),no,yes,no,after_mention
+2,54,7,6,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+2,54,7,6,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,54,7,6,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,55,7,7,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,55,7,7,UNKNOWN_CHARACTER,il negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+2,55,7,7,UNKNOWN_CHARACTER,il cavallier celeste,UNKNOWN,,no,no,never_mentioned_in_batch
+2,56,7,8,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+2,56,7,8,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,56,7,8,GRADASSO,,MISS (FN),no,yes,no,after_mention
+2,56,7,8,PINABELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,56,7,8,UNKNOWN_CHARACTER,il nano,UNKNOWN,,no,no,never_mentioned_in_batch
+2,57,8,1,GRADASSO,amendui,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,57,8,1,RUGGIERO,amendui,MATCH (TP),no,yes,no,before_mention
+2,57,8,1,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,57,8,1,PINABELLO,,MISS (FN),no,yes,no,before_mention
+2,57,8,1,UNKNOWN_CHARACTER,l'incantatore,UNKNOWN,,no,no,never_mentioned_in_batch
+2,58,8,2,PINABELLO,Ritornò il cavallier,MATCH (TP),yes,yes,yes,at_mention
+2,58,8,2,ANSELMO_D_ALTARIPA,d'Anselmo d'Altaripa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,58,8,2,ANSELMO,,MISS (FN),yes,yes,yes,at_mention
+2,59,8,3,BRADAMANTE,La bella donna,MATCH (TP),no,yes,no,before_mention
+2,59,8,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+2,59,8,3,PINABELLO,,MISS (FN),no,yes,no,after_mention
+2,60,8,4,BRADAMANTE,Cavallier,MATCH (TP),no,yes,no,before_mention
+2,60,8,4,PINABELLO,,MISS (FN),no,yes,no,after_mention
+2,61,8,5,PINABELLO,Rispose il cavallier,MATCH (TP),no,yes,no,after_mention
+2,61,8,5,BRADAMANTE,tu,MATCH (TP),no,yes,no,before_mention
+2,62,8,6,PINABELLO,così dice egli,MATCH (TP),no,yes,no,after_mention
+2,62,8,6,BRADAMANTE,quella animosa,MATCH (TP),no,yes,no,before_mention
+2,62,8,6,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+2,62,8,6,CIRCASSO,Circasso,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,62,8,6,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,62,8,6,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,62,8,6,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+2,62,8,6,UNKNOWN_CHARACTER,il messaggiero,UNKNOWN,,no,no,never_mentioned_in_batch
+2,63,8,7,BRADAMANTE,A Bradamante,MATCH (TP),yes,yes,yes,at_mention
+2,63,8,7,MOMPOLIER,Mompolier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,63,8,7,NARBONA,Narbona,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,63,8,7,MARSILIA,Marsilia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,64,8,8,BRADAMANTE,la figlia,MATCH (TP),no,yes,no,after_mention
+2,64,8,8,MARSILIA,Marsilia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,64,8,8,DUCA_AMONE,duca Amon,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+2,64,8,8,CARLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,64,8,8,AMONE,,MISS (FN),yes,yes,yes,at_mention
+2,65,9,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+2,65,9,1,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,65,9,1,UNKNOWN_CHARACTER,la giovane,UNKNOWN,,no,no,never_mentioned_in_batch
+2,66,9,2,PINABELLO,Pinabel,MATCH (TP),yes,yes,yes,at_mention
+2,66,9,2,BRADAMANTE,costei,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,67,9,3,PINABELLO,l'iniquo conte,MATCH (TP),no,yes,no,after_mention
+2,67,9,3,BRADAMANTE,l'incauta giovane,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,68,9,4,PINABELLO,lui,MATCH (TP),no,yes,no,after_mention
+2,68,9,4,BRADAMANTE,la figlia del duca di Dordona,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,68,9,4,AMONE,,MISS (FN),yes,yes,yes,at_mention
+2,69,9,5,PINABELLO,il Maganzese,MATCH (TP),no,yes,no,after_mention
+2,69,9,5,BRADAMANTE,la donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,70,9,6,PINABELLO,lui,MATCH (TP),no,yes,no,after_mention
+2,70,9,6,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+2,71,9,7,PINABELLO,il fellon,MATCH (TP),no,yes,no,after_mention
+2,71,9,7,BRADAMANTE,la donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,72,9,8,PINABELLO,il traditore,MATCH (TP),no,yes,no,after_mention
+2,72,9,8,BRADAMANTE,lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+2,72,9,8,UNKNOWN_CHARACTER,una donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+2,73,10,1,UNKNOWN_CHARACTER,un che,UNKNOWN,,no,no,never_mentioned_in_batch
+2,73,10,1,UNKNOWN_CHARACTER,essa,UNKNOWN,,no,no,never_mentioned_in_batch
+2,74,10,2,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+2,74,10,2,PINABELLO,Pinabel,MATCH (TP),yes,yes,yes,at_mention
+2,74,10,2,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+2,75,10,3,BRADAMANTE,lei,MATCH (TP),no,yes,no,after_mention
+2,75,10,3,PINABELLO,Pinabello,MATCH (TP),yes,yes,no,after_mention
+2,76,10,4,PINABELLO,Pinabello,MATCH (TP),yes,yes,no,after_mention
+2,76,10,4,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+2,76,10,4,UNKNOWN_CHARACTER,l'innocente giovane,UNKNOWN,,no,no,never_mentioned_in_batch
+2,76,10,4,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+3,4,1,4,PINABELLO_DI_MAGANZA,Pinabello di Maganza,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,4,1,4,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+3,4,1,4,PINABELLO,,MISS (FN),yes,yes,yes,at_mention
+3,5,1,5,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+3,5,1,5,PINABELLO_DI_MAGANZA,traditor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,5,1,5,PINABELLO,,MISS (FN),no,yes,no,after_mention
+3,6,1,6,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+3,6,1,6,PINABELLO,,MISS (FN),no,yes,no,after_mention
+3,6,1,6,UNKNOWN_CHARACTER,donna,UNKNOWN,,no,no,never_mentioned_in_batch
+3,8,1,8,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,8,1,8,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+3,8,1,8,UNKNOWN_CHARACTER,donna,UNKNOWN,,no,no,never_mentioned_in_batch
+3,8,1,8,UNKNOWN_CHARACTER,una donna,UNKNOWN,,no,no,never_mentioned_in_batch
+3,8,1,8,UNKNOWN_CHARACTER,donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+3,9,2,1,BRADAMANTE,O generosa Bradamante,MATCH (TP),yes,yes,yes,at_mention
+3,9,2,1,MERLINO,il profetico spirto di Merlino,MATCH (TP),yes,yes,yes,at_mention
+3,9,2,1,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,10,2,2,MERLINO,"Merlino, il savio mago",MATCH (TP),yes,yes,no,after_mention
+3,10,2,2,DONNA_DEL_LAGO,la Donna del Lago,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,10,2,2,VIVIANA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,11,2,3,MERLINO,Merlin,MATCH (TP),no,yes,no,after_mention
+3,12,2,4,MERLINO,Merlin,MATCH (TP),yes,yes,no,after_mention
+3,12,2,4,BRADAMANTE,vederti,MATCH (TP),no,yes,no,after_mention
+3,12,2,4,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,13,2,5,AMONE,d'Amon la sbigottita figlia,MATCH (TP),yes,yes,yes,at_mention
+3,13,2,5,BRADAMANTE,tacita e fissa al ragionar di questa,MATCH (TP),no,yes,no,after_mention
+3,14,2,6,BRADAMANTE,dietro alla maga subito fu mossa,MATCH (TP),no,yes,no,after_mention
+3,14,2,6,MERLINO,che la condusse a quella sepoltura che chiudea di Merlin l'anima e l'ossa,MATCH (TP),yes,yes,no,after_mention
+3,14,2,6,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,16,2,8,BRADAMANTE,A pena ha Bradamante da la soglia,MATCH (TP),yes,yes,no,after_mention
+3,16,2,8,MERLINO,il vivo spirto da la morta spoglia,MATCH (TP),no,yes,no,after_mention
+3,17,3,1,BRADAMANTE,te,MATCH (TP),no,yes,no,before_mention
+3,17,3,1,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,before_mention
+3,19,3,3,BRADAMANTE,te,MATCH (TP),no,yes,no,before_mention
+3,19,3,3,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+3,19,3,3,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,20,3,4,MERLINO,Merlino,MATCH (TP),yes,yes,yes,at_mention
+3,20,3,4,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+3,20,3,4,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,21,3,5,BRADAMANTE,la donzella,MATCH (TP),no,yes,no,after_mention
+3,21,3,5,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,63,8,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+3,63,8,7,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,63,8,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,64,8,8,BRADAMANTE,l'audace giovane,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,64,8,8,MERLINO,Merlin,MATCH (TP),yes,yes,yes,at_mention
+3,64,8,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+3,64,8,8,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,65,9,1,BRADAMANTE,Bradamante,HALLUCINATION (FP),,yes,no,before_mention
+3,65,9,1,MERLINO,l'incantatrice,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,66,9,2,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+3,66,9,2,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+3,66,9,2,CARLO,re Carlo,MATCH (TP),yes,yes,yes,at_mention
+3,66,9,2,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,yes,at_mention
+3,66,9,2,PALLADE,Pallade,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,66,9,2,MARTE,Marte,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,66,9,2,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,66,9,2,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,67,9,3,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,after_mention
+3,67,9,3,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,68,9,4,BRADAMANTE,tu,MATCH (TP),no,yes,no,after_mention
+3,68,9,4,RUGGIERO,colui,HALLUCINATION (FP),,yes,no,after_mention
+3,68,9,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,69,9,5,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,no,after_mention
+3,69,9,5,BRUNELLO,Brunello,MATCH (TP),yes,yes,yes,at_mention
+3,69,9,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+3,69,9,5,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,69,9,5,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,70,9,6,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+3,70,9,6,AGRAMANTE,suo re,MATCH (TP),no,yes,no,after_mention
+3,70,9,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+3,70,9,6,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,71,9,7,BRADAMANTE,tu,MATCH (TP),no,yes,no,after_mention
+3,71,9,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+3,71,9,7,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,no,after_mention
+3,71,9,7,BRUNELLO,costui,MATCH (TP),no,yes,no,after_mention
+3,72,9,8,BRUNELLO,Brunel,MATCH (TP),no,yes,no,after_mention
+3,72,9,8,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,72,9,8,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+3,73,10,1,BRUNELLO,lui,MATCH (TP),no,yes,no,before_mention
+3,73,10,1,BRADAMANTE,t'accaderà,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,73,10,1,RUGGIERO,il mago,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+3,73,10,1,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,74,10,2,BRUNELLO,Egli,MATCH (TP),no,yes,no,before_mention
+3,74,10,2,BRADAMANTE,tu,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,75,10,3,BRADAMANTE,la figliuola d'Amon,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,75,10,3,BRUNELLO,Brunel,MATCH (TP),yes,yes,yes,at_mention
+3,75,10,3,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,75,10,3,AMONE,,MISS (FN),yes,yes,yes,at_mention
+3,75,10,3,RUGGIERO,,MISS (FN),no,no,no,never_mentioned_in_batch
+3,75,10,3,UNKNOWN_CHARACTER,l'una,UNKNOWN,,no,no,never_mentioned_in_batch
+3,75,10,3,UNKNOWN_CHARACTER,l'altra donna,UNKNOWN,,no,no,never_mentioned_in_batch
+3,76,10,4,BRADAMANTE,La donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,76,10,4,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+3,77,10,5,BRADAMANTE,Lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+3,77,10,5,BRUNELLO,lui,MATCH (TP),no,yes,no,after_mention
+4,2,1,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+4,2,1,2,BRUNELLO,Brunel,MATCH (TP),yes,yes,yes,at_mention
+4,2,1,2,BRADAMANTE,bella amica,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,3,1,3,BRADAMANTE,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,3,1,3,BRUNELLO,lui,MATCH (TP),no,yes,no,after_mention
+4,4,1,4,BRADAMANTE,la donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,4,1,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,4,1,4,UNKNOWN_CHARACTER,l'oste,UNKNOWN,,no,no,never_mentioned_in_batch
+4,5,1,5,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,5,1,5,UNKNOWN_CHARACTER,un cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+4,5,1,5,UNKNOWN_CHARACTER,un negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+4,6,1,6,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,6,1,6,UNKNOWN_CHARACTER,un negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+4,7,1,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,7,1,7,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,7,1,7,UNKNOWN_CHARACTER,l'oste,UNKNOWN,,no,no,never_mentioned_in_batch
+4,8,1,8,BRADAMANTE,La donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,8,1,8,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,8,1,8,UNKNOWN_CHARACTER,l'oste,UNKNOWN,,no,no,never_mentioned_in_batch
+4,9,2,1,BRUNELLO,Brunello,MATCH (TP),yes,yes,yes,at_mention
+4,9,2,1,DONNA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,9,2,1,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,10,2,2,BRUNELLO,Brunello,MATCH (TP),yes,yes,no,after_mention
+4,10,2,2,DONNA,costei,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,10,2,2,SARACINO,Saracino,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,10,2,2,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,12,2,4,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+4,12,2,4,MAGO,il mago,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,12,2,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,13,2,5,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+4,13,2,5,DONNA,La donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,13,2,5,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,14,2,6,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+4,14,2,6,DONNA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,14,2,6,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,15,2,7,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+4,15,2,7,DONNA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,15,2,7,NEGROMANTE,il negromante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,15,2,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,15,2,7,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,16,2,8,NEGROMANTE,l'incantator,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,16,2,8,DONNA,costei,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,16,2,8,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,16,2,8,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,17,3,1,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,19,3,3,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,20,3,4,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,20,3,4,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,20,3,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,20,3,4,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,21,3,5,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,21,3,5,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,21,3,5,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,21,3,5,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,21,3,5,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,22,3,6,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,23,3,7,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,23,3,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,23,3,7,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,23,3,7,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,24,3,8,DONNA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,24,3,8,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,24,3,8,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,24,3,8,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,25,4,1,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,25,4,1,UNKNOWN_CHARACTER,quel misero,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,UNKNOWN_CHARACTER,l'arcion,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,UNKNOWN_CHARACTER,lo scudo,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,25,4,1,UNKNOWN_CHARACTER,il libro,UNKNOWN,,no,no,never_mentioned_in_batch
+4,26,4,2,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,26,4,2,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,26,4,2,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+4,26,4,2,UNKNOWN_CHARACTER,quel,UNKNOWN,,no,no,never_mentioned_in_batch
+4,26,4,2,UNKNOWN_CHARACTER,colei,UNKNOWN,,no,no,never_mentioned_in_batch
+4,26,4,2,UNKNOWN_CHARACTER,una catena,UNKNOWN,,no,no,never_mentioned_in_batch
+4,26,4,2,UNKNOWN_CHARACTER,altri,UNKNOWN,,no,no,never_mentioned_in_batch
+4,27,4,3,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,27,4,3,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,27,4,3,UNKNOWN_CHARACTER,il viso,UNKNOWN,,no,no,never_mentioned_in_batch
+4,27,4,3,UNKNOWN_CHARACTER,la testa,UNKNOWN,,no,no,never_mentioned_in_batch
+4,27,4,3,UNKNOWN_CHARACTER,quell,UNKNOWN,,no,no,never_mentioned_in_batch
+4,27,4,3,UNKNOWN_CHARACTER,ella,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,28,4,4,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,28,4,4,UNKNOWN_CHARACTER,giovene,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,UNKNOWN_CHARACTER,il negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,UNKNOWN_CHARACTER,il cor,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,UNKNOWN_CHARACTER,il vecchio,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,UNKNOWN_CHARACTER,quella,UNKNOWN,,no,no,never_mentioned_in_batch
+4,28,4,4,UNKNOWN_CHARACTER,Tommi la vita,UNKNOWN,,no,no,never_mentioned_in_batch
+4,29,4,5,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+4,29,4,5,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,29,4,5,UNKNOWN_CHARACTER,il vecchio incantatore,UNKNOWN,,no,no,never_mentioned_in_batch
+4,30,4,6,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+4,30,4,6,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+4,30,4,6,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,yes,at_mention
+4,31,4,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+4,31,4,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,31,4,7,ATLANTE,,MISS (FN),no,yes,no,after_mention
+4,31,4,7,UNKNOWN_CHARACTER,cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+4,31,4,7,UNKNOWN_CHARACTER,altra nobil gente,UNKNOWN,,no,no,never_mentioned_in_batch
+4,31,4,7,UNKNOWN_CHARACTER,donne,UNKNOWN,,no,no,never_mentioned_in_batch
+4,32,4,8,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,32,4,8,ATLANTE,,MISS (FN),no,yes,no,after_mention
+4,32,4,8,UNKNOWN_CHARACTER,lor,UNKNOWN,,no,no,never_mentioned_in_batch
+4,33,5,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+4,33,5,1,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+4,33,5,1,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,34,5,2,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+4,34,5,2,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+4,34,5,2,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,34,5,2,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+4,35,5,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+4,35,5,3,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,35,5,3,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+4,36,5,4,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+4,36,5,4,ATLANTE,,MISS (FN),no,yes,no,before_mention
+4,36,5,4,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,36,5,4,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+4,37,5,5,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+4,37,5,5,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+4,37,5,5,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+4,38,5,6,ATLANTE,Atlante,MATCH (TP),yes,yes,no,after_mention
+4,38,5,6,UNKNOWN_CHARACTER,l'incantator,UNKNOWN,,no,no,never_mentioned_in_batch
+4,39,5,7,BRADAMANTE,,MISS (FN),no,yes,no,before_mention
+4,39,5,7,ATLANTE,,MISS (FN),no,yes,no,after_mention
+4,39,5,7,UNKNOWN_CHARACTER,il mago,UNKNOWN,,no,no,never_mentioned_in_batch
+4,39,5,7,UNKNOWN_CHARACTER,quella compagna,UNKNOWN,,no,no,never_mentioned_in_batch
+4,40,5,8,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,PRASILDO,Prasildo,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,IROLDO,Iroldo,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+4,40,5,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+4,41,6,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+4,41,6,1,BRADAMANTE,essa,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,42,6,2,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+4,42,6,2,BRADAMANTE,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,43,6,3,BRADAMANTE,La donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,44,6,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+4,44,6,4,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+4,44,6,4,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+4,45,6,5,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+4,45,6,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+4,46,6,6,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+4,47,6,7,BRADAMANTE,La bella donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,47,6,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+4,48,6,8,BRADAMANTE,La bella donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+4,48,6,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+4,49,7,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+4,49,7,1,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,50,7,2,RINALDO,Rinaldo paladino,MATCH (TP),yes,yes,yes,at_mention
+4,50,7,2,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+4,51,7,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+4,52,7,4,TRISTANO,Tristano,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,52,7,4,LANCILLOTTO,Lancillotto,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,52,7,4,GALASSO,Galasso,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,52,7,4,ARTÙ,Artù,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,52,7,4,GALVANO,Galvano,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,52,7,4,RINALDO,,MISS (FN),no,yes,no,after_mention
+4,53,7,5,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+4,54,7,6,RINALDO,cavallier,MATCH (TP),no,yes,no,after_mention
+4,55,7,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+4,55,7,7,UNKNOWN_CHARACTER,monachi,UNKNOWN,,no,no,never_mentioned_in_batch
+4,55,7,7,UNKNOWN_CHARACTER,l'abbate,UNKNOWN,,no,no,never_mentioned_in_batch
+4,56,7,8,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+4,57,8,1,RINALDO,t'è,MATCH (TP),no,yes,no,before_mention
+4,57,8,1,GINEVRA,La figlia del re nostro,MATCH (TP),no,yes,no,before_mention
+4,57,8,1,LURCANIO,un baron che Lurcanio si chiama,MATCH (TP),yes,yes,yes,at_mention
+4,58,8,2,LURCANIO,Questo Lurcanio,MATCH (TP),yes,yes,no,after_mention
+4,58,8,2,GINEVRA,l'ha accusata,MATCH (TP),no,yes,no,before_mention
+4,59,8,3,GINEVRA,ch'ella,HALLUCINATION (FP),,yes,no,before_mention
+4,60,8,4,GINEVRA,Ginevra bella,MATCH (TP),yes,yes,yes,at_mention
+4,60,8,4,RE_DI_SCOZIA,Il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,61,8,5,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+4,61,8,5,RINALDO,te,MATCH (TP),no,yes,no,before_mention
+4,62,8,6,RINALDO,tu,MATCH (TP),no,yes,no,before_mention
+4,62,8,6,GINEVRA,costei,MATCH (TP),no,yes,no,after_mention
+4,62,8,6,RE_DI_SCOZIA,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,63,8,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+4,63,8,7,GINEVRA,una donzella,HALLUCINATION (FP),,yes,no,after_mention
+4,64,8,8,RINALDO,io,MATCH (TP),no,yes,no,after_mention
+4,64,8,8,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+4,64,8,8,LURCANIO,l'accusator,MATCH (TP),no,yes,no,after_mention
+4,65,9,1,GINEVRA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,67,9,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+4,68,9,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+4,68,9,4,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,68,9,4,SCUDIERO,scudiero,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,68,9,4,GINEVRA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,69,9,5,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+4,69,9,5,DONZELLA,donzella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,69,9,5,MASCALZONI,mascalzoni,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,69,9,5,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,70,9,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+4,70,9,6,DONZELLA,donzella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,70,9,6,MALANDRIN,malandrin,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,70,9,6,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,71,9,7,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+4,71,9,7,DONZELLA,donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,71,9,7,SCUDIERO,scudiero,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,71,9,7,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+4,72,9,8,RINALDO,Rinaldo,HALLUCINATION (FP),,yes,no,after_mention
+4,72,9,8,DONZELLA,donzella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+4,72,9,8,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,4,1,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+5,4,1,4,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,4,1,4,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+5,5,1,5,RINALDO,,MISS (FN),no,yes,no,after_mention
+5,5,1,5,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,5,1,5,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+5,6,1,6,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,6,1,6,UNKNOWN_CHARACTER,la donna,UNKNOWN,,no,no,never_mentioned_in_batch
+5,7,1,7,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,7,1,7,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,7,1,7,GINEVRA,,MISS (FN),no,yes,no,before_mention
+5,7,1,7,RINALDO,,MISS (FN),no,yes,no,after_mention
+5,7,1,7,UNKNOWN_CHARACTER,il duca d'Albania,UNKNOWN,,no,no,never_mentioned_in_batch
+5,7,1,7,UNKNOWN_CHARACTER,la figlia del re,UNKNOWN,,no,no,never_mentioned_in_batch
+5,8,1,8,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,8,1,8,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,8,1,8,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,9,2,1,GINEVRA,Ginevra,MATCH (TP),no,yes,no,before_mention
+5,9,2,1,DUCA_D_ALBANIA,mio amator,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,9,2,1,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,9,2,1,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,10,2,2,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,10,2,2,DUCA_D_ALBANIA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,10,2,2,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,10,2,2,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,11,2,3,DUCA_D_ALBANIA,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,11,2,3,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,11,2,3,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,12,2,4,GINEVRA,bella Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,12,2,4,DUCA_D_ALBANIA,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,12,2,4,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,12,2,4,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,13,2,5,GINEVRA,costei,MATCH (TP),no,yes,no,after_mention
+5,13,2,5,DUCA_D_ALBANIA,lu',HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,13,2,5,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,13,2,5,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,14,2,6,DUCA_D_ALBANIA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,14,2,6,GINEVRA,suo signor,HALLUCINATION (FP),,yes,no,after_mention
+5,14,2,6,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,14,2,6,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,15,2,7,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,15,2,7,DUCA_D_ALBANIA,mio amator,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,15,2,7,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,15,2,7,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,16,2,8,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,16,2,8,DUCA_D_ALBANIA,duca mio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,16,2,8,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,16,2,8,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,16,2,8,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,16,2,8,UNKNOWN_CHARACTER,gentil cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+5,17,3,1,ARIODANTE,,MISS (FN),no,yes,no,before_mention
+5,17,3,1,LURCANIO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,17,3,1,UNKNOWN_CHARACTER,un suo fratel ben giovinetto,UNKNOWN,,no,no,never_mentioned_in_batch
+5,17,3,1,UNKNOWN_CHARACTER,il re,UNKNOWN,,no,no,never_mentioned_in_batch
+5,18,3,2,ARIODANTE,quel cavallier chiamato Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,18,3,2,GINEVRA,la figlia,MATCH (TP),no,yes,no,before_mention
+5,19,3,3,GINEVRA,ella,MATCH (TP),no,yes,no,before_mention
+5,19,3,3,POLINESSO,il duca,MATCH (TP),no,yes,no,before_mention
+5,19,3,3,DALINDA,,MISS (FN),no,yes,no,before_mention
+5,19,3,3,ARIODANTE,,MISS (FN),no,yes,no,after_mention
+5,20,3,4,POLINESSO,l'amator mio,MATCH (TP),no,yes,no,before_mention
+5,20,3,4,GINEVRA,costei,MATCH (TP),no,yes,no,before_mention
+5,20,3,4,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,20,3,4,DALINDA,,MISS (FN),no,yes,no,before_mention
+5,21,3,5,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,21,3,5,ARIODANTE,Ariodante,MATCH (TP),no,yes,no,after_mention
+5,21,3,5,GINEVRA,ella,HALLUCINATION (FP),,yes,no,before_mention
+5,21,3,5,DALINDA,,MISS (FN),no,yes,no,before_mention
+5,22,3,6,POLINESSO,Polinesso,MATCH (TP),no,yes,no,after_mention
+5,22,3,6,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,22,3,6,ARIODANTE,l'amator suo,MATCH (TP),no,yes,no,after_mention
+5,22,3,6,DALINDA,,MISS (FN),no,yes,no,before_mention
+5,23,3,7,DALINDA,Dalinda,MATCH (TP),yes,yes,yes,at_mention
+5,23,3,7,POLINESSO,Polinesso,HALLUCINATION (FP),,yes,no,after_mention
+5,24,3,8,DALINDA,Dalinda,MATCH (TP),no,yes,no,after_mention
+5,24,3,8,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,24,3,8,POLINESSO,,MISS (FN),no,yes,no,after_mention
+5,25,4,1,DALINDA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,25,4,1,POLINESSO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,25,4,1,GINEVRA,quella,MATCH (TP),no,yes,no,before_mention
+5,26,4,2,DALINDA,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,26,4,2,POLINESSO,egli,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,26,4,2,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,27,4,3,POLINESSO,il duca,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,27,4,3,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,27,4,3,GINEVRA,lei,MATCH (TP),yes,yes,no,after_mention
+5,28,4,4,POLINESSO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,28,4,4,ARIODANTE,tu,MATCH (TP),no,yes,no,after_mention
+5,28,4,4,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,29,4,5,ARIODANTE,io,MATCH (TP),yes,yes,no,after_mention
+5,29,4,5,POLINESSO,lui,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,29,4,5,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,30,4,6,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+5,30,4,6,POLINESSO,tu,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,30,4,6,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,31,4,7,POLINESSO,il duca,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,31,4,7,ARIODANTE,lui,MATCH (TP),no,yes,no,after_mention
+5,31,4,7,GINEVRA,,MISS (FN),no,yes,no,after_mention
+5,32,4,8,POLINESSO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,32,4,8,ARIODANTE,tu,MATCH (TP),yes,yes,no,after_mention
+5,33,5,1,ARIODANTE,Ariodante,MATCH (TP),no,yes,no,before_mention
+5,33,5,1,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,34,5,2,ARIODANTE,esso,MATCH (TP),no,yes,no,before_mention
+5,34,5,2,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,34,5,2,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,35,5,3,ARIODANTE,io,MATCH (TP),no,yes,no,before_mention
+5,35,5,3,GINEVRA,essa,MATCH (TP),no,yes,no,after_mention
+5,36,5,4,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,36,5,4,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,36,5,4,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,37,5,5,POLINESSO,io,MATCH (TP),no,yes,no,after_mention
+5,37,5,5,GINEVRA,ella,MATCH (TP),no,yes,no,after_mention
+5,37,5,5,ARIODANTE,tu,MATCH (TP),no,yes,no,after_mention
+5,38,5,6,POLINESSO,io,MATCH (TP),no,yes,no,after_mention
+5,38,5,6,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,38,5,6,ARIODANTE,tu,MATCH (TP),no,yes,no,after_mention
+5,39,5,7,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,39,5,7,POLINESSO,tu,MATCH (TP),no,yes,no,after_mention
+5,39,5,7,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,40,5,8,POLINESSO,il duca,MATCH (TP),no,yes,no,after_mention
+5,40,5,8,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,41,6,1,ARIODANTE,io,MATCH (TP),no,yes,no,before_mention
+5,41,6,1,POLINESSO,tu,MATCH (TP),no,yes,no,before_mention
+5,41,6,1,GINEVRA,,MISS (FN),no,yes,no,before_mention
+5,42,6,2,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,42,6,2,ARIODANTE,il duca,MATCH (TP),no,yes,no,before_mention
+5,42,6,2,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,43,6,3,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,43,6,3,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,43,6,3,POLINESSO,lo,HALLUCINATION (FP),,yes,no,after_mention
+5,44,6,4,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+5,44,6,4,LURCANIO,Un suo fratello,MATCH (TP),yes,yes,yes,at_mention
+5,44,6,4,POLINESSO,,MISS (FN),no,yes,no,after_mention
+5,45,6,5,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+5,45,6,5,LURCANIO,frate,MATCH (TP),no,yes,no,after_mention
+5,46,6,6,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,46,6,6,POLINESSO,il fraudolente e fello,MATCH (TP),no,yes,no,after_mention
+5,46,6,6,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,46,6,6,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,46,6,6,LURCANIO,,MISS (FN),no,yes,no,after_mention
+5,47,6,7,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,47,6,7,POLINESSO,io,HALLUCINATION (FP),,yes,no,after_mention
+5,47,6,7,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,48,6,8,LURCANIO,Lurcanio,MATCH (TP),yes,yes,no,after_mention
+5,48,6,8,ARIODANTE,fratello,MATCH (TP),no,yes,no,after_mention
+5,49,7,1,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,49,7,1,POLINESSO,Polinesso,HALLUCINATION (FP),,yes,no,before_mention
+5,49,7,1,ARIODANTE,Ariodante,HALLUCINATION (FP),,yes,no,before_mention
+5,49,7,1,LURCANIO,Lurcanio,HALLUCINATION (FP),,yes,no,before_mention
+5,49,7,1,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,50,7,2,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,50,7,2,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,50,7,2,GINEVRA,,MISS (FN),no,yes,no,after_mention
+5,50,7,2,LURCANIO,,MISS (FN),no,yes,no,before_mention
+5,51,7,3,POLINESSO,lui,MATCH (TP),no,yes,no,after_mention
+5,51,7,3,LURCANIO,Quell'altro,HALLUCINATION (FP),,yes,no,before_mention
+5,51,7,3,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,51,7,3,ARIODANTE,,MISS (FN),no,yes,no,after_mention
+5,52,7,4,ARIODANTE,Ariodante,MATCH (TP),no,yes,no,after_mention
+5,52,7,4,LURCANIO,Lurcanio,MATCH (TP),yes,yes,yes,at_mention
+5,52,7,4,POLINESSO,il duca,MATCH (TP),no,yes,no,after_mention
+5,52,7,4,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,53,7,5,ARIODANTE,fratel,MATCH (TP),no,yes,no,after_mention
+5,53,7,5,LURCANIO,Lurcanio,MATCH (TP),no,yes,no,after_mention
+5,53,7,5,GINEVRA,,MISS (FN),no,yes,no,after_mention
+5,54,7,6,ARIODANTE,tu,MATCH (TP),no,yes,no,after_mention
+5,54,7,6,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,55,7,7,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,55,7,7,LURCANIO,fratel,MATCH (TP),no,yes,no,after_mention
+5,56,7,8,ARIODANTE,lui,MATCH (TP),no,yes,no,after_mention
+5,56,7,8,POLINESSO,il duca,MATCH (TP),no,yes,no,after_mention
+5,56,7,8,LURCANIO,il fratello,MATCH (TP),no,yes,no,after_mention
+5,57,8,1,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+5,57,8,1,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,58,8,2,ARIODANTE,Ariodante,MATCH (TP),no,yes,no,after_mention
+5,58,8,2,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,59,8,3,ARIODANTE,lo vidi,MATCH (TP),no,yes,no,after_mention
+5,59,8,3,GINEVRA,ti,MATCH (TP),yes,yes,no,after_mention
+5,60,8,4,GINEVRA,Ginevra,MATCH (TP),no,yes,no,after_mention
+5,60,8,4,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+5,61,8,5,ARIODANTE,costui,MATCH (TP),no,yes,no,after_mention
+5,61,8,5,LURCANIO,il suo fratel,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,62,8,6,LURCANIO,lui,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,62,8,6,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,62,8,6,ARIODANTE,fratel,MATCH (TP),no,yes,no,after_mention
+5,63,8,7,LURCANIO,se ne venne,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,63,8,7,GINEVRA,la figlia tua,MATCH (TP),no,yes,no,after_mention
+5,63,8,7,ARIODANTE,mio fratel,MATCH (TP),no,yes,no,after_mention
+5,63,8,7,RE,signor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,64,8,8,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,64,8,8,ARIODANTE,lui,MATCH (TP),no,yes,no,after_mention
+5,64,8,8,LURCANIO,se ne venne,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,64,8,8,RE,signor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,64,8,8,POLINESSO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,65,9,1,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,65,9,1,LURCANIO,Lurcanio,MATCH (TP),no,yes,no,before_mention
+5,65,9,1,ARIODANTE,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,65,9,1,POLINESSO,,MISS (FN),no,yes,no,before_mention
+5,65,9,1,UNKNOWN_CHARACTER,un drudo suo,UNKNOWN,,no,no,never_mentioned_in_batch
+5,66,9,2,GINEVRA,figlia,MATCH (TP),no,yes,no,after_mention
+5,66,9,2,LURCANIO,Lurcanio,MATCH (TP),yes,yes,yes,at_mention
+5,66,9,2,RE,padre,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,67,9,3,RE,signor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,67,9,3,RINALDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,68,9,4,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,68,9,4,LURCANIO,Lurcanio,MATCH (TP),yes,yes,no,after_mention
+5,68,9,4,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,69,9,5,ZERBINO,Zerbino,MATCH (TP),yes,yes,yes,at_mention
+5,69,9,5,GINEVRA,lei,MATCH (TP),no,yes,no,after_mention
+5,70,9,6,GINEVRA,sua figlia,MATCH (TP),no,yes,no,after_mention
+5,70,9,6,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,70,9,6,POLINESSO,,MISS (FN),no,yes,no,before_mention
+5,70,9,6,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,71,9,7,DUKE,duca,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,71,9,7,POLINESSO,,MISS (FN),no,yes,no,before_mention
+5,71,9,7,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,71,9,7,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+5,72,9,8,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,72,9,8,DALINDA,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,72,9,8,UNKNOWN_CHARACTER,io,UNKNOWN,,no,no,never_mentioned_in_batch
+5,73,10,1,DALINDA,mio,MATCH (TP),no,yes,no,before_mention
+5,73,10,1,POLINESSO,signore,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,73,10,1,UNKNOWN_CHARACTER,"questo ingrato, perfido e crudele",UNKNOWN,,no,no,never_mentioned_in_batch
+5,74,10,2,DALINDA,Dalinda,MATCH (TP),yes,yes,yes,at_mention
+5,74,10,2,RINALDO,paladino,MATCH (TP),no,yes,no,before_mention
+5,75,10,3,RINALDO,cui,MATCH (TP),no,yes,no,before_mention
+5,75,10,3,DALINDA,la donzella,MATCH (TP),no,yes,no,after_mention
+5,75,10,3,GINEVRA,Ginevra bella,MATCH (TP),yes,yes,yes,at_mention
+5,76,10,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+5,76,10,4,GINEVRA,figlia,MATCH (TP),no,yes,no,after_mention
+5,76,10,4,UNKNOWN_CHARACTER,re,UNKNOWN,,no,no,never_mentioned_in_batch
+5,76,10,4,UNKNOWN_CHARACTER,scudier,UNKNOWN,,no,no,never_mentioned_in_batch
+5,77,10,5,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,77,10,5,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,77,10,5,UNKNOWN_CHARACTER,cavallier istrano,UNKNOWN,,no,no,never_mentioned_in_batch
+5,78,10,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,78,10,6,DALINDA,Dalinda,MATCH (TP),yes,yes,no,after_mention
+5,78,10,6,UNKNOWN_CHARACTER,chi n'avea cura,UNKNOWN,,no,no,never_mentioned_in_batch
+5,79,10,7,LURCANIO,Lurcanio,MATCH (TP),yes,yes,yes,at_mention
+5,79,10,7,RINALDO,signor di Montealbano,MATCH (TP),yes,yes,no,after_mention
+5,79,10,7,DALINDA,,MISS (FN),no,yes,no,after_mention
+5,79,10,7,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,79,10,7,UNKNOWN_CHARACTER,cavallier istrano,UNKNOWN,,no,no,never_mentioned_in_batch
+5,80,10,8,DALINDA,la donzella,MATCH (TP),no,yes,no,after_mention
+5,80,10,8,LURCANIO,Lurcanio,MATCH (TP),yes,yes,no,after_mention
+5,80,10,8,RINALDO,Rinaldo,HALLUCINATION (FP),,yes,no,after_mention
+5,80,10,8,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,80,10,8,GINEVRA,,MISS (FN),yes,yes,no,after_mention
+5,80,10,8,UNKNOWN_CHARACTER,l'altro,UNKNOWN,,no,no,never_mentioned_in_batch
+5,81,11,1,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,81,11,1,RINALDO,Rinaldo,HALLUCINATION (FP),,yes,no,before_mention
+5,81,11,1,DUCA_D_ALBANIA,duca d'Albania,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,81,11,1,POLINESSO,,MISS (FN),no,yes,no,before_mention
+5,81,11,1,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,81,11,1,LURCANIO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,82,11,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+5,82,11,2,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,82,11,2,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,82,11,2,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,82,11,2,LURCANIO,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,83,11,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,83,11,3,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,83,11,3,LURCANIO,Lurcanio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,83,11,3,CAVALIERE_SCONOSCIUTO,cavaliere sconosciuto,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,84,11,4,RINALDO,Rinaldo,MATCH (TP),no,yes,no,after_mention
+5,84,11,4,GINEVRA,Ginevra,MATCH (TP),no,yes,no,after_mention
+5,84,11,4,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,85,11,5,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,85,11,5,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+5,85,11,5,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,85,11,5,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,86,11,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,86,11,6,POLINESSO,Polinesso,MATCH (TP),yes,yes,no,after_mention
+5,87,11,7,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+5,87,11,7,POLINESSO,Polinesso,MATCH (TP),yes,yes,no,after_mention
+5,87,11,7,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,88,11,8,POLINESSO,Polinesso,MATCH (TP),yes,yes,no,after_mention
+5,88,11,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,89,12,1,POLINESSO,"lui, quello",MATCH (TP),no,no,no,never_mentioned_in_batch
+5,89,12,1,RINALDO,"Rinaldo, lui",MATCH (TP),yes,yes,yes,at_mention
+5,89,12,1,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,89,12,1,CORTE,la corte,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,90,12,2,POLINESSO,lui,MATCH (TP),no,no,no,never_mentioned_in_batch
+5,90,12,2,GINEVRA,la figliuola,MATCH (TP),no,yes,no,before_mention
+5,90,12,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+5,90,12,2,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,91,12,3,RINALDO,"l'ebbe, lui",MATCH (TP),no,yes,no,after_mention
+5,91,12,3,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+5,91,12,3,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,91,12,3,DIO,Dio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,91,12,3,CAVALLIERE,quell'altro cavallier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,91,12,3,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+5,92,12,4,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,92,12,4,CAVALLIERE,quell'altro cavallier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+5,92,12,4,ARIODANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,2,1,2,POLINESSO,il miser Polinesso,MATCH (TP),yes,yes,yes,at_mention
+6,2,1,2,DALINDA,Dalinda,MATCH (TP),yes,yes,yes,at_mention
+6,3,1,3,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+6,3,1,3,POLINESSO,il cavallier,HALLUCINATION (FP),,yes,no,after_mention
+6,4,1,4,GINEVRA,Ginevra,MATCH (TP),yes,yes,yes,at_mention
+6,4,1,4,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+6,4,1,4,RE,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,4,1,4,LURCANIO,,MISS (FN),no,yes,no,before_mention
+6,5,1,5,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+6,6,1,6,ARIODANTE,Ariodante,MATCH (TP),no,yes,no,after_mention
+6,6,1,6,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+6,7,1,7,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+6,7,1,7,LURCANIO,Lurcanio,MATCH (TP),yes,yes,yes,at_mention
+6,8,1,8,ARIODANTE,il fratel,MATCH (TP),no,yes,no,after_mention
+6,8,1,8,GINEVRA,Ginevra,MATCH (TP),yes,yes,no,after_mention
+6,8,1,8,LURCANIO,Lurcanio,MATCH (TP),yes,yes,no,after_mention
+6,9,2,1,ARIODANTE,Ariodante,MATCH (TP),yes,yes,yes,at_mention
+6,9,2,1,LURCANIO,fratello,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,10,2,2,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+6,10,2,2,GINEVRA,"costei, dea, donna, lei",MATCH (TP),no,no,no,never_mentioned_in_batch
+6,11,2,3,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+6,11,2,3,GINEVRA,donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,11,2,3,POLINESSO,Polinesso,MATCH (TP),yes,yes,yes,at_mention
+6,12,2,4,ARIODANTE,io,MATCH (TP),no,yes,no,after_mention
+6,12,2,4,LURCANIO,fratello,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,12,2,4,GINEVRA,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,13,2,5,ARIODANTE,s'appresentò,MATCH (TP),no,yes,no,after_mention
+6,13,2,5,LURCANIO,fratello,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,14,2,6,ARIODANTE,Ariodante,MATCH (TP),yes,yes,no,after_mention
+6,14,2,6,GINEVRA,figliuola,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,14,2,6,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,14,2,6,LURCANIO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,15,2,7,GINEVRA,bella figliuola,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,15,2,7,ARIODANTE,consorte,MATCH (TP),no,yes,no,after_mention
+6,15,2,7,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+6,15,2,7,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,15,2,7,POLINESSO,,MISS (FN),yes,yes,no,after_mention
+6,16,2,8,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+6,16,2,8,DALINDA,Dalinda,MATCH (TP),yes,yes,yes,at_mention
+6,16,2,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+6,17,3,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+6,18,3,2,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+6,19,3,3,ARETUSA,Aretusa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,20,3,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,23,3,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,23,3,7,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,24,3,8,RUGGIERO,"lo scudo, e l'elmo da la fronte",MATCH (TP),no,yes,no,after_mention
+6,25,4,1,RUGGIERO,lui,MATCH (TP),no,yes,no,before_mention
+6,26,4,2,RUGGIERO,il destrier ch'avea lasciato,HALLUCINATION (FP),,yes,no,before_mention
+6,26,4,2,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,27,4,3,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,28,4,4,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+6,28,4,4,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,28,4,4,UNKNOWN_CHARACTER,quel mirto,UNKNOWN,,no,no,never_mentioned_in_batch
+6,29,4,5,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+6,29,4,5,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,30,4,6,RUGGIERO,io,MATCH (TP),no,yes,no,after_mention
+6,30,4,6,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,30,4,6,UNKNOWN_CHARACTER,"spirto umano, o boschereccia dea",UNKNOWN,,no,no,never_mentioned_in_batch
+6,31,4,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+6,31,4,7,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,31,4,7,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,31,4,7,UNKNOWN_CHARACTER,quella bella donna,UNKNOWN,,no,no,never_mentioned_in_batch
+6,32,4,8,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+6,32,4,8,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,32,4,8,UNKNOWN_CHARACTER,quel mirto,UNKNOWN,,no,no,never_mentioned_in_batch
+6,33,5,1,ASTOLFO,Il nome mio fu Astolfo,MATCH (TP),yes,yes,yes,at_mention
+6,33,5,1,ORLANDO,d'Orlando,MATCH (TP),yes,yes,yes,at_mention
+6,33,5,1,RINALDO,di Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+6,33,5,1,OTONE,dopo il mio padre Oton,MATCH (TP),yes,yes,yes,at_mention
+6,34,5,2,ASTOLFO,Ritornando io,MATCH (TP),no,yes,no,after_mention
+6,34,5,2,RINALDO,Rinaldo et alcun'altri insieme,MATCH (TP),yes,yes,no,after_mention
+6,34,5,2,ORLANDO,,MISS (FN),no,yes,no,after_mention
+6,35,5,3,ALCINA,"Trovammo lei ch'uscita era di quello, de la possente Alcina",MATCH (TP),yes,yes,yes,at_mention
+6,35,5,3,RINALDO,,MISS (FN),no,yes,no,after_mention
+6,35,5,3,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,37,5,5,RINALDO,,MISS (FN),no,yes,no,after_mention
+6,37,5,5,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,38,5,6,ALCINA,"Alcina i pesci uscir facea de l'acque, Guardommi Alcina",MATCH (TP),yes,yes,no,after_mention
+6,38,5,6,MORGANA,Con la fata Morgana,MATCH (TP),yes,yes,yes,at_mention
+6,38,5,6,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,39,5,7,ALCINA,Ci venne incontra con allegra faccia,MATCH (TP),no,yes,no,after_mention
+6,39,5,7,RINALDO,,MISS (FN),no,yes,no,after_mention
+6,39,5,7,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,40,5,8,ASTOLFO,Io che sempre fui troppo,MATCH (TP),no,yes,no,after_mention
+6,40,5,8,RINALDO,,MISS (FN),no,yes,no,after_mention
+6,41,6,1,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+6,41,6,1,DUDONE,Dudon,MATCH (TP),yes,yes,yes,at_mention
+6,41,6,1,ASTOLFO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,41,6,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+6,42,6,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+6,42,6,2,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,42,6,2,ASTOLFO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,43,6,3,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,43,6,3,LOGISTILLA,una sua sorella,MATCH (TP),no,yes,no,before_mention
+6,43,6,3,MORGANA,quest'altre due,MATCH (TP),no,yes,no,before_mention
+6,44,6,4,LOGISTILLA,quella,MATCH (TP),no,yes,no,before_mention
+6,44,6,4,ALCINA,queste due,MATCH (TP),no,yes,no,after_mention
+6,44,6,4,MORGANA,queste due,MATCH (TP),no,yes,no,before_mention
+6,45,6,5,LOGISTILLA,"colei, che Logistilla è nominata",MATCH (TP),yes,yes,yes,at_mention
+6,45,6,5,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,45,6,5,MORGANA,Morgana,MATCH (TP),yes,yes,yes,at_mention
+6,46,6,6,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,46,6,6,LOGISTILLA,colei,MATCH (TP),no,yes,no,after_mention
+6,46,6,6,ASTOLFO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,46,6,6,MORGANA,,MISS (FN),no,yes,no,after_mention
+6,47,6,7,ALCINA,Alcina,MATCH (TP),no,yes,no,after_mention
+6,47,6,7,ASTOLFO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,48,6,8,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,48,6,8,ASTOLFO,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+6,49,7,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+6,49,7,1,RINALDO,io,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,49,7,1,ASTOLFO,,MISS (FN),no,yes,no,before_mention
+6,50,7,2,ALCINA,la fata,MATCH (TP),no,yes,no,after_mention
+6,50,7,2,RINALDO,me,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,50,7,2,ASTOLFO,,MISS (FN),no,yes,no,before_mention
+6,51,7,3,ALCINA,quella fata altiera,MATCH (TP),no,yes,no,after_mention
+6,51,7,3,ASTOLFO,,MISS (FN),no,yes,no,before_mention
+6,52,7,4,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,52,7,4,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+6,53,7,5,ALCINA,lei,HALLUCINATION (FP),,yes,no,after_mention
+6,53,7,5,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+6,53,7,5,ASTOLFO,,MISS (FN),no,yes,no,before_mention
+6,54,7,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+6,54,7,6,ASTOLFO,Astolfo,MATCH (TP),yes,yes,yes,at_mention
+6,54,7,6,ALCINA,,MISS (FN),no,yes,no,after_mention
+6,55,7,7,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,yes,at_mention
+6,55,7,7,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,55,7,7,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+6,55,7,7,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,56,7,8,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,56,7,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,56,7,8,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+6,57,8,1,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,before_mention
+6,57,8,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+6,57,8,1,LOGISTILLA,,MISS (FN),yes,yes,yes,at_mention
+6,58,8,2,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,before_mention
+6,58,8,2,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+6,59,8,3,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+6,59,8,3,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+6,60,8,4,RUGGIERO,il guerrier forte,MATCH (TP),no,yes,no,before_mention
+6,64,8,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+6,65,9,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+6,65,9,1,UNKNOWN_CHARACTER,Quel monstro,UNKNOWN,,no,no,never_mentioned_in_batch
+6,66,9,2,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+6,67,9,3,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+6,67,9,3,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+6,68,9,4,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+6,68,9,4,UNKNOWN_CHARACTER,due giovani,UNKNOWN,,no,no,never_mentioned_in_batch
+6,69,9,5,UNKNOWN_CHARACTER,L'una e l'altra,UNKNOWN,,no,no,never_mentioned_in_batch
+6,70,9,6,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+6,70,9,6,UNKNOWN_CHARACTER,quelle,UNKNOWN,,no,no,never_mentioned_in_batch
+6,72,9,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,72,9,8,UNKNOWN_CHARACTER,donzelle,UNKNOWN,,no,no,never_mentioned_in_batch
+6,76,10,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+6,76,10,4,MAURO,vecchio Mauro,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+6,76,10,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+6,77,10,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,78,10,6,ERIFILLA,Erifilla,MATCH (TP),yes,yes,yes,at_mention
+6,79,10,7,ERIFILLA,ella,MATCH (TP),no,yes,no,after_mention
+6,79,10,7,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+6,80,10,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+6,81,11,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+6,81,11,1,ERIFILLA,la donna altiera,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,2,1,2,ERIFILLA,Erifilla altiera,MATCH (TP),yes,yes,yes,at_mention
+7,2,1,2,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,before_mention
+7,3,1,3,ERIFILLA,Quell',MATCH (TP),no,yes,no,after_mention
+7,4,1,4,ERIFILLA,ella,MATCH (TP),no,yes,no,after_mention
+7,5,1,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+7,5,1,5,ERIFILLA,Ella,MATCH (TP),no,yes,no,after_mention
+7,6,1,6,ERIFILLA,la gigantessa,MATCH (TP),no,yes,no,after_mention
+7,6,1,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,7,1,7,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+7,7,1,7,ERIFILLA,Erifilla,MATCH (TP),yes,yes,no,after_mention
+7,7,1,7,UNKNOWN_CHARACTER,le donne,UNKNOWN,,no,no,never_mentioned_in_batch
+7,9,2,1,ALCINA,La bella Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,9,2,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+7,10,2,2,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,11,2,3,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,12,2,4,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,13,2,5,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,14,2,6,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,15,2,7,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,16,2,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,16,2,8,ALCINA,lei,MATCH (TP),no,yes,no,after_mention
+7,16,2,8,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,17,3,1,ASTOLFO,Astolfo,MATCH (TP),yes,yes,yes,at_mention
+7,17,3,1,ALCINA,costei,MATCH (TP),no,yes,no,before_mention
+7,17,3,1,RUGGIERO,lui,HALLUCINATION (FP),,yes,no,before_mention
+7,18,3,2,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,18,3,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+7,18,3,2,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,20,3,4,ALCINA,fata,MATCH (TP),no,yes,no,after_mention
+7,20,3,4,RUGGIERO,paladino,MATCH (TP),no,yes,no,after_mention
+7,21,3,5,RUGGIERO,lor,MATCH (TP),no,yes,no,after_mention
+7,21,3,5,ALCINA,lor,MATCH (TP),no,yes,no,after_mention
+7,22,3,6,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,23,3,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,23,3,7,ALCINA,la bella donna,MATCH (TP),no,yes,no,after_mention
+7,24,3,8,RUGGIERO,egli,MATCH (TP),no,yes,no,after_mention
+7,24,3,8,ALCINA,ella,MATCH (TP),no,yes,no,after_mention
+7,25,4,1,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,before_mention
+7,25,4,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,26,4,2,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,26,4,2,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+7,27,4,3,RUGGIERO,successor d'Astolfo,MATCH (TP),no,yes,no,after_mention
+7,27,4,3,ALCINA,lei,MATCH (TP),no,yes,no,after_mention
+7,27,4,3,ASTOLFO,,MISS (FN),yes,yes,yes,at_mention
+7,28,4,4,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,28,4,4,ALCINA,lei,MATCH (TP),no,yes,no,after_mention
+7,29,4,5,RUGGIERO,li dui amanti,MATCH (TP),no,yes,no,after_mention
+7,29,4,5,ALCINA,li dui amanti,MATCH (TP),no,yes,no,after_mention
+7,30,4,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,30,4,6,ALCINA,l'innamorata Alcina,MATCH (TP),yes,yes,no,after_mention
+7,31,4,7,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,after_mention
+7,31,4,7,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,32,4,8,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,after_mention
+7,32,4,8,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,33,5,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+7,33,5,1,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+7,33,5,1,AGRAMANTE,Agramante,MATCH (TP),yes,yes,yes,at_mention
+7,33,5,1,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+7,34,5,2,BRADAMANTE,costei,MATCH (TP),no,yes,no,after_mention
+7,34,5,2,RUGGIERO,suo Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,35,5,3,BRADAMANTE,lei,MATCH (TP),no,yes,no,after_mention
+7,36,5,4,BRADAMANTE,lei,MATCH (TP),no,yes,no,after_mention
+7,36,5,4,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+7,37,5,5,BRADAMANTE,lei,MATCH (TP),no,yes,no,after_mention
+7,37,5,5,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,37,5,5,MERLINO,,MISS (FN),yes,yes,yes,at_mention
+7,38,5,6,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,no,after_mention
+7,38,5,6,MERLINO,Merlin profeta,MATCH (TP),yes,yes,no,after_mention
+7,38,5,6,MAGA,quella maga,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,38,5,6,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,39,5,7,BRADAMANTE,costei,MATCH (TP),no,yes,no,after_mention
+7,39,5,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,39,5,7,MAGA,quella benigna e saggia incantatrice,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,39,5,7,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,40,5,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,40,5,8,MAGA,quella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,40,5,8,BRADAMANTE,,MISS (FN),no,yes,no,after_mention
+7,40,5,8,AGRAMANTE,,MISS (FN),no,yes,no,after_mention
+7,41,6,1,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+7,42,6,2,RUGGIERO,lui,MATCH (TP),no,yes,no,before_mention
+7,42,6,2,MAGA,quella gentil maga,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,42,6,2,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,43,6,3,RUGGIERO,lui,MATCH (TP),no,yes,no,before_mention
+7,43,6,3,MAGA,Ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,43,6,3,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,43,6,3,ATLANTE,,MISS (FN),yes,yes,yes,at_mention
+7,44,6,4,RUGGIERO,L'avea,MATCH (TP),yes,yes,yes,at_mention
+7,44,6,4,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,44,6,4,ATLANTE,,MISS (FN),no,yes,no,after_mention
+7,45,6,5,BRADAMANTE,colei,MATCH (TP),yes,yes,yes,at_mention
+7,45,6,5,RUGGIERO,il suo Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,45,6,5,MAGA,la sua maga,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,45,6,5,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,45,6,5,AMONE,,MISS (FN),yes,yes,yes,at_mention
+7,46,6,6,BRADAMANTE,La giovane,MATCH (TP),no,yes,no,after_mention
+7,46,6,6,RUGGIERO,il suo amante,MATCH (TP),yes,yes,no,after_mention
+7,46,6,6,MAGA,la benigna maga,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,46,6,6,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,47,6,7,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,47,6,7,BRADAMANTE,te,MATCH (TP),no,yes,no,after_mention
+7,47,6,7,MAGA,io,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,47,6,7,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,47,6,7,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+7,48,6,8,RUGGIERO,il caro amante,MATCH (TP),yes,yes,no,after_mention
+7,48,6,8,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,no,after_mention
+7,48,6,8,MAGA,io,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,49,7,1,BRADAMANTE,lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,49,7,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+7,49,7,1,MAGA,l'incantatrice,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,49,7,1,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,50,7,2,ALCHINO,Alchino,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,50,7,2,FARFARELLO,Farfarello,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,50,7,2,MAGA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,50,7,2,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,50,7,2,ALCINA,,MISS (FN),yes,yes,yes,at_mention
+7,51,7,3,MAGA,Quivi,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,51,7,3,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+7,51,7,3,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,51,7,3,ATLANTE,,MISS (FN),no,yes,no,before_mention
+7,52,7,4,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+7,52,7,4,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,52,7,4,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,52,7,4,MAGA,lo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,53,7,5,RUGGIERO,lo,MATCH (TP),no,yes,no,after_mention
+7,53,7,5,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,54,7,6,RUGGIERO,gli,MATCH (TP),no,yes,no,after_mention
+7,54,7,6,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,55,7,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,56,7,8,ATLANTE,Atlante,MATCH (TP),yes,yes,no,after_mention
+7,56,7,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,56,7,8,MAGA,colei,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,56,7,8,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,57,8,1,RUGGIERO,ti,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,57,8,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,57,8,1,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,58,8,2,RUGGIERO,te,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,58,8,2,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,59,8,3,RUGGIERO,tu,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,59,8,3,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,60,8,4,RUGGIERO,ti,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,60,8,4,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,60,8,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,61,8,5,RUGGIERO,te,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,62,8,6,RUGGIERO,ti,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,62,8,6,IPPOLITO,Ippolito,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,62,8,6,FRATELLO_DI_IPPOLITO,il fratel,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,63,8,7,RUGGIERO,te,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,63,8,7,IPPOLITO,questi dui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,63,8,7,FRATELLO_DI_IPPOLITO,questi dui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,63,8,7,MELISSA,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,64,8,8,RUGGIERO,t'hai,MATCH (TP),no,no,no,never_mentioned_in_batch
+7,64,8,8,ALCINA,"costei, ella",MATCH (TP),yes,yes,no,after_mention
+7,65,9,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+7,65,9,1,ATLANTE,la maga,HALLUCINATION (FP),,yes,no,before_mention
+7,65,9,1,MELISSA,,MISS (FN),no,yes,no,before_mention
+7,66,9,2,ATLANTE,la maga,MATCH (TP),yes,yes,yes,at_mention
+7,66,9,2,MELISSA,costei Melissa,MATCH (TP),yes,yes,yes,at_mention
+7,66,9,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,67,9,3,BRADAMANTE,"colei, che d'amor piena",MATCH (TP),no,yes,no,before_mention
+7,67,9,3,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+7,67,9,3,ATLANTE,Atlante,MATCH (TP),yes,yes,no,after_mention
+7,67,9,3,CARENA,Carena,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,67,9,3,MELISSA,costei,HALLUCINATION (FP),,yes,no,after_mention
+7,68,9,4,BRADAMANTE,"Quella donna gentil, lei",MATCH (TP),no,yes,no,before_mention
+7,68,9,4,RUGGIERO,"te, tu, tuo",MATCH (TP),no,yes,no,after_mention
+7,68,9,4,MELISSA,costei,HALLUCINATION (FP),,yes,no,after_mention
+7,69,9,5,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+7,69,9,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,69,9,5,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,70,9,6,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,70,9,6,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+7,70,9,6,MELISSA,l'annel,HALLUCINATION (FP),,yes,no,after_mention
+7,71,9,7,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+7,71,9,7,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+7,72,9,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+7,72,9,8,MELISSA,Melissa,MATCH (TP),yes,yes,no,after_mention
+7,72,9,8,ALCINA,"donna sì laida, la bella, la fata",MATCH (TP),no,yes,no,after_mention
+7,73,10,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+7,74,10,2,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+7,74,10,2,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,75,10,3,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+7,75,10,3,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+7,75,10,3,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,76,10,4,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+7,77,10,5,MELISSA,Melissa,MATCH (TP),yes,yes,no,after_mention
+7,77,10,5,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,after_mention
+7,77,10,5,RABICAN,Rabican,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+7,77,10,5,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+7,78,10,6,MELISSA,Melissa,MATCH (TP),no,yes,no,after_mention
+7,78,10,6,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+7,79,10,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,79,10,7,MELISSA,Melissa,MATCH (TP),yes,yes,no,after_mention
+7,79,10,7,ALCINA,Alcina,MATCH (TP),no,yes,no,after_mention
+7,79,10,7,LOGISTILLA,,MISS (FN),yes,yes,yes,at_mention
+7,80,10,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+7,80,10,8,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+7,80,10,8,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,no,after_mention
+8,2,1,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+8,2,1,2,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+8,3,1,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,3,1,3,ALCINA,fata,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,4,1,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,5,1,5,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+8,6,1,6,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+8,7,1,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,8,1,8,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+8,9,2,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+8,9,2,1,UNKNOWN_CHARACTER,quel villan,UNKNOWN,,no,no,never_mentioned_in_batch
+8,10,2,2,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+8,10,2,2,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+8,10,2,2,ATLANTE,,MISS (FN),yes,yes,yes,at_mention
+8,11,2,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,12,2,4,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+8,12,2,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,13,2,5,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+8,13,2,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,14,2,6,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+8,14,2,6,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+8,15,2,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,15,2,7,MELISSA,Melissa,HALLUCINATION (FP),,yes,no,after_mention
+8,15,2,7,LOGISTILLA,,MISS (FN),yes,yes,yes,at_mention
+8,16,2,8,MELISSA,Melissa,MATCH (TP),yes,yes,no,after_mention
+8,16,2,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,16,2,8,DUCA_DEGL_INGLESI,duca degl'Inglesi,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,16,2,8,ASTOLFO,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,17,3,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+8,17,3,1,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+8,17,3,1,ASTOLFO,Astolfo,MATCH (TP),yes,yes,yes,at_mention
+8,17,3,1,ARGALIA,Argalia,MATCH (TP),yes,yes,yes,at_mention
+8,18,3,2,MELISSA,Melissa,MATCH (TP),yes,yes,no,after_mention
+8,18,3,2,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+8,18,3,2,ASTOLFO,Astolfo,MATCH (TP),yes,yes,no,after_mention
+8,18,3,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,18,3,2,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,18,3,2,LOGISTILLA,,MISS (FN),yes,yes,yes,at_mention
+8,19,3,3,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+8,19,3,3,LOGISTILLA,,MISS (FN),no,yes,no,after_mention
+8,21,3,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+8,21,3,5,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+8,22,3,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,22,3,6,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+8,22,3,6,GINEVRA,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,23,3,7,RINALDO,re,MATCH (TP),no,yes,no,after_mention
+8,23,3,7,CARLO,Carlo,MATCH (TP),yes,yes,no,after_mention
+8,24,3,8,RINALDO,"figlio, re",HALLUCINATION (FP),,yes,no,after_mention
+8,24,3,8,ZERBINO,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,25,4,1,RINALDO,Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+8,25,4,1,RE,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,26,4,2,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,27,4,3,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,27,4,3,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+8,27,4,3,RE_OTONE,re Otone,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,27,4,3,PRINCIPE_DI_VALLIA,principe di Vallia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,27,4,3,CALESIO,Calesio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,27,4,3,OTONE,,MISS (FN),yes,yes,yes,at_mention
+8,28,4,4,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,28,4,4,AMONE,Amon,MATCH (TP),yes,yes,yes,at_mention
+8,28,4,4,PRINCIPE_DI_VALLIA,principe,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,28,4,4,OTONE,,MISS (FN),yes,yes,no,after_mention
+8,29,4,5,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,29,4,5,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+8,29,4,5,EREMITA,eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,30,4,6,ANGELICA,Angelica,MATCH (TP),no,yes,no,after_mention
+8,30,4,6,RINALDO,Rinaldo,MATCH (TP),yes,yes,no,after_mention
+8,30,4,6,EREMITA,l'eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,31,4,7,ANGELICA,Quella,MATCH (TP),no,yes,no,after_mention
+8,31,4,7,EREMITA,il frate,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,32,4,8,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+8,32,4,8,EREMITA,il frate,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,33,5,1,ANGELICA,la donna,MATCH (TP),no,yes,no,before_mention
+8,33,5,1,EREMITA,l'eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,34,5,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+8,34,5,2,EREMITA,l'eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,35,5,3,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+8,35,5,3,EREMITA,il demonio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,36,5,4,ANGELICA,Ella,MATCH (TP),no,yes,no,after_mention
+8,37,5,5,ANGELICA,Ella,MATCH (TP),no,yes,no,after_mention
+8,38,5,6,ANGELICA,chiunque,MATCH (TP),no,yes,no,after_mention
+8,39,5,7,ANGELICA,Stupida e fissa,MATCH (TP),no,yes,no,after_mention
+8,40,5,8,ANGELICA,Dicea,MATCH (TP),no,yes,no,after_mention
+8,41,6,1,ANGELICA,io,MATCH (TP),no,yes,no,before_mention
+8,41,6,1,FORTUNA,Fortuna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,42,6,2,ANGELICA,io,MATCH (TP),no,yes,no,before_mention
+8,42,6,2,ARGALIA,Argalia,MATCH (TP),yes,yes,yes,at_mention
+8,43,6,3,AGRICANE,Agricane,MATCH (TP),yes,yes,yes,at_mention
+8,43,6,3,GALAFRONE,Galafrone,MATCH (TP),yes,yes,yes,at_mention
+8,43,6,3,ANGELICA,io,MATCH (TP),no,yes,no,before_mention
+8,44,6,4,ANGELICA,io,MATCH (TP),no,yes,no,before_mention
+8,44,6,4,FORTUNA,tu,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,45,6,5,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+8,45,6,5,EREMITA,l'eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,46,6,6,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+8,46,6,6,EREMITA,padre,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,47,6,7,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+8,47,6,7,EREMITA,l'eremita,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,48,6,8,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+8,48,6,8,EREMITA,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,49,7,1,ANGELICA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,49,7,1,EREMITA,Egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,50,7,2,ANGELICA,donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,50,7,2,EREMITA,Egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,51,7,3,PROTEO,,MISS (FN),yes,yes,yes,at_mention
+8,51,7,3,UNKNOWN_CHARACTER,Proteo,UNKNOWN,,no,no,never_mentioned_in_batch
+8,52,7,4,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+8,52,7,4,UNKNOWN_CHARACTER,re,UNKNOWN,,no,no,never_mentioned_in_batch
+8,52,7,4,UNKNOWN_CHARACTER,figlia,UNKNOWN,,no,no,never_mentioned_in_batch
+8,53,7,5,UNKNOWN_CHARACTER,figlia,UNKNOWN,,no,no,never_mentioned_in_batch
+8,53,7,5,UNKNOWN_CHARACTER,padre,UNKNOWN,,no,no,never_mentioned_in_batch
+8,54,7,6,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+8,56,7,8,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+8,57,8,1,PROTEO,Proteo,MATCH (TP),yes,yes,yes,at_mention
+8,58,8,2,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+8,61,8,5,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+8,61,8,5,UNKNOWN_CHARACTER,santo padre,UNKNOWN,,no,no,never_mentioned_in_batch
+8,62,8,6,AGRICANE,re Agricane,MATCH (TP),yes,yes,yes,at_mention
+8,62,8,6,FORTUNA,Fortuna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,62,8,6,ANGELICA,,MISS (FN),no,yes,no,after_mention
+8,63,8,7,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+8,63,8,7,ANGLANTE,gran signor d'Anglante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,63,8,7,ANGELICA,,MISS (FN),no,yes,no,after_mention
+8,63,8,7,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,64,8,8,ANGELICA,bella donna,MATCH (TP),no,yes,no,after_mention
+8,64,8,8,UNKNOWN_CHARACTER,frate incantator,UNKNOWN,,no,no,never_mentioned_in_batch
+8,65,9,1,ANGELICA,lei,MATCH (TP),yes,yes,yes,at_mention
+8,66,9,2,ANGELICA,lei,HALLUCINATION (FP),,yes,no,after_mention
+8,67,9,3,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+8,68,9,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+8,68,9,4,ANGELICA,lei,MATCH (TP),yes,yes,no,after_mention
+8,68,9,4,RINALDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,68,9,4,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,68,9,4,UNKNOWN_CHARACTER,li dui,UNKNOWN,,no,no,never_mentioned_in_batch
+8,68,9,4,UNKNOWN_CHARACTER,quel vecchio astuto,UNKNOWN,,no,no,never_mentioned_in_batch
+8,69,9,5,TROIANO,figliuol del re Troiano,MATCH (TP),yes,yes,yes,at_mention
+8,69,9,5,PARIGI,Parigi,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,69,9,5,CARLO,suo nimico,HALLUCINATION (FP),,yes,no,before_mention
+8,69,9,5,AGRAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,70,9,6,CARLO,vecchio Carlo,MATCH (TP),yes,yes,yes,at_mention
+8,70,9,6,DIO,Dio,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,71,9,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+8,72,9,8,ANGELICA,La donna sua,MATCH (TP),no,yes,no,after_mention
+8,72,9,8,ORLANDO,lui,MATCH (TP),no,yes,no,after_mention
+8,72,9,8,CARLO,Carlo,MATCH (TP),yes,yes,no,after_mention
+8,73,10,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+8,73,10,1,ANGELICA,Cor mio,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,73,10,1,NAMO,Namo,MATCH (TP),yes,yes,yes,at_mention
+8,74,10,2,ORLANDO,io,MATCH (TP),no,yes,no,after_mention
+8,74,10,2,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+8,74,10,2,ANGELICA,ti,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,75,10,3,ORLANDO,io,MATCH (TP),no,yes,no,after_mention
+8,75,10,3,ANGELICA,l'abbia,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,75,10,3,NAMO,Namo,MATCH (TP),yes,yes,no,after_mention
+8,75,10,3,CARLO,Carlo,HALLUCINATION (FP),,yes,no,after_mention
+8,76,10,4,ANGELICA,dolce mia vita,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,76,10,4,ORLANDO,pastor,MATCH (TP),no,yes,no,after_mention
+8,77,10,5,ANGELICA,speranza mia,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,77,10,5,ORLANDO,fido Orlando,MATCH (TP),yes,yes,no,after_mention
+8,78,10,6,ORLANDO,Oh infelice! oh misero!,MATCH (TP),yes,yes,no,after_mention
+8,79,10,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+8,80,10,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+8,80,10,8,AMOR,Amor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,80,10,8,ANGELICA,"bello avorio, e la nativa purpura, e le due chiare stelle",HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,82,11,2,ORLANDO,l'infelice,MATCH (TP),no,yes,no,before_mention
+8,82,11,2,ANGELICA,la donna sua,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,83,11,3,ORLANDO,lui,MATCH (TP),no,yes,no,before_mention
+8,83,11,3,ANGELICA,la donna sua,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,84,11,4,ORLANDO,lui,MATCH (TP),no,yes,no,before_mention
+8,84,11,4,ANGELICA,la donzella,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,84,11,4,BRIGLIADORO,Brigliadoro,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,85,11,5,ORLANDO,lui,MATCH (TP),no,yes,no,before_mention
+8,86,11,6,ORLANDO,il paladin,MATCH (TP),no,yes,no,before_mention
+8,86,11,6,CARLO,il re,MATCH (TP),no,yes,no,before_mention
+8,86,11,6,BRANDIMARTE,Brandimarte,MATCH (TP),yes,yes,yes,at_mention
+8,87,11,7,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+8,87,11,7,ORLANDO,suo nipote,MATCH (TP),no,yes,no,before_mention
+8,88,11,8,BRANDIMARTE,Brandimarte,MATCH (TP),yes,yes,no,after_mention
+8,88,11,8,ORLANDO,lui,MATCH (TP),yes,yes,yes,at_mention
+8,88,11,8,FIORDILIGI,Fiordiligi,MATCH (TP),yes,yes,yes,at_mention
+8,89,12,1,ORLANDO,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+8,89,12,1,FIORDILIGI,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,89,12,1,BRANDIMARTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,89,12,1,UNKNOWN_CHARACTER,questa una donna,UNKNOWN,,no,no,never_mentioned_in_batch
+8,90,12,2,ORLANDO,lui,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,90,12,2,FIORDILIGI,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,90,12,2,BRANDIMARTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+8,90,12,2,UNKNOWN_CHARACTER,ella,UNKNOWN,,no,no,never_mentioned_in_batch
+8,91,12,3,ORLANDO,il cavallier d'Anglante,MATCH (TP),no,no,no,never_mentioned_in_batch
+8,91,12,3,ALMONTE,Almonte,MATCH (TP),yes,yes,yes,at_mention
+8,91,12,3,UNKNOWN_CHARACTER,un capitan,UNKNOWN,,no,no,never_mentioned_in_batch
+9,1,1,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,1,1,1,CARLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,2,1,2,ORLANDO,"Quel, l'escuso",MATCH (TP),no,yes,no,after_mention
+9,3,1,3,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+9,4,1,4,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,5,1,5,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+9,6,1,6,ORLANDO,Orlando,HALLUCINATION (FP),,yes,no,after_mention
+9,7,1,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,8,1,8,ORLANDO,Orlando,HALLUCINATION (FP),,yes,no,after_mention
+9,9,2,1,ORLANDO,il paladin,MATCH (TP),no,yes,no,before_mention
+9,9,2,1,UNKNOWN_CHARACTER,una donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+9,10,2,2,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,10,2,2,UNKNOWN_CHARACTER,lei,UNKNOWN,,no,no,never_mentioned_in_batch
+9,11,2,3,ORLANDO,cavallier,MATCH (TP),no,yes,no,after_mention
+9,11,2,3,RE_D_IBERNIA,re d'Ibernia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,11,2,3,OBERTO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,11,2,3,UNKNOWN_CHARACTER,ella,UNKNOWN,,no,no,never_mentioned_in_batch
+9,12,2,4,ORLANDO,,MISS (FN),no,yes,no,after_mention
+9,12,2,4,UNKNOWN_CHARACTER,ella,UNKNOWN,,no,no,never_mentioned_in_batch
+9,13,2,5,ORLANDO,Voi,MATCH (TP),no,yes,no,after_mention
+9,13,2,5,UNKNOWN_CHARACTER,ella,UNKNOWN,,no,no,never_mentioned_in_batch
+9,14,2,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,14,2,6,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+9,15,2,7,ORLANDO,lui,MATCH (TP),no,yes,no,after_mention
+9,16,2,8,ORLANDO,sé,MATCH (TP),no,yes,no,after_mention
+9,18,3,2,ORLANDO,il conte,MATCH (TP),no,yes,no,before_mention
+9,18,3,2,UNKNOWN_CHARACTER,un vecchio,UNKNOWN,,no,no,never_mentioned_in_batch
+9,19,3,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,19,3,3,ORLANDO,,MISS (FN),no,yes,no,before_mention
+9,19,3,3,UNKNOWN_CHARACTER,una donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+9,20,3,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,20,3,4,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,20,3,4,UNKNOWN_CHARACTER,un cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+9,21,3,5,ORLANDO,il paladin,MATCH (TP),no,yes,no,after_mention
+9,21,3,5,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,21,3,5,UNKNOWN_CHARACTER,una donna,UNKNOWN,,no,no,never_mentioned_in_batch
+9,22,3,6,CONTE_D_OLANDA,il conte d'Olanda,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,22,3,6,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,22,3,6,BIRENO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,22,3,6,UNKNOWN_CHARACTER,figliuola,UNKNOWN,,no,no,never_mentioned_in_batch
+9,22,3,6,UNKNOWN_CHARACTER,dui fratelli,UNKNOWN,,no,no,never_mentioned_in_batch
+9,22,3,6,UNKNOWN_CHARACTER,un duca,UNKNOWN,,no,no,never_mentioned_in_batch
+9,23,3,7,DUCA_DI_SELANDIA,Duca di Selandia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,23,3,7,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,23,3,7,BIRENO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,24,3,8,DUCA_DI_SELANDIA,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,24,3,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,24,3,8,BIRENO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,25,4,1,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,25,4,1,ARBANTE,Arbante,MATCH (TP),yes,yes,yes,at_mention
+9,25,4,1,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,25,4,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,25,4,1,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,26,4,2,BIRENO,amante mio,MATCH (TP),no,yes,no,after_mention
+9,26,4,2,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,26,4,2,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,27,4,3,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,27,4,3,CONTE_D_OLANDA,padre,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,27,4,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,27,4,3,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,28,4,4,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,29,4,5,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,30,4,6,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,30,4,6,FRATELLO_DELLA_PROTAGONISTA,fratelli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,31,4,7,CONTE_D_OLANDA,padre,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,31,4,7,RE_DI_FRISA,traditor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,31,4,7,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,32,4,8,ARBANTE,figliuolo Arbante,MATCH (TP),yes,yes,no,after_mention
+9,32,4,8,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,32,4,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,32,4,8,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,33,5,1,BIRENO,cui già la promessa aveva fatta,MATCH (TP),no,yes,no,before_mention
+9,33,5,1,RE_DI_FRISA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,33,5,1,ARBANTE,suo figlio Arbante,HALLUCINATION (FP),,yes,no,before_mention
+9,33,5,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,33,5,1,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,34,5,2,ARBANTE,questo,HALLUCINATION (FP),,yes,no,before_mention
+9,34,5,2,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,34,5,2,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,35,5,3,ARBANTE,d'Arbante suo,MATCH (TP),yes,yes,yes,at_mention
+9,35,5,3,RE_DI_FRISA,Quel,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,35,5,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,35,5,3,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,36,5,4,RE_DI_FRISA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,36,5,4,ARBANTE,sua nuora,HALLUCINATION (FP),,yes,no,after_mention
+9,36,5,4,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,36,5,4,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,37,5,5,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,37,5,5,UNKNOWN_CHARACTER,due fratelli,UNKNOWN,,no,no,never_mentioned_in_batch
+9,38,5,6,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,38,5,6,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,39,5,7,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,39,5,7,RE_DI_FRISA,dal re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,39,5,7,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,40,5,8,BIRENO,il duca,MATCH (TP),no,yes,no,after_mention
+9,40,5,8,ARBANTE,il giovene,MATCH (TP),no,yes,no,after_mention
+9,40,5,8,RE_DI_FRISA,re frisone,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,40,5,8,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,40,5,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,41,6,1,ARBANTE,lo sposo,MATCH (TP),no,no,no,never_mentioned_in_batch
+9,41,6,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,41,6,1,UNKNOWN_CHARACTER,quel mio fedele,UNKNOWN,,no,no,never_mentioned_in_batch
+9,42,6,2,CIMOSCO,"re Cimosco, re di Frisa",MATCH (TP),yes,yes,yes,at_mention
+9,42,6,2,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,42,6,2,ARBANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,43,6,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,43,6,3,UNKNOWN_CHARACTER,suo fratello,UNKNOWN,,no,no,never_mentioned_in_batch
+9,43,6,3,UNKNOWN_CHARACTER,il mio compagno,UNKNOWN,,no,no,never_mentioned_in_batch
+9,44,6,4,CIMOSCO,re di Frisa,MATCH (TP),no,yes,no,after_mention
+9,44,6,4,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,44,6,4,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,44,6,4,ARBANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,45,6,5,CIMOSCO,lui,MATCH (TP),no,yes,no,after_mention
+9,45,6,5,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,45,6,5,ARBANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,46,6,6,CIMOSCO,egli,MATCH (TP),no,yes,no,after_mention
+9,46,6,6,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,46,6,6,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,47,6,7,CIMOSCO,lui,MATCH (TP),no,yes,no,after_mention
+9,47,6,7,BIRENO,lui,MATCH (TP),no,yes,no,after_mention
+9,47,6,7,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,48,6,8,BIRENO,lui,HALLUCINATION (FP),,yes,no,after_mention
+9,48,6,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,48,6,8,CIMOSCO,,MISS (FN),no,yes,no,after_mention
+9,49,7,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,49,7,1,BIRENO,,MISS (FN),no,yes,no,before_mention
+9,49,7,1,UNKNOWN_CHARACTER,mio caro consorte,UNKNOWN,,no,no,never_mentioned_in_batch
+9,50,7,2,BIRENO,Bireno,MATCH (TP),no,yes,no,before_mention
+9,50,7,2,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,50,7,2,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,50,7,2,UNKNOWN_CHARACTER,miei fratelli,UNKNOWN,,no,no,never_mentioned_in_batch
+9,50,7,2,UNKNOWN_CHARACTER,mio padre,UNKNOWN,,no,no,never_mentioned_in_batch
+9,51,7,3,BIRENO,lui,MATCH (TP),no,yes,no,before_mention
+9,51,7,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,51,7,3,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,51,7,3,UNKNOWN_CHARACTER,il tiranno,UNKNOWN,,no,no,never_mentioned_in_batch
+9,51,7,3,UNKNOWN_CHARACTER,questa mia vita,UNKNOWN,,no,no,never_mentioned_in_batch
+9,52,7,4,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,52,7,4,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,52,7,4,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,52,7,4,UNKNOWN_CHARACTER,tiranno,UNKNOWN,,no,no,never_mentioned_in_batch
+9,52,7,4,UNKNOWN_CHARACTER,mio,UNKNOWN,,no,no,never_mentioned_in_batch
+9,53,7,5,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,53,7,5,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,53,7,5,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,53,7,5,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,53,7,5,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,54,7,6,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,54,7,6,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,54,7,6,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,54,7,6,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,55,7,7,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,55,7,7,RE_DI_FRISA,quel re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,55,7,7,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,55,7,7,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,56,7,8,RE_DI_FRISA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,56,7,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,56,7,8,BIRENO,,MISS (FN),no,yes,no,after_mention
+9,56,7,8,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,56,7,8,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,56,7,8,UNKNOWN_CHARACTER,voi,UNKNOWN,,no,no,never_mentioned_in_batch
+9,56,7,8,UNKNOWN_CHARACTER,signor mio,UNKNOWN,,no,no,never_mentioned_in_batch
+9,57,8,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,57,8,1,DONZELLA,la donzella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,57,8,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,58,8,2,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,58,8,2,ORLANDO,il paladin,MATCH (TP),no,yes,no,after_mention
+9,58,8,2,DONZELLA,ella,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,58,8,2,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,58,8,2,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,59,8,3,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,59,8,3,DONZELLA,colei,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,59,8,3,RE_DI_FRISA,il re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,59,8,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,59,8,3,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,60,8,4,ORLANDO,il paladino,MATCH (TP),no,yes,no,after_mention
+9,60,8,4,BRIGLIADORO,Brigliador,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,60,8,4,BAIARDO,Baiardo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,61,8,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,61,8,5,BIRENO,,MISS (FN),no,yes,no,after_mention
+9,62,8,6,ORLANDO,un cavalliero errante,MATCH (TP),yes,yes,no,after_mention
+9,62,8,6,ARBANTE,Arbante,MATCH (TP),yes,yes,yes,at_mention
+9,62,8,6,RE_DI_FRISA,al re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,62,8,6,DONZELLA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,62,8,6,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,62,8,6,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,63,8,7,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,63,8,7,RE_DI_FRISA,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,63,8,7,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,64,8,8,ORLANDO,il cavalliero,MATCH (TP),no,yes,no,after_mention
+9,64,8,8,RE_DI_FRISA,il re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,64,8,8,DONZELLA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,64,8,8,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,64,8,8,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,65,9,1,CIMOSCO,il traditore,MATCH (TP),no,yes,no,before_mention
+9,65,9,1,ORLANDO,cavalli e i fanti,MATCH (TP),no,yes,no,before_mention
+9,66,9,2,CIMOSCO,il re di Frisa,MATCH (TP),no,yes,no,before_mention
+9,66,9,2,ORLANDO,quel guerrier,MATCH (TP),no,yes,no,before_mention
+9,67,9,3,CIMOSCO,il re Cimosco,MATCH (TP),yes,yes,yes,at_mention
+9,67,9,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,68,9,4,ORLANDO,Il cavallier d'Anglante,MATCH (TP),no,yes,no,after_mention
+9,69,9,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,70,9,6,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+9,70,9,6,CIMOSCO,Cimosco,MATCH (TP),yes,yes,no,after_mention
+9,71,9,7,CIMOSCO,il re frison,MATCH (TP),no,yes,no,after_mention
+9,71,9,7,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+9,72,9,8,CIMOSCO,il re,MATCH (TP),no,yes,no,after_mention
+9,72,9,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,73,10,1,ORLANDO,"il paladin, lui",MATCH (TP),no,yes,no,before_mention
+9,73,10,1,CIMOSCO,,MISS (FN),no,yes,no,before_mention
+9,74,10,2,CIMOSCO,Cimosco,MATCH (TP),yes,yes,yes,at_mention
+9,74,10,2,ORLANDO,l'audace conte,MATCH (TP),no,yes,no,before_mention
+9,75,10,3,CIMOSCO,quell brutto assassin,MATCH (TP),no,yes,no,after_mention
+9,76,10,4,ORLANDO,"lui, quel baron, suo fedel campion",MATCH (TP),no,yes,no,before_mention
+9,76,10,4,CIMOSCO,,MISS (FN),no,yes,no,after_mention
+9,77,10,5,ORLANDO,"Anteo, il cavalliero, lui",MATCH (TP),yes,yes,yes,at_mention
+9,78,10,6,ORLANDO,il paladino,HALLUCINATION (FP),,yes,no,after_mention
+9,79,10,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,79,10,7,RE_DI_FRISA,il re frison,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,79,10,7,CIMOSCO,,MISS (FN),no,yes,no,after_mention
+9,80,10,8,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+9,80,10,8,RE_DI_FRISA,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,80,10,8,CIMOSCO,,MISS (FN),no,yes,no,after_mention
+9,81,11,1,BIRENO,cugin di Bireno,MATCH (TP),yes,yes,yes,at_mention
+9,81,11,1,ORLANDO,paladino,MATCH (TP),no,yes,no,before_mention
+9,82,11,2,BIRENO,capitan,MATCH (TP),no,yes,no,after_mention
+9,83,11,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+9,83,11,3,RE_DI_FRISA,re di Frisa,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,83,11,3,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,84,11,4,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,84,11,4,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+9,84,11,4,CONTE,conte,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,84,11,4,ORLANDO,,MISS (FN),no,yes,no,after_mention
+9,85,11,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+9,85,11,5,OLIMPIA,lei,MATCH (TP),no,yes,no,after_mention
+9,85,11,5,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,86,11,6,OLIMPIA,donzella,MATCH (TP),no,yes,no,after_mention
+9,86,11,6,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,87,11,7,BIRENO,egli,MATCH (TP),no,yes,no,after_mention
+9,87,11,7,RE_DI_FRISA,re,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,87,11,7,OLIMPIA,,MISS (FN),no,yes,no,after_mention
+9,87,11,7,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,88,11,8,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+9,88,11,8,ORLANDO,senator romano,MATCH (TP),no,yes,no,after_mention
+9,89,12,1,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,90,12,2,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,92,12,4,BIRENO,il paladino,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,92,12,4,OLIMPIA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,92,12,4,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,92,12,4,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+9,93,12,5,BIRENO,il paladino,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+9,93,12,5,ORLANDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,1,1,1,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+10,2,1,2,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+10,2,1,2,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+10,3,1,3,OLIMPIA,lei,MATCH (TP),no,yes,no,after_mention
+10,3,1,3,BIRENO,Bireno,HALLUCINATION (FP),,yes,no,after_mention
+10,4,1,4,BIRENO,"Bireno, lui",MATCH (TP),yes,yes,no,after_mention
+10,4,1,4,OLIMPIA,"ella, lei",MATCH (TP),no,yes,no,after_mention
+10,5,1,5,OLIMPIA,lei,MATCH (TP),yes,yes,no,after_mention
+10,10,2,2,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+10,10,2,2,UNKNOWN_CHARACTER,una figliuola del re di Frisa,UNKNOWN,,no,no,never_mentioned_in_batch
+10,11,2,3,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+10,12,2,4,BIRENO,egli,MATCH (TP),no,yes,no,after_mention
+10,12,2,4,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+10,12,2,4,CIMOSCO,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,13,2,5,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+10,13,2,5,BIRENO,lui,HALLUCINATION (FP),,yes,no,after_mention
+10,14,2,6,BIRENO,lui,MATCH (TP),no,yes,no,after_mention
+10,15,2,7,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+10,16,2,8,OLIMPIA,,MISS (FN),no,yes,no,after_mention
+10,16,2,8,BIRENO,,MISS (FN),no,yes,no,after_mention
+10,17,3,1,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+10,17,3,1,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+10,18,3,2,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+10,19,3,3,BIRENO,Bireno,MATCH (TP),no,yes,no,after_mention
+10,19,3,3,OLIMPIA,,MISS (FN),no,yes,no,after_mention
+10,20,3,4,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+10,20,3,4,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+10,21,3,5,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,22,3,6,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,22,3,6,BIRENO,Bireno,MATCH (TP),yes,yes,no,after_mention
+10,23,3,7,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+10,23,3,7,BIRENO,suo signor crudele,MATCH (TP),no,yes,no,after_mention
+10,24,3,8,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,24,3,8,BIRENO,crudel consorte,MATCH (TP),no,yes,no,after_mention
+10,25,4,1,BIRENO,Bireno,MATCH (TP),no,yes,no,before_mention
+10,25,4,1,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,before_mention
+10,26,4,2,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+10,26,4,2,BIRENO,,MISS (FN),no,yes,no,before_mention
+10,27,4,3,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+10,27,4,3,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,28,4,4,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,29,4,5,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,29,4,5,BIRENO,,MISS (FN),no,yes,no,after_mention
+10,30,4,6,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,30,4,6,BIRENO,,MISS (FN),no,yes,no,after_mention
+10,31,4,7,BIRENO,Bireno,MATCH (TP),no,yes,no,after_mention
+10,31,4,7,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,32,4,8,BIRENO,Bireno,MATCH (TP),no,yes,no,after_mention
+10,32,4,8,OLIMPIA,Olimpia,MATCH (TP),no,yes,no,after_mention
+10,33,5,1,OLIMPIA,io,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,33,5,1,BIRENO,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,34,5,2,OLIMPIA,lei,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,35,5,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,35,5,3,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,36,5,4,RUGGIERO,lui,MATCH (TP),no,yes,no,after_mention
+10,36,5,4,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+10,37,5,5,UNKNOWN_CHARACTER,tre donne,UNKNOWN,,no,no,never_mentioned_in_batch
+10,38,5,6,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+10,39,5,7,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+10,39,5,7,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+10,40,5,8,RUGGIERO,,MISS (FN),yes,yes,no,after_mention
+10,40,5,8,UNKNOWN_CHARACTER,la terza d'elle,UNKNOWN,,no,no,never_mentioned_in_batch
+10,41,6,1,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,before_mention
+10,41,6,1,UNKNOWN_CHARACTER,Tu,UNKNOWN,,no,no,never_mentioned_in_batch
+10,42,6,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,42,6,2,ALCINA,la donna altiera,HALLUCINATION (FP),,yes,no,before_mention
+10,43,6,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,43,6,3,ALCINA,fata più bella,HALLUCINATION (FP),,yes,no,before_mention
+10,43,6,3,LOGISTILLA,,MISS (FN),no,yes,no,before_mention
+10,44,6,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,44,6,4,UNKNOWN_CHARACTER,il nochier,UNKNOWN,,no,no,never_mentioned_in_batch
+10,45,6,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,45,6,5,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+10,45,6,5,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,yes,at_mention
+10,46,6,6,LOGISTILLA,Costei,MATCH (TP),no,yes,no,after_mention
+10,47,6,7,LOGISTILLA,Ella,MATCH (TP),no,yes,no,after_mention
+10,47,6,7,RUGGIERO,,MISS (FN),no,yes,no,after_mention
+10,48,6,8,ALCINA,l'ingiuriata Alcina,MATCH (TP),yes,yes,no,after_mention
+10,49,7,1,ALCINA,Ella,MATCH (TP),no,yes,no,before_mention
+10,49,7,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,50,7,2,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,yes,at_mention
+10,50,7,2,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+10,51,7,3,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+10,51,7,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,52,7,4,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,no,after_mention
+10,52,7,4,ANDRONICA,Andronica,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,52,7,4,FRONESIA,Fronesia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,52,7,4,DICILLA,Dicilla,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,52,7,4,SOFROSINA,Sofrosina,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,53,7,5,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+10,53,7,5,LOGISTILLA,,MISS (FN),no,yes,no,after_mention
+10,54,7,6,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+10,54,7,6,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+10,55,7,7,ALCINA,Alcina,MATCH (TP),yes,yes,no,after_mention
+10,55,7,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,56,7,8,ALCINA,Alcina,HALLUCINATION (FP),,yes,no,after_mention
+10,56,7,8,CLOTO,Cloto,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,56,7,8,DIDONE,Didon,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,56,7,8,CLEOPATRA,regina splendida del Nilo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,57,8,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+10,57,8,1,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+10,63,8,7,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,yes,at_mention
+10,64,8,8,LOGISTILLA,Logistilla,MATCH (TP),yes,yes,no,after_mention
+10,64,8,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,64,8,8,ASTOLFO,Astolfo,MATCH (TP),yes,yes,yes,at_mention
+10,64,8,8,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+10,65,9,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+10,65,9,1,LOGISTILLA,fata prudente,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,65,9,1,ASTOLFO,duca Astolfo,MATCH (TP),yes,yes,yes,at_mention
+10,65,9,1,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+10,66,9,2,LOGISTILLA,la fata,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,66,9,2,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+10,66,9,2,ASTOLFO,quel duca,MATCH (TP),no,yes,no,after_mention
+10,67,9,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,68,9,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,68,9,4,LOGISTILLA,fata gentil,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,68,9,4,CARLO,,MISS (FN),yes,yes,yes,at_mention
+10,68,9,4,ASTOLFO,,MISS (FN),no,yes,no,after_mention
+10,69,9,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,70,9,6,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+10,70,9,6,LOGISTILLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,70,9,6,ALCINA,,MISS (FN),no,no,no,never_mentioned_in_batch
+10,71,9,7,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+10,72,9,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,72,9,8,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+10,73,10,1,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,before_mention
+10,74,10,2,RINALDO,il buon Rinaldo,MATCH (TP),yes,yes,yes,at_mention
+10,74,10,2,CARLO,Carlo,MATCH (TP),yes,yes,yes,at_mention
+10,75,10,3,RUGGIERO,"Ruggier, cavallier",MATCH (TP),yes,yes,yes,at_mention
+10,76,10,4,RUGGIERO,tu,MATCH (TP),no,yes,no,after_mention
+10,90,12,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,91,12,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,92,12,4,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+10,92,12,4,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+10,93,12,5,UNKNOWN_CHARACTER,quella che da crudele e fiera tanto et inumana gente era abitata,UNKNOWN,,no,no,never_mentioned_in_batch
+10,94,12,6,ANGELICA,quella,MATCH (TP),no,yes,no,after_mention
+10,95,12,7,ANGELICA,la bellissima donna,MATCH (TP),no,yes,no,after_mention
+10,96,12,8,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+10,96,12,8,ANGELICA,la,HALLUCINATION (FP),,yes,no,after_mention
+10,97,13,1,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,before_mention
+10,97,13,1,BRADAMANTE,sua Bradamante,MATCH (TP),yes,yes,yes,at_mention
+10,97,13,1,ANGELICA,donzella,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,98,13,2,ANGELICA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,99,13,3,ANGELICA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,100,13,4,ANGELICA,La donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+10,100,13,4,RUGGIERO,,MISS (FN),no,yes,no,before_mention
+10,101,13,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,102,13,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,103,13,7,RUGGIERO,Ruggier,HALLUCINATION (FP),,yes,no,after_mention
+10,104,13,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,106,14,2,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,before_mention
+10,106,14,2,IPPOGRIFO,l'ippogrifo,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,107,14,3,ANGELICA,donna legata al sasso nudo,MATCH (TP),no,yes,no,before_mention
+10,107,14,3,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,before_mention
+10,108,14,4,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+10,108,14,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+10,108,14,4,BRUNELLO,Brunello,MATCH (TP),yes,yes,yes,at_mention
+10,108,14,4,ALCINA,Alcina,MATCH (TP),yes,yes,yes,at_mention
+10,108,14,4,MELISSA,Melissa,MATCH (TP),yes,yes,yes,at_mention
+10,109,14,5,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,no,after_mention
+10,109,14,5,ANGELICA,lei,MATCH (TP),yes,yes,yes,at_mention
+10,110,14,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,111,14,7,ANGELICA,La bella donna,MATCH (TP),no,yes,no,after_mention
+10,111,14,7,RUGGIERO,"Ruggier, signor",MATCH (TP),yes,yes,no,after_mention
+10,112,14,8,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+10,112,14,8,ANGELICA,la donzella,MATCH (TP),no,yes,no,after_mention
+10,113,15,1,RUGGIERO,il destrier,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+10,114,15,2,RUGGIERO,"Del destrier sceso, il bramoso cavallier, l'audace corso",MATCH (TP),no,no,no,never_mentioned_in_batch
+10,115,15,3,RUGGIERO,Frettoloso,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,2,1,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+11,2,1,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+11,2,1,2,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+11,3,1,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,3,1,3,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+11,3,1,3,BRUNELLO,Brunello,MATCH (TP),yes,yes,yes,at_mention
+11,3,1,3,ZENOCRATE,Zenocrate,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,4,1,4,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+11,4,1,4,ASTOLFO,Astolfo,MATCH (TP),yes,yes,yes,at_mention
+11,4,1,4,MALAGIGI,Malagigi,MATCH (TP),yes,yes,yes,at_mention
+11,4,1,4,MERLINO,Merlino,MATCH (TP),yes,yes,yes,at_mention
+11,4,1,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,4,1,4,DRAGONTINA,Dragontina,MATCH (TP),yes,yes,yes,at_mention
+11,4,1,4,ARGALIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,5,1,5,ANGELICA,lei,MATCH (TP),no,yes,no,after_mention
+11,5,1,5,BRUNELLO,Brunel,MATCH (TP),yes,yes,no,after_mention
+11,5,1,5,AGRAMANTE,Agramante,MATCH (TP),yes,yes,yes,at_mention
+11,6,1,6,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+11,6,1,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,7,1,7,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,7,1,7,ANGELICA,la donna,MATCH (TP),no,yes,no,after_mention
+11,8,1,8,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+11,8,1,8,ANGELICA,tu,MATCH (TP),no,yes,no,after_mention
+11,9,2,1,ANGELICA,la donzella,MATCH (TP),no,yes,no,before_mention
+11,9,2,1,RUGGIERO,Ruggiero,HALLUCINATION (FP),,yes,no,before_mention
+11,10,2,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+11,11,2,3,ANGELICA,Angelica,MATCH (TP),no,yes,no,after_mention
+11,12,2,4,ANGELICA,La bella donna,MATCH (TP),no,yes,no,after_mention
+11,13,2,5,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+11,13,2,5,ANGELICA,s'ella,MATCH (TP),no,yes,no,after_mention
+11,14,2,6,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+11,14,2,6,ANGELICA,il feminile inganno,HALLUCINATION (FP),,yes,no,after_mention
+11,14,2,6,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,15,2,7,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+11,16,2,8,RUGGIERO,Ruggiero,MATCH (TP),no,yes,no,after_mention
+11,16,2,8,UNKNOWN_CHARACTER,l'altro,UNKNOWN,,no,no,never_mentioned_in_batch
+11,16,2,8,UNKNOWN_CHARACTER,L'uno è gigante,UNKNOWN,,no,no,never_mentioned_in_batch
+11,17,3,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+11,17,3,1,UNKNOWN_CHARACTER,il gigante,UNKNOWN,,no,no,never_mentioned_in_batch
+11,17,3,1,UNKNOWN_CHARACTER,il cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+11,18,3,2,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,18,3,2,UNKNOWN_CHARACTER,il minor,UNKNOWN,,no,no,never_mentioned_in_batch
+11,18,3,2,UNKNOWN_CHARACTER,il più membruto,UNKNOWN,,no,no,never_mentioned_in_batch
+11,19,3,3,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,19,3,3,BRADAMANTE,Bradamante,MATCH (TP),yes,yes,yes,at_mention
+11,19,3,3,UNKNOWN_CHARACTER,l'empio gigante,UNKNOWN,,no,no,never_mentioned_in_batch
+11,20,3,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+11,20,3,4,BRADAMANTE,la donna,HALLUCINATION (FP),,yes,no,after_mention
+11,20,3,4,UNKNOWN_CHARACTER,quello,UNKNOWN,,no,no,never_mentioned_in_batch
+11,21,3,5,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+11,21,3,5,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,21,3,5,CIMOSCO,Cimosco,MATCH (TP),yes,yes,yes,at_mention
+11,22,3,6,EVA,Eva,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,22,3,6,UNKNOWN_CHARACTER,il nimico empio de l'umana natura,UNKNOWN,,no,no,never_mentioned_in_batch
+11,22,3,6,UNKNOWN_CHARACTER,un negromante,UNKNOWN,,no,no,never_mentioned_in_batch
+11,23,3,7,UNKNOWN_CHARACTER,li Alamanni,UNKNOWN,,no,no,never_mentioned_in_batch
+11,23,3,7,UNKNOWN_CHARACTER,il demonio,UNKNOWN,,no,no,never_mentioned_in_batch
+11,28,4,4,ORLANDO,il cavallier,MATCH (TP),no,yes,no,before_mention
+11,29,4,5,ORLANDO,il paladino,MATCH (TP),no,yes,no,before_mention
+11,30,4,6,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,30,4,6,RE_D_IBERNIA,il re d'Ibernia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,30,4,6,OBERTO,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,30,4,6,UNKNOWN_CHARACTER,il suo nochiero,UNKNOWN,,no,no,never_mentioned_in_batch
+11,31,4,7,ORLANDO,io,MATCH (TP),no,yes,no,after_mention
+11,32,4,8,AURORA,Aurora,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,32,4,8,TITON,Titon,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,32,4,8,ORLANDO,,MISS (FN),no,yes,no,after_mention
+11,33,5,1,ORLANDO,il paladino Orlando,MATCH (TP),no,yes,no,before_mention
+11,33,5,1,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,33,5,1,UNKNOWN_CHARACTER,una donna,UNKNOWN,,no,no,never_mentioned_in_batch
+11,34,5,2,ORLANDO,lui,MATCH (TP),no,yes,no,before_mention
+11,35,5,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,36,5,4,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+11,36,5,4,OLIMPIA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,36,5,4,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+11,37,5,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,38,5,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,39,5,7,ORLANDO,il paladin,MATCH (TP),no,yes,no,after_mention
+11,40,5,8,ORLANDO,l'acqua il cavallier di Francia,MATCH (TP),no,yes,no,after_mention
+11,41,6,1,ORLANDO,Orlando,MATCH (TP),no,yes,no,before_mention
+11,41,6,1,ORCA,l'orca,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,42,6,2,ORCA,l'orca,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,43,6,3,ORCA,l'orca,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,44,6,4,PROTEO,Proteo,MATCH (TP),yes,yes,yes,at_mention
+11,44,6,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,44,6,4,NETTUNO,Nettunno,MATCH (TP),yes,yes,yes,at_mention
+11,45,6,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,45,6,5,INO,Ino,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,45,6,5,MELICERTA,Melicerta,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,45,6,5,NEREIDE,Nereide,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,45,6,5,GLAUCI,Glauci,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,45,6,5,TRITONI,Tritoni,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,46,6,6,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+11,46,6,6,ORLANDO,Orlando,HALLUCINATION (FP),,yes,no,after_mention
+11,47,6,7,PROTEO,Proteo,MATCH (TP),yes,yes,no,after_mention
+11,47,6,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,48,6,8,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+11,49,7,1,ORLANDO,il paladin,MATCH (TP),no,yes,no,before_mention
+11,50,7,2,ORLANDO,lor,MATCH (TP),no,yes,no,before_mention
+11,50,7,2,DURINDANA,Durindana,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,51,7,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,52,7,4,ORLANDO,il paladin,MATCH (TP),no,yes,no,after_mention
+11,54,7,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,54,7,6,OLIMPIA,"Olimpia, la fanciulla",MATCH (TP),yes,yes,yes,at_mention
+11,55,7,7,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+11,55,7,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,56,7,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,56,7,8,OLIMPIA,ella,MATCH (TP),no,yes,no,after_mention
+11,57,8,1,OLIMPIA,voi,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,57,8,1,ORLANDO,voi,MATCH (TP),no,yes,no,before_mention
+11,58,8,2,OLIMPIA,"ella, lo sposo suo",MATCH (TP),no,no,no,never_mentioned_in_batch
+11,58,8,2,BIRENO,,MISS (FN),no,yes,no,before_mention
+11,59,8,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,59,8,3,OLIMPIA,lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,59,8,3,OBERTO,Oberto,MATCH (TP),yes,yes,yes,at_mention
+11,60,8,4,OBERTO,Oberto,MATCH (TP),yes,yes,no,after_mention
+11,60,8,4,ORLANDO,un cavallier,MATCH (TP),no,yes,no,after_mention
+11,61,8,5,OBERTO,il re d'Ibernia,MATCH (TP),no,yes,no,after_mention
+11,61,8,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,62,8,6,OBERTO,il re d'Ibernia,MATCH (TP),no,yes,no,after_mention
+11,62,8,6,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+11,63,8,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,63,8,7,OBERTO,Oberto,MATCH (TP),yes,yes,no,after_mention
+11,63,8,7,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+11,63,8,7,OLIMPIA,la giovane,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,64,8,8,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+11,64,8,8,OLIMPIA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,64,8,8,BIRENO,,MISS (FN),no,yes,no,after_mention
+11,66,9,2,AMOR,Amore,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,66,9,2,ORLANDO,il garzon,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,67,9,3,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+11,68,9,4,OLIMPIA,lei,HALLUCINATION (FP),,yes,no,after_mention
+11,68,9,4,OBERTO,,MISS (FN),no,yes,no,before_mention
+11,69,9,5,OLIMPIA,lei,MATCH (TP),no,yes,no,after_mention
+11,70,9,6,VENER,Vener,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,70,9,6,ELENA,Elena,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,70,9,6,MENELAO,Menelao,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,71,9,7,OLIMPIA,costei,MATCH (TP),no,yes,no,after_mention
+11,71,9,7,ZEUSI,Zeusi,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,71,9,7,IUNONE,Iunone,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,72,9,8,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+11,72,9,8,OLIMPIA,"la, quel bel corpo",MATCH (TP),no,yes,no,after_mention
+11,72,9,8,OBERTO,Oberto,MATCH (TP),yes,yes,yes,at_mention
+11,73,10,1,OLIMPIA,la,MATCH (TP),no,yes,no,before_mention
+11,73,10,1,BIRENO,quel periuro e traditor,MATCH (TP),no,yes,no,before_mention
+11,73,10,1,ORLANDO,Orlando,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,74,10,2,OBERTO,Oberto,MATCH (TP),yes,yes,yes,at_mention
+11,74,10,2,OLIMPIA,Olimpia,MATCH (TP),yes,yes,yes,at_mention
+11,75,10,3,OLIMPIA,sì belle membre,HALLUCINATION (FP),,yes,no,after_mention
+11,75,10,3,OBERTO,,MISS (FN),no,yes,no,after_mention
+11,76,10,4,ORLANDO,il paladino,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,76,10,4,BIRENO,Bireno,MATCH (TP),yes,yes,yes,at_mention
+11,76,10,4,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+11,76,10,4,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,76,10,4,OBERTO,,MISS (FN),no,yes,no,after_mention
+11,77,10,5,ORLANDO,il paladino,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,77,10,5,OLIMPIA,,MISS (FN),no,yes,no,after_mention
+11,77,10,5,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,77,10,5,OBERTO,,MISS (FN),no,yes,no,after_mention
+11,78,10,6,ORLANDO,il paladino,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,78,10,6,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+11,78,10,6,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,78,10,6,OBERTO,,MISS (FN),no,yes,no,after_mention
+11,79,10,7,BIRENO,lui,MATCH (TP),no,yes,no,after_mention
+11,79,10,7,ORLANDO,lui,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+11,79,10,7,OTONE,,MISS (FN),no,no,no,never_mentioned_in_batch
+11,80,10,8,OLIMPIA,Olimpia,MATCH (TP),yes,yes,no,after_mention
+11,80,10,8,OBERTO,Oberto,MATCH (TP),yes,yes,no,after_mention
+11,80,10,8,ORLANDO,il paladin,MATCH (TP),no,no,no,never_mentioned_in_batch
+11,81,11,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+11,82,11,2,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+11,83,11,3,ORLANDO,"Spinge il cavallo, e piglia il brando fido, l'orecchie gli ferìa",MATCH (TP),no,yes,no,after_mention
+12,1,1,1,CERERE,Cerere,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,1,1,1,IDEA,madre Idea,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,1,1,1,ENCELADO,Encelado,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,2,1,2,VULCANO,Vulcano,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,3,1,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,3,1,3,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,4,1,4,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+12,4,1,4,ANGELICA,Angelica,MATCH (TP),no,yes,no,after_mention
+12,5,1,5,ORLANDO,il valoroso principe d'Anglante,MATCH (TP),no,yes,no,after_mention
+12,5,1,5,ANGELICA,,MISS (FN),no,yes,no,after_mention
+12,5,1,5,UNKNOWN_CHARACTER,un cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+12,5,1,5,UNKNOWN_CHARACTER,una mestissima donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+12,6,1,6,ORLANDO,Egli,MATCH (TP),no,yes,no,after_mention
+12,6,1,6,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,6,1,6,UNKNOWN_CHARACTER,il cavallier,UNKNOWN,,no,no,never_mentioned_in_batch
+12,7,1,7,ORLANDO,l'altro,MATCH (TP),no,yes,no,after_mention
+12,7,1,7,UNKNOWN_CHARACTER,quel fellon,UNKNOWN,,no,no,never_mentioned_in_batch
+12,8,1,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,8,1,8,UNKNOWN_CHARACTER,il cavalliero,UNKNOWN,,no,no,never_mentioned_in_batch
+12,8,1,8,UNKNOWN_CHARACTER,la donzella,UNKNOWN,,no,no,never_mentioned_in_batch
+12,9,2,1,ORLANDO,il conte Orlando,HALLUCINATION (FP),,yes,no,before_mention
+12,10,2,2,ORLANDO,il conte Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,10,2,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,10,2,2,UNKNOWN_CHARACTER,quel ladro,UNKNOWN,,no,no,never_mentioned_in_batch
+12,11,2,3,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,11,2,3,BRANDIMARTE,Brandimarte,MATCH (TP),yes,yes,yes,at_mention
+12,11,2,3,GRADASSO,il re Gradasso,MATCH (TP),yes,yes,yes,at_mention
+12,11,2,3,SACRIPANTE,re Sacripante,MATCH (TP),yes,yes,yes,at_mention
+12,11,2,3,ORLANDO,,MISS (FN),no,yes,no,after_mention
+12,11,2,3,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,11,2,3,UNKNOWN_CHARACTER,altri cavallieri,UNKNOWN,,no,no,never_mentioned_in_batch
+12,12,2,4,ATLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,12,2,4,UNKNOWN_CHARACTER,quell'invisibil signor,UNKNOWN,,no,no,never_mentioned_in_batch
+12,13,2,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,14,2,6,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+12,14,2,6,ANGELICA,quell parlar divino,HALLUCINATION (FP),,yes,no,after_mention
+12,15,2,7,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,15,2,7,ORLANDO,mio caro Orlando,MATCH (TP),yes,yes,no,after_mention
+12,15,2,7,UNKNOWN_CHARACTER,questo ladro,UNKNOWN,,no,no,never_mentioned_in_batch
+12,16,2,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,16,2,8,ANGELICA,quella d'Angelica,MATCH (TP),yes,yes,no,after_mention
+12,17,3,1,RUGGIERO,Ruggier,MATCH (TP),yes,yes,yes,at_mention
+12,17,3,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,17,3,1,GIGANTE,il gran gigante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,17,3,1,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,18,3,2,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+12,18,3,2,GIGANTE,il gigante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,18,3,2,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,19,3,3,RUGGIERO,Ruggier,MATCH (TP),no,yes,no,after_mention
+12,19,3,3,GIGANTE,fellon,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,19,3,3,DONNA,la donna,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,19,3,3,ORLANDO,,MISS (FN),yes,yes,no,after_mention
+12,20,3,4,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+12,20,3,4,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,20,3,4,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,20,3,4,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+12,20,3,4,DONNA_DI_DORDONA,la donna di Dordona,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,20,3,4,BRADAMANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,21,3,5,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+12,21,3,5,ATLANTE_DI_CARENA,Atlante di Carena,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,21,3,5,ATLANTE,,MISS (FN),yes,yes,yes,at_mention
+12,21,3,5,ALCINA,,MISS (FN),yes,yes,yes,at_mention
+12,22,3,6,RUGGIERO,Ruggier,MATCH (TP),yes,yes,no,after_mention
+12,22,3,6,ATLANTE_DI_CARENA,Atlante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,22,3,6,ATLANTE,,MISS (FN),yes,yes,no,after_mention
+12,23,3,7,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,24,3,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,24,3,8,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+12,24,3,8,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+12,25,4,1,RUGGIERO,Ruggiero,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,GRADASSO,Gradasso,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,ORLANDO,conte Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+12,25,4,1,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,26,4,2,ANGELICA,lei,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,26,4,2,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,26,4,2,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,no,after_mention
+12,26,4,2,ATLANTE,Atlante,MATCH (TP),yes,yes,no,after_mention
+12,27,4,3,ORLANDO,conte Orlando,MATCH (TP),yes,yes,no,after_mention
+12,27,4,3,SACRIPANTE,re dei fier Circassi,MATCH (TP),no,yes,no,after_mention
+12,27,4,3,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,28,4,4,ANGELICA,ella,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,28,4,4,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,no,after_mention
+12,28,4,4,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,28,4,4,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,29,4,5,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,29,4,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,29,4,5,ANGELICA,donna,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,29,4,5,ATLANTE,,MISS (FN),yes,yes,no,after_mention
+12,30,4,6,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+12,30,4,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,30,4,6,SACRIPANTE,Sacripante,MATCH (TP),no,yes,no,after_mention
+12,31,4,7,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,31,4,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,31,4,7,ARGALIA,Argalia,MATCH (TP),yes,yes,yes,at_mention
+12,31,4,7,TROIANO,,MISS (FN),yes,yes,yes,at_mention
+12,31,4,7,ALMONTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,32,4,8,ORLANDO,loro,HALLUCINATION (FP),,yes,no,after_mention
+12,32,4,8,FERRAÙ,loro,HALLUCINATION (FP),,yes,no,after_mention
+12,32,4,8,SACRIPANTE,loro,HALLUCINATION (FP),,yes,no,after_mention
+12,33,5,1,ATLANTE,Atlante,MATCH (TP),yes,yes,yes,at_mention
+12,33,5,1,ORLANDO,i guerrieri,MATCH (TP),no,yes,no,before_mention
+12,33,5,1,SACRIPANTE,i guerrieri,MATCH (TP),no,yes,no,before_mention
+12,33,5,1,FERRAÙ,i guerrieri,MATCH (TP),no,yes,no,before_mention
+12,33,5,1,ANGELICA,de la donzella,MATCH (TP),no,yes,no,before_mention
+12,33,5,1,RUGGIERO,i guerrieri,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,34,5,2,ANGELICA,"l'annel, che le schivò più d'un disagio",MATCH (TP),no,yes,no,before_mention
+12,34,5,2,ORLANDO,lor,MATCH (TP),no,yes,no,before_mention
+12,34,5,2,SACRIPANTE,lor,MATCH (TP),no,yes,no,before_mention
+12,34,5,2,FERRAÙ,lor,MATCH (TP),no,yes,no,before_mention
+12,34,5,2,RUGGIERO,lor,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,34,5,2,ATLANTE,,MISS (FN),no,yes,no,after_mention
+12,35,5,3,ANGELICA,Angelica,MATCH (TP),no,yes,no,before_mention
+12,35,5,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,35,5,3,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+12,35,5,3,GALAFRONE,,MISS (FN),yes,yes,yes,at_mention
+12,36,5,4,ORLANDO,quelli scherniti,MATCH (TP),no,yes,no,after_mention
+12,36,5,4,SACRIPANTE,quelli scherniti,MATCH (TP),no,yes,no,after_mention
+12,36,5,4,FERRAÙ,quelli scherniti,MATCH (TP),no,yes,no,before_mention
+12,36,5,4,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,36,5,4,RUGGIERO,quelli scherniti,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,37,5,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,37,5,5,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,37,5,5,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,no,after_mention
+12,37,5,5,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,38,5,6,ORLANDO,cavallier,MATCH (TP),no,yes,no,after_mention
+12,38,5,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,38,5,6,SACRIPANTE,altri dui,MATCH (TP),no,yes,no,after_mention
+12,39,5,7,FERRAÙ,costui,MATCH (TP),no,yes,no,after_mention
+12,39,5,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,39,5,7,CIRCASSO,Circasso,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,39,5,7,SACRIPANTE,,MISS (FN),no,yes,no,after_mention
+12,40,5,8,ORLANDO,Uom bestiale,MATCH (TP),no,yes,no,after_mention
+12,40,5,8,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,40,5,8,SACRIPANTE,,MISS (FN),no,yes,no,after_mention
+12,41,6,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,41,6,1,SACRIPANTE,re di Circassia,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,41,6,1,FERRAÙ,costui,MATCH (TP),no,yes,no,before_mention
+12,42,6,2,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,42,6,2,ORLANDO,Orlando paladino,MATCH (TP),yes,yes,no,after_mention
+12,42,6,2,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,43,6,3,ORLANDO,"Orlando, conte",MATCH (TP),yes,yes,no,after_mention
+12,43,6,3,AGOLANTE,figlio d'Agolante,MATCH (TP),yes,yes,yes,at_mention
+12,43,6,3,FERRAÙ,,MISS (FN),no,yes,no,after_mention
+12,43,6,3,ALMONTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,44,6,4,FERRAÙ,Il vantator Spagnuol,MATCH (TP),no,yes,no,after_mention
+12,44,6,4,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,45,6,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,45,6,5,FERRAÙ,"Mentitor, brutto marrano",MATCH (TP),no,yes,no,after_mention
+12,46,6,6,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+12,46,6,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,47,6,7,ORLANDO,duo guerrieri,MATCH (TP),no,yes,no,after_mention
+12,47,6,7,FERRAÙ,duo guerrieri,MATCH (TP),yes,yes,no,after_mention
+12,48,6,8,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,49,7,1,ORLANDO,il principe d'Anglante,MATCH (TP),no,yes,no,before_mention
+12,49,7,1,FERRAÙ,,MISS (FN),no,yes,no,before_mention
+12,50,7,2,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,50,7,2,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,50,7,2,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,51,7,3,SACRIPANTE,il re di Circassia,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,51,7,3,ANGELICA,la donzella,MATCH (TP),yes,yes,no,after_mention
+12,51,7,3,GALAFRONE,Galafron,MATCH (TP),yes,yes,yes,at_mention
+12,51,7,3,ORLANDO,,MISS (FN),yes,yes,no,after_mention
+12,51,7,3,FERRAÙ,,MISS (FN),yes,yes,no,after_mention
+12,51,7,3,AGOLANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,52,7,4,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+12,52,7,4,FERRAÙ,l'un,MATCH (TP),no,yes,no,after_mention
+12,52,7,4,ORLANDO,l'altro,MATCH (TP),no,yes,no,after_mention
+12,53,7,5,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+12,53,7,5,ORLANDO,al conte,MATCH (TP),no,yes,no,after_mention
+12,53,7,5,FERRAÙ,,MISS (FN),no,yes,no,after_mention
+12,54,7,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,54,7,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,54,7,6,SACRIPANTE,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,55,7,7,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,55,7,7,ORLANDO,Orlando,MATCH (TP),no,yes,no,after_mention
+12,55,7,7,SACRIPANTE,il cavallier che dianzi era con loro,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,55,7,7,BRIGLIADORO,Brigliadoro,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,55,7,7,ANGELICA,,MISS (FN),no,yes,no,after_mention
+12,56,7,8,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+12,56,7,8,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,56,7,8,SACRIPANTE,il Circasso,MATCH (TP),no,no,no,never_mentioned_in_batch
+12,56,7,8,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,57,8,1,ANGELICA,Angelica,MATCH (TP),yes,yes,yes,at_mention
+12,58,8,2,FERRAÙ,Il cavallier di Spagna,MATCH (TP),no,yes,no,before_mention
+12,58,8,2,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,59,8,3,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,59,8,3,ANGELICA,ella,MATCH (TP),no,yes,no,after_mention
+12,59,8,3,ORLANDO,,MISS (FN),no,yes,no,before_mention
+12,60,8,4,FERRAÙ,il pagano,MATCH (TP),no,yes,no,after_mention
+12,60,8,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,61,8,5,FERRAÙ,il pagano,MATCH (TP),no,yes,no,after_mention
+12,61,8,5,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,62,8,6,FERRAÙ,Ferraù,MATCH (TP),yes,yes,no,after_mention
+12,62,8,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,63,8,7,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,63,8,7,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+12,64,8,8,ANGELICA,io,MATCH (TP),no,yes,no,after_mention
+12,64,8,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,64,8,8,FERRAÙ,Spagnuol,MATCH (TP),no,yes,no,after_mention
+12,65,9,1,ANGELICA,Angelica,MATCH (TP),no,yes,no,before_mention
+12,65,9,1,MEDORO,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,65,9,1,DARDINELLO,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,65,9,1,CLORIDANO,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,66,9,2,FERRAÙ,Ferraù,MATCH (TP),yes,yes,yes,at_mention
+12,66,9,2,SACRIPANTE,Sacripante,MATCH (TP),yes,yes,yes,at_mention
+12,66,9,2,RUGGIERO,principe d'Anglante,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,66,9,2,ANGELICA,,MISS (FN),yes,yes,yes,at_mention
+12,66,9,2,ORLANDO,,MISS (FN),no,yes,no,before_mention
+12,67,9,3,RUGGIERO,egli,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,67,9,3,ORLANDO,,MISS (FN),no,yes,no,before_mention
+12,68,9,4,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,69,9,5,MANILARDO,Manilardo,MATCH (TP),yes,yes,yes,at_mention
+12,69,9,5,ALZIRDO,Alzirdo,MATCH (TP),yes,yes,yes,at_mention
+12,69,9,5,RE_DI_NORIZIA,re di Norizia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,70,9,6,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,yes,at_mention
+12,70,9,6,ALZIRDO,,MISS (FN),no,yes,no,after_mention
+12,70,9,6,MANILARDO,,MISS (FN),no,yes,no,after_mention
+12,71,9,7,AGRAMANTE,re Agramante,MATCH (TP),no,yes,no,after_mention
+12,71,9,7,MARSILIO,re Marsilio,MATCH (TP),yes,yes,yes,at_mention
+12,72,9,8,AGRAMANTE,re Agramante,MATCH (TP),yes,yes,no,after_mention
+12,73,10,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,73,10,1,AGRAMANTE,il re di Tremisenne,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,73,10,1,ANGELICA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,73,10,1,ALZIRDO,,MISS (FN),no,yes,no,before_mention
+12,73,10,1,MANILARDO,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,74,10,2,ALZIRDO,Alzirdo,MATCH (TP),yes,yes,yes,at_mention
+12,74,10,2,ORLANDO,quel conte,MATCH (TP),no,yes,no,after_mention
+12,75,10,3,ALZIRDO,Alzirdo,MATCH (TP),yes,yes,no,after_mention
+12,75,10,3,ORLANDO,il principe d'Anglante,MATCH (TP),no,yes,no,after_mention
+12,76,10,4,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+12,76,10,4,ALZIRDO,,MISS (FN),no,yes,no,after_mention
+12,77,10,5,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+12,78,10,6,ORLANDO,quel,MATCH (TP),no,yes,no,after_mention
+12,79,10,7,ORLANDO,quella,HALLUCINATION (FP),,yes,no,after_mention
+12,80,10,8,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,80,10,8,MORTE,Morte,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,81,11,1,ORLANDO,,MISS (FN),no,yes,no,before_mention
+12,82,11,2,RE_DI_NORIZIA,il re di Norizia,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,82,11,2,ORLANDO,,MISS (FN),no,yes,no,before_mention
+12,82,11,2,MANILARDO,,MISS (FN),no,yes,no,before_mention
+12,83,11,3,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,83,11,3,MANILARDO,re Manilardo,MATCH (TP),yes,yes,yes,at_mention
+12,84,11,4,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,84,11,4,MANILARDO,,MISS (FN),no,yes,no,after_mention
+12,85,11,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,85,11,5,ANGELICA,,MISS (FN),yes,yes,yes,at_mention
+12,86,11,6,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,86,11,6,ANGELICA,Angelica,MATCH (TP),yes,yes,no,after_mention
+12,87,11,7,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,87,11,7,ANGELICA,la donna sua,MATCH (TP),no,yes,no,after_mention
+12,88,11,8,ORLANDO,il conte,MATCH (TP),no,yes,no,after_mention
+12,89,12,1,ORLANDO,Orlando,MATCH (TP),yes,yes,yes,at_mention
+12,89,12,1,BRIGLIADORO,Brigliadoro,HALLUCINATION (FP),,no,no,never_mentioned_in_batch
+12,91,12,3,ISABELLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,91,12,3,ORLANDO,,MISS (FN),no,yes,no,after_mention
+12,91,12,3,UNKNOWN_CHARACTER,una donna,UNKNOWN,,no,no,never_mentioned_in_batch
+12,92,12,4,ORLANDO,il conte,MATCH (TP),yes,yes,no,after_mention
+12,92,12,4,ISABELLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,92,12,4,GABRINA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,92,12,4,UNKNOWN_CHARACTER,una vecchia,UNKNOWN,,no,no,never_mentioned_in_batch
+12,93,12,5,ORLANDO,Orlando,MATCH (TP),yes,yes,no,after_mention
+12,93,12,5,ISABELLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,94,12,6,ISABELLA,,MISS (FN),no,no,no,never_mentioned_in_batch
+12,94,12,6,ORLANDO,,MISS (FN),no,yes,no,after_mention
+12,94,12,6,UNKNOWN_CHARACTER,la vergine,UNKNOWN,,no,no,never_mentioned_in_batch

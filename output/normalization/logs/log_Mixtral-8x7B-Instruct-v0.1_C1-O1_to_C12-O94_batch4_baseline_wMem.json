@@ -1,0 +1,76 @@
+[
+    {
+        "retained_name": "RUGGIERO",
+        "retained_count": 102,
+        "subsumed_name": "RUGGIER",
+        "subsumed_count": 30,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SARACINO",
+        "retained_count": 3,
+        "subsumed_name": "SARACIN",
+        "subsumed_count": 2,
+        "score": 0.933
+    },
+    {
+        "retained_name": "SUA_DONNA",
+        "retained_count": 2,
+        "subsumed_name": "UNA_DONNA",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "HIPPOGRIFO",
+        "retained_count": 2,
+        "subsumed_name": "IPPOGRIFO",
+        "subsumed_count": 1,
+        "score": 0.947
+    },
+    {
+        "retained_name": "AMORE",
+        "retained_count": 2,
+        "subsumed_name": "AMOR",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "MORI",
+        "retained_count": 1,
+        "subsumed_name": "AMORI",
+        "subsumed_count": 1,
+        "score": 0.889
+    },
+    {
+        "retained_name": "DUCA_DI_BAVERA",
+        "retained_count": 1,
+        "subsumed_name": "DUCA_DI_BAVIERA",
+        "subsumed_count": 1,
+        "score": 0.966
+    },
+    {
+        "retained_name": "UNKNOWN_CHARACTER1",
+        "retained_count": 1,
+        "subsumed_name": "UNKNOWN_CHARACTER2",
+        "subsumed_count": 1,
+        "score": 0.944
+    },
+    {
+        "retained_name": "CAVALLIERO",
+        "retained_count": 1,
+        "subsumed_name": "CAVALLIER",
+        "subsumed_count": 1,
+        "score": 0.947
+    },
+    {
+        "retained_name": "RE_DI_TREMISEN",
+        "retained_count": 1,
+        "subsumed_name": "RE_DI_TREMISENNE",
+        "subsumed_count": 1,
+        "score": 0.933
+    },
+    {
+        "applied_threshold": 0.88,
+        "total_resolutions": 10
+    }
+]
